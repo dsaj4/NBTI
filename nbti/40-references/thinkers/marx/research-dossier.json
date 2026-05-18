@@ -1,0 +1,70 @@
+{
+  "id": "marx",
+  "seriesId": "thinkers-v0",
+  "status": "DRAFT",
+  "updatedAt": "2026-05-18",
+  "person": {
+    "displayName": "马克思",
+    "originalName": "Karl Marx",
+    "aliases": ["Marx"],
+    "era": "1818-1883",
+    "domainTags": ["political economy", "historical materialism", "alienation", "class analysis"],
+    "publicDomainNotes": "人物与许多原文已进入公共领域；政治语境和现代译文版权仍需谨慎。"
+  },
+  "researchScope": {
+    "purpose": ["person-card", "quiz-design", "report-material", "safety-review"],
+    "materialMode": "PUBLIC_WEB",
+    "downstreamConsumers": ["thinker-content", "quiz-design", "report-system", "qa-safety"],
+    "knownLimitations": ["马克思文本具有强政治和意识形态争议，NBti 仅提炼公开思想模型，不表达现实政治立场。"]
+  },
+  "sourceSummary": {
+    "totalSources": 5,
+    "primarySources": 2,
+    "authoritativeSecondarySources": 2,
+    "ordinarySecondarySources": 1,
+    "weakOrExcludedSources": ["社媒争论", "党派化解读"],
+    "coverageNotes": ["覆盖历史唯物主义、异化、阶级结构、商品拜物教。"]
+  },
+  "coreConcepts": [
+    {"id": "claim-marx-001", "label": "历史唯物主义", "summary": "社会形态和观念需要放在物质生产关系和历史矛盾中理解。", "evidenceSourceIds": ["M1", "M2"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-marx-002", "label": "异化", "summary": "人在某些劳动和社会关系中会与自己的产物、活动和自身能力分离。", "evidenceSourceIds": ["M1"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-marx-003", "label": "商品拜物教", "summary": "社会关系可能被商品和价格形式遮蔽，看起来像物与物的自然关系。", "evidenceSourceIds": ["M4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "thinkingMoves": [
+    {"id": "claim-marx-004", "label": "把个人问题翻到结构背面", "summary": "不只问个人哪里不够努力，而问制度、劳动和资源关系如何塑造问题。", "evidenceSourceIds": ["M1", "M3"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-marx-005", "label": "从表象追到生产关系", "summary": "面对价格、商品、效率等表层现象，追问背后的劳动和权力关系。", "evidenceSourceIds": ["M4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "decisionHeuristics": [
+    {"id": "claim-marx-006", "label": "先看谁生产、谁受益、谁承担代价", "summary": "分析一件事时优先寻找利益分配和结构位置。", "evidenceSourceIds": ["M1", "M3", "M4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "antiPatterns": [
+    {"id": "claim-marx-007", "label": "把结构问题道德化成个人问题", "summary": "把系统性结果全归因于个人品德，会遮蔽真正机制。", "evidenceSourceIds": ["M1", "M3"], "confidence": "medium", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "typicalScenarios": [],
+  "caseSeeds": [
+    {"id": "case-marx-001", "title": "商品拜物教", "caseType": "textual-example", "historicityRisk": "low", "historicalContext": "Capital chapter one analyzes how commodities can hide social labor relations.", "constraints": ["Market prices appear natural", "Human relations are hidden behind things"], "keyChoiceOrResponse": "Look past the object form to the labor and social relations behind it.", "consequence": "Strong demo stem for surface-value vs hidden-structure choices.", "usableAsQuestionStem": true, "rewriteBoundary": "Treat as textual economic analysis, not a modern political claim.", "usefulFor": ["quiz", "card", "report", "safety"], "evidenceSourceIds": ["M4"], "confidence": "high", "riskLevel": "medium"},
+    {"id": "case-marx-002", "title": "宣言中的阶级斗争叙事", "caseType": "textual-example", "historicityRisk": "low", "historicalContext": "The Communist Manifesto frames history through class struggle.", "constraints": ["Historical change looks like ideas or leaders", "Material conflict may be hidden"], "keyChoiceOrResponse": "Read events through antagonistic social positions and interests.", "consequence": "Useful for structural-conflict question stems, but politically sensitive.", "usableAsQuestionStem": true, "rewriteBoundary": "Use as a public textual model; avoid endorsing political programs.", "usefulFor": ["quiz", "card", "safety"], "evidenceSourceIds": ["M3"], "confidence": "medium", "riskLevel": "high"}
+  ],
+  "differentiationPoints": [
+    {"id": "diff-marx-plato", "comparedWith": ["plato"], "contrast": "Plato builds an ideal model above appearances; Marx exposes material relations beneath appearances.", "usefulForQuiz": true, "evidenceSourceIds": ["M1", "M4"]},
+    {"id": "diff-marx-nietzsche", "comparedWith": ["nietzsche"], "contrast": "Marx asks what structure produced this value; Nietzsche asks what life-state and will produced this value.", "usefulForQuiz": true, "evidenceSourceIds": ["M1"]}
+  ],
+  "translationHooks": [{"id": "hook-marx-001", "hook": "系统拆墙人", "target": "person-card-title", "sourceClaimIds": ["claim-marx-004", "claim-marx-005"]}],
+  "quizSeeds": [
+    {"id": "quiz-marx-001", "conflict": "Everyone blames individuals for a repeated failure.", "caseSeedIds": ["case-marx-001"], "optionPattern": "Ask what structure makes the same failure keep appearing.", "differentiatesFrom": ["socrates", "plato", "laozi"], "sourceClaimIds": ["claim-marx-004", "claim-marx-007"]},
+    {"id": "quiz-marx-002", "conflict": "A shiny product hides uncomfortable labor and incentives.", "caseSeedIds": ["case-marx-001"], "optionPattern": "Trace the social relations hidden behind the object.", "differentiatesFrom": ["darwin", "aristotle", "nietzsche"], "sourceClaimIds": ["claim-marx-003", "claim-marx-005"]}
+  ],
+  "cardSeeds": [{"id": "card-marx-001", "candidateTitle": "系统拆墙人", "candidateTags": ["结构分析", "异化", "阶级视角", "表象背面"], "oneSentenceModel": "你不太相信问题只是个人没做好，你会先看是哪堵看不见的墙把大家推成这样。", "sourceClaimIds": ["claim-marx-001", "claim-marx-004", "claim-marx-006"]}],
+  "riskNotes": [
+    {"id": "risk-marx-001", "category": "political", "note": "马克思相关内容高度政治化。", "mitigation": "只写思维模型和公开文本，不做现实政治立场表达。", "severity": "high", "sourceIds": ["M1", "M3"]},
+    {"id": "risk-marx-002", "category": "overclaim", "note": "容易把所有问题都写成单一结构原因。", "mitigation": "保留“倾向于追问结构”而非绝对解释。", "severity": "medium", "sourceIds": ["M1"]}
+  ],
+  "sources": [
+    {"id": "M1", "title": "Stanford Encyclopedia of Philosophy: Karl Marx", "url": "https://plato.stanford.edu/archives/spr2022/entries/marx/", "sourceType": "authoritative-secondary", "credibility": "high", "usedFor": ["background", "card", "safety"]},
+    {"id": "M2", "title": "Britannica: Historical Materialism", "url": "https://www.britannica.com/topic/historical-materialism", "sourceType": "authoritative-secondary", "credibility": "medium", "usedFor": ["background", "quiz"]},
+    {"id": "M3", "title": "Manifesto of the Communist Party", "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/index.htm", "sourceType": "primary", "credibility": "medium", "usedFor": ["quiz", "safety"]},
+    {"id": "M4", "title": "Capital Volume One, Chapter One", "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm", "sourceType": "primary", "credibility": "medium", "usedFor": ["quiz", "card"]},
+    {"id": "M5", "title": "Marxists.org: Capital Guide", "url": "https://www.marxists.org/archive/marx/works/1867-c1/guide/index.htm", "sourceType": "ordinary-secondary", "credibility": "medium", "usedFor": ["background"]}
+  ],
+  "qualityGate": {"sourceCountOk": true, "primaryOrAuthoritativeOk": true, "factInferenceSeparated": true, "supportsPersonCard": true, "supportsQuizSeeds": true, "supportsCaseQuestionStem": true, "hasRiskNotes": true, "reviewerNotes": ["Demo draft for quiz-design; political sensitivity requires QA."]}
+}

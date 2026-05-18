@@ -1,0 +1,622 @@
+{
+  "id": "laozi",
+  "seriesId": "thinkers-v0",
+  "status": "DRAFT",
+  "updatedAt": "2026-05-18",
+  "person": {
+    "displayName": "老子",
+    "originalName": "Laozi",
+    "aliases": [
+      "Lao-tzu",
+      "Lao Dan",
+      "Li Er"
+    ],
+    "era": "traditionally 6th century BCE; text likely late Warring States compilation",
+    "domainTags": [
+      "Daoism",
+      "Daodejing",
+      "wuwei",
+      "ziran",
+      "Chinese philosophy"
+    ],
+    "publicDomainNotes": "Ancient figure and classical text; modern translations and images still need copyright review."
+  },
+  "researchScope": {
+    "purpose": [
+      "person-card",
+      "quiz-design",
+      "report-material",
+      "safety-review"
+    ],
+    "materialMode": "PUBLIC_WEB",
+    "downstreamConsumers": [
+      "thinker-content",
+      "quiz-design",
+      "report-system",
+      "qa-safety"
+    ],
+    "knownLimitations": [
+      "Laozi's historical identity is uncertain.",
+      "The Daodejing may be a compiled text rather than the work of a single author.",
+      "The dossier models public textual and traditional presentation, not Laozi's inner psychology."
+    ]
+  },
+  "sourceSummary": {
+    "totalSources": 8,
+    "primarySources": 3,
+    "authoritativeSecondarySources": 5,
+    "ordinarySecondarySources": 0,
+    "weakOrExcludedSources": [
+      "Reddit discussions",
+      "modern spiritual paraphrases",
+      "Wikipedia"
+    ],
+    "coverageNotes": [
+      "Strong coverage for Dao, wuwei, ziran, water/emptiness/small-beginnings textual cases.",
+      "Biographical cases are high-risk and should be treated as traditional narratives."
+    ]
+  },
+  "coreConcepts": [
+    {
+      "id": "claim-laozi-001",
+      "label": "道",
+      "summary": "Dao names the way/source/process that cannot be fully captured by fixed naming.",
+      "evidenceSourceIds": [
+        "L1",
+        "L3",
+        "L5",
+        "L6"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    },
+    {
+      "id": "claim-laozi-002",
+      "label": "无为",
+      "summary": "Wuwei means reducing forceful interference and acting in accord with natural process, not doing nothing.",
+      "evidenceSourceIds": [
+        "L1",
+        "L2",
+        "L4",
+        "L5"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    },
+    {
+      "id": "claim-laozi-003",
+      "label": "柔弱胜刚强",
+      "summary": "Softness, low position, and non-contention can function as strategic strength.",
+      "evidenceSourceIds": [
+        "L3",
+        "L5"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    }
+  ],
+  "thinkingMoves": [
+    {
+      "id": "claim-laozi-004",
+      "label": "反向松开控制",
+      "summary": "Before adding force or rules, inspect whether intervention itself is worsening the situation.",
+      "evidenceSourceIds": [
+        "L1",
+        "L4",
+        "L5"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    },
+    {
+      "id": "claim-laozi-005",
+      "label": "看见无的用处",
+      "summary": "Attend to empty space, slack, silence, and unfilled capacity as functional resources.",
+      "evidenceSourceIds": [
+        "L5"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    }
+  ],
+  "decisionHeuristics": [
+    {
+      "id": "claim-laozi-006",
+      "label": "能不硬推就不硬推",
+      "summary": "Prefer the smallest effective move when forceful action may damage natural order.",
+      "evidenceSourceIds": [
+        "L4",
+        "L5"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    },
+    {
+      "id": "claim-laozi-007",
+      "label": "慎终如始",
+      "summary": "Treat the end of a process with the same care as the beginning to avoid late-stage failure.",
+      "evidenceSourceIds": [
+        "L5"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    }
+  ],
+  "antiPatterns": [
+    {
+      "id": "claim-laozi-008",
+      "label": "过度作为",
+      "summary": "Attempts to force, grasp, fill, or over-name a situation can create the failure they were meant to avoid.",
+      "evidenceSourceIds": [
+        "L1",
+        "L4",
+        "L5"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    }
+  ],
+  "typicalScenarios": [
+    {
+      "id": "scenario-laozi-001",
+      "title": "当事情越管越乱",
+      "situation": "A team or relationship becomes more rigid as more controls are added.",
+      "thinkingPattern": "Remove unnecessary interference and leave room for self-correction.",
+      "usefulFor": [
+        "card",
+        "quiz",
+        "report"
+      ],
+      "evidenceSourceIds": [
+        "L4",
+        "L5"
+      ],
+      "riskLevel": "low"
+    },
+    {
+      "id": "scenario-laozi-002",
+      "title": "当计划被塞得太满",
+      "situation": "A product, schedule, or life plan has no slack.",
+      "thinkingPattern": "Look for the function of emptiness and preserve usable space.",
+      "usefulFor": [
+        "card",
+        "quiz",
+        "report"
+      ],
+      "evidenceSourceIds": [
+        "L5"
+      ],
+      "riskLevel": "low"
+    }
+  ],
+  "differentiationPoints": [
+    {
+      "id": "diff-laozi-confucius",
+      "comparedWith": [
+        "confucius"
+      ],
+      "contrast": "Laozi reduces interference and trusts transformation; Confucius repairs relational order through ritual and ethical practice.",
+      "usefulForQuiz": true,
+      "evidenceSourceIds": [
+        "L5",
+        "L7"
+      ]
+    },
+    {
+      "id": "diff-laozi-socrates",
+      "comparedWith": [
+        "socrates"
+      ],
+      "contrast": "Laozi warns that naming cannot exhaust Dao; Socrates uses definition-seeking to expose false knowledge.",
+      "usefulForQuiz": true,
+      "evidenceSourceIds": [
+        "L1",
+        "L5"
+      ]
+    }
+  ],
+  "translationHooks": [
+    {
+      "id": "hook-laozi-001",
+      "hook": "反向松弛大师",
+      "target": "person-card-title",
+      "sourceClaimIds": [
+        "claim-laozi-002",
+        "claim-laozi-004"
+      ]
+    },
+    {
+      "id": "hook-laozi-002",
+      "hook": "你不急着用力解决问题，而是先看哪里用力过度，哪里应该留白。",
+      "target": "share-copy",
+      "sourceClaimIds": [
+        "claim-laozi-004",
+        "claim-laozi-005"
+      ]
+    }
+  ],
+  "quizSeeds": [
+    {
+      "id": "quiz-laozi-001",
+      "conflict": "The team is becoming more chaotic, and people ask for more rules.",
+      "optionPattern": "Reduce unnecessary interference and let the system recover.",
+      "differentiatesFrom": [
+        "confucius",
+        "marx",
+        "socrates"
+      ],
+      "sourceClaimIds": [
+        "claim-laozi-002",
+        "claim-laozi-004"
+      ],
+      "caseSeedIds": [
+        "case-laozi-002"
+      ]
+    },
+    {
+      "id": "quiz-laozi-002",
+      "conflict": "You are facing a stronger opponent in a conflict.",
+      "optionPattern": "Take the low and adaptive path rather than contesting the high ground.",
+      "differentiatesFrom": [
+        "nietzsche",
+        "kant",
+        "darwin"
+      ],
+      "sourceClaimIds": [
+        "claim-laozi-003"
+      ],
+      "caseSeedIds": [
+        "case-laozi-003"
+      ]
+    },
+    {
+      "id": "quiz-laozi-003",
+      "conflict": "A plan is packed full, with no slack or undefined space.",
+      "optionPattern": "Remove something and preserve functional emptiness.",
+      "differentiatesFrom": [
+        "aristotle",
+        "plato",
+        "socrates"
+      ],
+      "sourceClaimIds": [
+        "claim-laozi-005"
+      ],
+      "caseSeedIds": [
+        "case-laozi-004"
+      ]
+    }
+  ],
+  "cardSeeds": [
+    {
+      "id": "card-laozi-001",
+      "candidateTitle": "反向松弛大师",
+      "candidateTags": [
+        "无为",
+        "柔弱胜刚强",
+        "知止",
+        "留白",
+        "顺势"
+      ],
+      "oneSentenceModel": "你不急着用力解决问题，而是先看哪里用力过度，哪里应该留白，哪里可以顺势而动。",
+      "sourceClaimIds": [
+        "claim-laozi-002",
+        "claim-laozi-003",
+        "claim-laozi-004",
+        "claim-laozi-005"
+      ]
+    }
+  ],
+  "riskNotes": [
+    {
+      "id": "risk-laozi-001",
+      "category": "source-gap",
+      "note": "Laozi's biography is uncertain and partly legendary.",
+      "mitigation": "Use wording such as 'traditional narrative' and 'Daodejing-style thinking model'.",
+      "severity": "high",
+      "sourceIds": [
+        "L2",
+        "L3",
+        "L7"
+      ]
+    },
+    {
+      "id": "risk-laozi-002",
+      "category": "overclaim",
+      "note": "Wuwei is easily misread as passive inaction.",
+      "mitigation": "Frame it as non-forcing, reduced interference, and alignment with process.",
+      "severity": "high",
+      "sourceIds": [
+        "L1",
+        "L4",
+        "L5"
+      ]
+    },
+    {
+      "id": "risk-laozi-003",
+      "category": "religious",
+      "note": "Laozi is also a deity in organized Daoism.",
+      "mitigation": "Keep NBti content focused on philosophy and public textual models, not religious claims.",
+      "severity": "medium",
+      "sourceIds": [
+        "L2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "L1",
+      "title": "Stanford Encyclopedia of Philosophy: Laozi",
+      "url": "https://plato.stanford.edu/archives/spr2022/entries/laozi/",
+      "sourceType": "authoritative-secondary",
+      "credibility": "high",
+      "usedFor": [
+        "background",
+        "card",
+        "safety"
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "Internet Encyclopedia of Philosophy: Laozi",
+      "url": "https://iep.utm.edu/laozi/",
+      "sourceType": "authoritative-secondary",
+      "credibility": "high",
+      "usedFor": [
+        "background",
+        "safety"
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "Britannica: Laozi",
+      "url": "https://www.britannica.com/biography/Laozi",
+      "sourceType": "authoritative-secondary",
+      "credibility": "medium",
+      "usedFor": [
+        "background",
+        "safety"
+      ]
+    },
+    {
+      "id": "L4",
+      "title": "Britannica: Wuwei",
+      "url": "https://www.britannica.com/topic/wuwei-Chinese-philosophy",
+      "sourceType": "authoritative-secondary",
+      "credibility": "medium",
+      "usedFor": [
+        "card",
+        "quiz"
+      ]
+    },
+    {
+      "id": "L5",
+      "title": "Chinese Text Project: Dao De Jing",
+      "url": "https://ctext.org/dao-de-jing",
+      "sourceType": "primary",
+      "credibility": "high",
+      "usedFor": [
+        "card",
+        "quiz",
+        "report"
+      ]
+    },
+    {
+      "id": "L6",
+      "title": "Indiana University ScholarWorks: Dao de jing",
+      "url": "https://scholarworks.iu.edu/dspace/items/d79d75bd-6464-4b8f-9fe8-efa076c36ea2",
+      "sourceType": "authoritative-secondary",
+      "credibility": "high",
+      "usedFor": [
+        "background"
+      ]
+    },
+    {
+      "id": "L7",
+      "title": "Chinese Text Project: Shiji, Biographies of Laozi and Han Fei",
+      "url": "https://ctext.org/shiji/lao-zi-han-fei-lie-zhuan/ens",
+      "sourceType": "primary",
+      "credibility": "high",
+      "usedFor": [
+        "card",
+        "quiz",
+        "safety"
+      ]
+    },
+    {
+      "id": "L8",
+      "title": "Project Gutenberg: 道德經",
+      "url": "https://www.gutenberg.org/ebooks/7337",
+      "sourceType": "primary",
+      "credibility": "medium",
+      "usedFor": [
+        "background"
+      ]
+    }
+  ],
+  "qualityGate": {
+    "sourceCountOk": true,
+    "primaryOrAuthoritativeOk": true,
+    "factInferenceSeparated": false,
+    "supportsPersonCard": true,
+    "supportsQuizSeeds": true,
+    "hasRiskNotes": true,
+    "reviewerNotes": [
+      "Suitable as a second DRAFT run.",
+      "Schema should distinguish biography, traditional narrative, and textual metaphor cases."
+    ],
+    "supportsCaseQuestionStem": true
+  },
+  "caseSeeds": [
+    {
+      "id": "case-laozi-001",
+      "title": "对孔子谈礼的劝诫",
+      "caseType": "traditional-biography",
+      "historicityRisk": "high",
+      "historicalContext": "In the Shiji account, Confucius visits Zhou to ask Laozi about rites.",
+      "constraints": [
+        "Ritual authority remains prestigious",
+        "Confucius seeks instruction",
+        "The narrative is a traditional biography with uncertain historicity"
+      ],
+      "keyChoiceOrResponse": "Laozi warns against arrogance, excessive desires, outward posture, and lustful ambition.",
+      "consequence": "Confucius reportedly compares Laozi to a dragon, marking him as hard to grasp.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Use as a traditional narrative, not verified biography.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report",
+        "safety"
+      ],
+      "evidenceSourceIds": [
+        "L7"
+      ],
+      "confidence": "medium",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "case-laozi-002",
+      "title": "出关著书而去",
+      "caseType": "traditional-biography",
+      "historicityRisk": "high",
+      "historicalContext": "In the Shiji account, Laozi sees Zhou decline, leaves, and writes for the pass keeper Yin Xi.",
+      "constraints": [
+        "Dynastic decline",
+        "Withdrawal into obscurity",
+        "Request to leave teachings behind"
+      ],
+      "keyChoiceOrResponse": "He writes two parts on Dao and De, then departs.",
+      "consequence": "This becomes the core traditional origin story of the Daodejing.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Use as a traditional origin story with historicity caveat.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report",
+        "safety"
+      ],
+      "evidenceSourceIds": [
+        "L7",
+        "L2"
+      ],
+      "confidence": "medium",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "case-laozi-003",
+      "title": "水处下而不争",
+      "caseType": "metaphor",
+      "historicityRisk": "low",
+      "historicalContext": "Daodejing chapter 8 uses water as a model of benefiting things without contention.",
+      "constraints": [
+        "Conflict over position",
+        "Social dislike of low places",
+        "Need to act without escalation"
+      ],
+      "keyChoiceOrResponse": "Choose the low, adaptive, non-contentious path.",
+      "consequence": "Becomes a strong metaphor for soft strategic action.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Treat as textual metaphor, not biography.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report"
+      ],
+      "evidenceSourceIds": [
+        "L5"
+      ],
+      "confidence": "high",
+      "riskLevel": "low"
+    },
+    {
+      "id": "case-laozi-004",
+      "title": "车轮与器皿的空处",
+      "caseType": "metaphor",
+      "historicityRisk": "low",
+      "historicalContext": "Daodejing chapter 11 explains the usefulness of emptiness through wheel, vessel, and room examples.",
+      "constraints": [
+        "Visible resources dominate attention",
+        "Empty space looks like absence"
+      ],
+      "keyChoiceOrResponse": "Recognize that the void or opening is what makes use possible.",
+      "consequence": "Provides a practical model for preserving slack and usable space.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Treat as textual example and metaphor.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report"
+      ],
+      "evidenceSourceIds": [
+        "L5"
+      ],
+      "confidence": "high",
+      "riskLevel": "low"
+    },
+    {
+      "id": "case-laozi-005",
+      "title": "难事作于易，大事作于细",
+      "caseType": "textual-example",
+      "historicityRisk": "low",
+      "historicalContext": "Daodejing chapters 63 and 64 frame difficulty and greatness as emerging from small beginnings.",
+      "constraints": [
+        "Problems are easier before they become visible crises",
+        "Late-stage intervention is tempting"
+      ],
+      "keyChoiceOrResponse": "Handle the small and easy phase before it hardens into difficulty.",
+      "consequence": "Useful for project, risk, habit, and conflict-management questions.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Treat as textual example rather than personal anecdote.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report"
+      ],
+      "evidenceSourceIds": [
+        "L5"
+      ],
+      "confidence": "high",
+      "riskLevel": "low"
+    }
+  ]
+}

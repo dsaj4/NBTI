@@ -1,0 +1,71 @@
+{
+  "id": "nietzsche",
+  "seriesId": "thinkers-v0",
+  "status": "DRAFT",
+  "updatedAt": "2026-05-18",
+  "person": {
+    "displayName": "尼采",
+    "originalName": "Friedrich Nietzsche",
+    "aliases": ["Nietzsche"],
+    "era": "1844-1900",
+    "domainTags": ["genealogy", "value creation", "perspectivism", "self-overcoming"],
+    "publicDomainNotes": "人物与多部文本已进入公共领域；现代译本、图像和误读风险需谨慎。"
+  },
+  "researchScope": {
+    "purpose": ["person-card", "quiz-design", "report-material", "safety-review"],
+    "materialMode": "PUBLIC_WEB",
+    "downstreamConsumers": ["thinker-content", "quiz-design", "report-system", "qa-safety"],
+    "knownLimitations": ["尼采常被误读为简单强者崇拜或残酷主义；本档案只提炼价值批判与自我超越思维模型。"]
+  },
+  "sourceSummary": {
+    "totalSources": 5,
+    "primarySources": 2,
+    "authoritativeSecondarySources": 3,
+    "ordinarySecondarySources": 0,
+    "weakOrExcludedSources": ["语录号", "社媒鸡汤化解读"],
+    "coverageNotes": ["覆盖价值重估、道德谱系、视角主义、永恒回归。"]
+  },
+  "coreConcepts": [
+    {"id": "claim-nietzsche-001", "label": "价值重估", "summary": "不是直接接受现成价值，而是追问它们从何而来、服务什么生命状态。", "evidenceSourceIds": ["N1", "N2", "N4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-nietzsche-002", "label": "自我超越", "summary": "人不只是适应既有标准，也可以把自己变成新的尺度和创造过程。", "evidenceSourceIds": ["N1", "N3"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-nietzsche-003", "label": "怨恨/道德谱系", "summary": "某些道德判断可能来自被压抑的怨恨和反向评价。", "evidenceSourceIds": ["N2", "N4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "thinkingMoves": [
+    {"id": "claim-nietzsche-004", "label": "追问价值的来源", "summary": "遇到规则和道德口号时，先问它由什么生命状态生产出来。", "evidenceSourceIds": ["N2", "N4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-nietzsche-005", "label": "把危机当成重估机会", "summary": "不只修复旧秩序，而是看能否创造新的尺度。", "evidenceSourceIds": ["N1", "N3"], "confidence": "medium", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "decisionHeuristics": [
+    {"id": "claim-nietzsche-006", "label": "如果这一刻永远重复，你还愿意这样选吗", "summary": "用永恒回归式问题测试选择是否来自真正肯定。", "evidenceSourceIds": ["N1", "N5"], "confidence": "medium", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "antiPatterns": [
+    {"id": "claim-nietzsche-007", "label": "借道德之名隐藏怨恨", "summary": "把无力、嫉妒或恐惧包装成道德高地，会遮蔽真实动力。", "evidenceSourceIds": ["N2", "N4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "typicalScenarios": [],
+  "caseSeeds": [
+    {"id": "case-nietzsche-001", "title": "查拉图斯特拉下山", "caseType": "textual-example", "historicityRisk": "low", "historicalContext": "Thus Spake Zarathustra opens with Zarathustra leaving solitude to speak to people.", "constraints": ["Solitude has produced insight", "Communication risks misunderstanding"], "keyChoiceOrResponse": "Leave the mountain and test insight in the world.", "consequence": "Useful for self-overcoming vs withdrawal question stems.", "usableAsQuestionStem": true, "rewriteBoundary": "Treat as literary-philosophical scene, not Nietzsche biography.", "usefulFor": ["quiz", "card", "report"], "evidenceSourceIds": ["N3"], "confidence": "high", "riskLevel": "medium"},
+    {"id": "case-nietzsche-002", "title": "道德谱系追问", "caseType": "textual-example", "historicityRisk": "low", "historicalContext": "On the Genealogy of Morals investigates where moral valuations come from.", "constraints": ["Moral language appears noble and settled", "Its origins may be psychological and historical"], "keyChoiceOrResponse": "Trace value judgments back to their genealogy and hidden drives.", "consequence": "Useful for value-source question stems.", "usableAsQuestionStem": true, "rewriteBoundary": "Avoid turning critique into permission for cruelty.", "usefulFor": ["quiz", "card", "safety"], "evidenceSourceIds": ["N2", "N4"], "confidence": "high", "riskLevel": "high"},
+    {"id": "case-nietzsche-003", "title": "永恒回归测试", "caseType": "textual-example", "historicityRisk": "low", "historicalContext": "Eternal recurrence is often read as a test of life affirmation.", "constraints": ["A choice may repeat forever", "Comfort and meaning are tested"], "keyChoiceOrResponse": "Ask whether one can affirm the choice as if repeated eternally.", "consequence": "Powerful user-facing decision scenario.", "usableAsQuestionStem": true, "rewriteBoundary": "Treat as philosophical test, not metaphysical claim.", "usefulFor": ["quiz", "card", "report"], "evidenceSourceIds": ["N1", "N5"], "confidence": "medium", "riskLevel": "medium"}
+  ],
+  "differentiationPoints": [
+    {"id": "diff-nietzsche-marx", "comparedWith": ["marx"], "contrast": "Marx traces social structures; Nietzsche traces value creation and hidden life-drives.", "usefulForQuiz": true, "evidenceSourceIds": ["N2", "N4"]},
+    {"id": "diff-nietzsche-laozi", "comparedWith": ["laozi"], "contrast": "Laozi reduces forcing and seeks softness; Nietzsche intensifies life and creates new values.", "usefulForQuiz": true, "evidenceSourceIds": ["N1", "N3"]}
+  ],
+  "translationHooks": [{"id": "hook-nietzsche-001", "hook": "价值爆破手", "target": "person-card-title", "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-004"]}],
+  "quizSeeds": [
+    {"id": "quiz-nietzsche-001", "conflict": "A popular moral rule feels noble but also strangely resentful.", "caseSeedIds": ["case-nietzsche-002"], "optionPattern": "Trace where this value came from and what kind of life it serves.", "differentiatesFrom": ["kant", "marx", "socrates"], "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-004"]},
+    {"id": "quiz-nietzsche-002", "conflict": "You can stay safe or transform yourself at real cost.", "caseSeedIds": ["case-nietzsche-001", "case-nietzsche-003"], "optionPattern": "Choose the path you could affirm even if it remade you.", "differentiatesFrom": ["laozi", "darwin", "plato"], "sourceClaimIds": ["claim-nietzsche-002", "claim-nietzsche-006"]}
+  ],
+  "cardSeeds": [{"id": "card-nietzsche-001", "candidateTitle": "价值爆破手", "candidateTags": ["价值重估", "自我超越", "道德谱系", "生命强度"], "oneSentenceModel": "你不太满足于继承一套价值表，你会先问它是谁写的、为什么写、还配不配支配我。", "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-002", "claim-nietzsche-004"]}],
+  "riskNotes": [
+    {"id": "risk-nietzsche-001", "category": "overclaim", "note": "容易被误写成强者崇拜或残酷主义。", "mitigation": "强调价值重估和自我超越，不鼓励伤害或蔑视他人。", "severity": "high", "sourceIds": ["N1", "N2"]},
+    {"id": "risk-nietzsche-002", "category": "diagnosis", "note": "避免把用户写成叛逆人格或危险人格。", "mitigation": "写成思维动作和价值来源追问。", "severity": "medium", "sourceIds": ["N2", "N4"]}
+  ],
+  "sources": [
+    {"id": "N1", "title": "Stanford Encyclopedia of Philosophy: Nietzsche", "url": "https://plato.stanford.edu/archives/spr2026/entries/nietzsche/", "sourceType": "authoritative-secondary", "credibility": "high", "usedFor": ["background", "card", "safety"]},
+    {"id": "N2", "title": "SEP: Nietzsche's Moral and Political Philosophy", "url": "https://plato.stanford.edu/archives/spr2019/entries/nietzsche-moral-political/", "sourceType": "authoritative-secondary", "credibility": "high", "usedFor": ["quiz", "safety"]},
+    {"id": "N3", "title": "Thus Spake Zarathustra", "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm", "sourceType": "primary", "credibility": "high", "usedFor": ["quiz", "card"]},
+    {"id": "N4", "title": "The Genealogy of Morals", "url": "https://gutenberg.org/ebooks/52319", "sourceType": "primary", "credibility": "high", "usedFor": ["quiz", "card", "safety"]},
+    {"id": "N5", "title": "Britannica: Eternal Recurrence", "url": "https://www.britannica.com/topic/eternal-recurrence", "sourceType": "authoritative-secondary", "credibility": "medium", "usedFor": ["background", "report"]}
+  ],
+  "qualityGate": {"sourceCountOk": true, "primaryOrAuthoritativeOk": true, "factInferenceSeparated": true, "supportsPersonCard": true, "supportsQuizSeeds": true, "supportsCaseQuestionStem": true, "hasRiskNotes": true, "reviewerNotes": ["Demo draft for quiz-design; high misread risk requires QA."]}
+}

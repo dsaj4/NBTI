@@ -1,0 +1,42 @@
+{
+  "id": "person-card-nietzsche-v0",
+  "personId": "nietzsche",
+  "seriesId": "thinkers-v0",
+  "status": "DRAFT",
+  "updatedAt": "2026-05-18",
+  "display": {
+    "displayName": "尼采",
+    "resultName": "价值爆破手",
+    "tagline": "你不是叛逆，你只是想知道这套价值是谁写的。",
+    "oneSentenceModel": "你不太满足于继承一套价值表，你会先问它是谁写的、为什么写、还配不配支配我。",
+    "thinkingTags": ["价值重估", "自我超越", "道德谱系", "生命强度"]
+  },
+  "copy": {
+    "hitText": "你对“大家都说这是好的”这种话有天然警觉。你不是为了反对而反对，而是会追问：这个好是谁定义的？它让人更有生命力，还是只是把害怕包装成高尚？\\n\\n这让你擅长拆掉旧价值的自动播放，也容易在别人只想求个稳定时，突然开始重写人生操作系统。",
+    "strengths": ["追问价值来源，而不是只接受价值标签。", "把危机看成重新定义自己的机会。", "对伪装成高尚的怨气很敏感。"],
+    "funnyRisks": ["别人只是想随大流，你已经在重估整条河。", "容易把普通选择题做成生命强度测试。", "对“大家都这样”这种理由，耐心非常有限。"],
+    "signatureScene": {
+      "title": "道德谱系追问",
+      "copy": "《道德谱系》不是简单问“什么是善”，而是追问这些善恶判断从哪里来，背后藏着怎样的历史、心理和生命状态。放在你的脑回路里，规则和价值都不是免检产品。\\n\\n你会先问：这个看起来很高尚的判断，是在创造生命，还是在替怨气找一个漂亮外壳？",
+      "caseSeedIds": ["case-nietzsche-002"],
+      "caseType": "textual-example",
+      "historicityRisk": "low"
+    },
+    "learnableMove": "当你被一个价值判断压住时，先问：“它从哪里来？它让我更有生命力，还是只让我更听话？”",
+    "shareLine": "我的脑回路：先重估价值，再决定要不要服从。",
+    "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表尼采本人授权或真实内心；本卡不鼓励伤害、蔑视或强者崇拜。"
+  },
+  "traceability": {
+    "sourceDossierId": "nietzsche",
+    "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-002", "claim-nietzsche-003", "claim-nietzsche-004", "claim-nietzsche-006", "claim-nietzsche-007"],
+    "caseSeedIds": ["case-nietzsche-002"],
+    "riskNoteIds": ["risk-nietzsche-001", "risk-nietzsche-002"],
+    "sourceIds": ["N1", "N2", "N3", "N4", "N5"]
+  },
+  "generationMeta": {
+    "voiceProfileId": "nbti-person-card-default-v0",
+    "copyPatternIds": ["tagline-you-are-not-x-you-are-y", "signature-scene-case-to-user-model", "share-line-my-brain-loop"],
+    "rubricScores": {"resonance": 5, "memorability": 5, "faithfulness": 4, "fun": 4, "safety": 4},
+    "reviewerNotes": ["误读风险高，需避免强者崇拜化。", "适合作为题目设计中“价值来源/自我超越”分支 demo。"]
+  }
+}

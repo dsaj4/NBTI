@@ -1,0 +1,70 @@
+{
+  "id": "plato",
+  "seriesId": "thinkers-v0",
+  "status": "DRAFT",
+  "updatedAt": "2026-05-18",
+  "person": {
+    "displayName": "柏拉图",
+    "originalName": "Plato",
+    "aliases": ["Platon"],
+    "era": "c. 428-348 BCE",
+    "domainTags": ["forms", "ideal city", "dialogue", "political philosophy"],
+    "publicDomainNotes": "古代人物；文本多有公版译本，现代译本和图像仍需版权检查。"
+  },
+  "researchScope": {
+    "purpose": ["person-card", "quiz-design", "report-material", "safety-review"],
+    "materialMode": "PUBLIC_WEB",
+    "downstreamConsumers": ["thinker-content", "quiz-design", "report-system", "qa-safety"],
+    "knownLimitations": ["柏拉图以对话体写作，文本人物苏格拉底与柏拉图本人观点不能简单等同。"]
+  },
+  "sourceSummary": {
+    "totalSources": 5,
+    "primarySources": 1,
+    "authoritativeSecondarySources": 4,
+    "ordinarySecondarySources": 0,
+    "weakOrExcludedSources": ["Wikipedia", "非学术短视频解读"],
+    "coverageNotes": ["强覆盖理念论、洞穴寓言、理想城邦、与苏格拉底差异。"]
+  },
+  "coreConcepts": [
+    {"id": "claim-plato-001", "label": "理念/Forms", "summary": "可见世界之外存在更稳定的理型结构，现实事物只是较不完整的显现。", "evidenceSourceIds": ["P1", "P2", "P4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-plato-002", "label": "洞穴寓言", "summary": "多数人可能把影子当现实，教育是从影子转向真实结构的过程。", "evidenceSourceIds": ["P3", "P4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-plato-003", "label": "理想城邦", "summary": "通过理想模型反推正义、秩序和灵魂结构。", "evidenceSourceIds": ["P3", "P4", "P5"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "thinkingMoves": [
+    {"id": "claim-plato-004", "label": "从混乱现实抽出理想模型", "summary": "面对坏现实，先构建一个更清晰的上层结构。", "evidenceSourceIds": ["P1", "P3", "P4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}},
+    {"id": "claim-plato-005", "label": "用教育完成视角转向", "summary": "问题不只是换答案，而是让认知从影子转向真实。", "evidenceSourceIds": ["P3", "P4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "decisionHeuristics": [
+    {"id": "claim-plato-006", "label": "先问理想结构是什么", "summary": "现实妥协前，先明确它偏离了哪个更高标准。", "evidenceSourceIds": ["P3", "P4"], "confidence": "medium", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "antiPatterns": [
+    {"id": "claim-plato-007", "label": "把影子当现实", "summary": "只根据表层现象判断，会错过背后的真实结构。", "evidenceSourceIds": ["P3", "P4"], "confidence": "high", "validation": {"traceable": true, "distinctive": true, "translatable": true, "lowRisk": true}}
+  ],
+  "typicalScenarios": [],
+  "caseSeeds": [
+    {"id": "case-plato-001", "title": "洞穴寓言", "caseType": "metaphor", "historicityRisk": "low", "historicalContext": "The Republic uses the cave as an allegory of education and reality.", "constraints": ["People mistake shadows for reality", "Leaving the cave is painful", "Returning may be rejected"], "keyChoiceOrResponse": "Turn away from shadows and seek the structure that makes things intelligible.", "consequence": "A strong question stem for appearance-vs-structure choices.", "usableAsQuestionStem": true, "rewriteBoundary": "Treat as textual metaphor, not historical event.", "usefulFor": ["quiz", "card", "report"], "evidenceSourceIds": ["P3", "P4"], "confidence": "high", "riskLevel": "low"},
+    {"id": "case-plato-002", "title": "理想城邦实验", "caseType": "textual-example", "historicityRisk": "low", "historicalContext": "The Republic constructs an ideal city to examine justice.", "constraints": ["Real politics is messy", "Justice is hard to define directly"], "keyChoiceOrResponse": "Build a model city to see justice in larger letters.", "consequence": "Useful for model-building vs direct action questions.", "usableAsQuestionStem": true, "rewriteBoundary": "Treat as philosophical model, not policy endorsement.", "usefulFor": ["quiz", "card", "safety"], "evidenceSourceIds": ["P3", "P4", "P5"], "confidence": "high", "riskLevel": "medium"}
+  ],
+  "differentiationPoints": [
+    {"id": "diff-plato-socrates", "comparedWith": ["socrates"], "contrast": "Socrates clears false certainty by questioning; Plato builds an ideal structure beyond appearances.", "usefulForQuiz": true, "evidenceSourceIds": ["P2", "P4"]},
+    {"id": "diff-plato-marx", "comparedWith": ["marx"], "contrast": "Plato diagnoses disorder by reference to ideal form; Marx diagnoses it through material and class relations.", "usefulForQuiz": true, "evidenceSourceIds": ["P3"]}
+  ],
+  "translationHooks": [{"id": "hook-plato-001", "hook": "理想结构师", "target": "person-card-title", "sourceClaimIds": ["claim-plato-001", "claim-plato-004"]}],
+  "quizSeeds": [
+    {"id": "quiz-plato-001", "conflict": "A team is trapped in surface-level symptoms.", "caseSeedIds": ["case-plato-001"], "optionPattern": "Step back and build the deeper model of what is really happening.", "differentiatesFrom": ["socrates", "marx", "laozi"], "sourceClaimIds": ["claim-plato-002", "claim-plato-004"]},
+    {"id": "quiz-plato-002", "conflict": "Justice is too abstract to define directly.", "caseSeedIds": ["case-plato-002"], "optionPattern": "Construct an ideal system and inspect the principle at larger scale.", "differentiatesFrom": ["socrates", "aristotle", "marx"], "sourceClaimIds": ["claim-plato-003", "claim-plato-006"]}
+  ],
+  "cardSeeds": [{"id": "card-plato-001", "candidateTitle": "理想结构师", "candidateTags": ["理念", "模型建构", "洞穴转身", "秩序感"], "oneSentenceModel": "你不满足于修补眼前的影子，而是想先找到背后那套真正成形的结构。", "sourceClaimIds": ["claim-plato-001", "claim-plato-002", "claim-plato-004"]}],
+  "riskNotes": [
+    {"id": "risk-plato-001", "category": "overclaim", "note": "容易把理想城邦写成现代政治主张。", "mitigation": "写成哲学模型，不写成政策推荐。", "severity": "medium", "sourceIds": ["P3", "P4"]},
+    {"id": "risk-plato-002", "category": "source-gap", "note": "对话人物苏格拉底不总等于柏拉图本人。", "mitigation": "写成《理想国》中的柏拉图式模型。", "severity": "medium", "sourceIds": ["P1", "P2"]}
+  ],
+  "sources": [
+    {"id": "P1", "title": "Stanford Encyclopedia of Philosophy: Plato", "url": "https://plato.stanford.edu/entries/plato/", "sourceType": "authoritative-secondary", "credibility": "high", "usedFor": ["background", "card", "safety"]},
+    {"id": "P2", "title": "Internet Encyclopedia of Philosophy: Plato", "url": "https://iep.utm.edu/plato/", "sourceType": "authoritative-secondary", "credibility": "high", "usedFor": ["background", "quiz"]},
+    {"id": "P3", "title": "IEP: Plato's Republic", "url": "https://iep.utm.edu/republic/", "sourceType": "authoritative-secondary", "credibility": "high", "usedFor": ["quiz", "card"]},
+    {"id": "P4", "title": "Project Gutenberg: The Republic", "url": "https://www.gutenberg.org/ebooks/1497", "sourceType": "primary", "credibility": "high", "usedFor": ["quiz", "card"]},
+    {"id": "P5", "title": "Britannica: The Republic", "url": "https://www.britannica.com/topic/The-Republic", "sourceType": "authoritative-secondary", "credibility": "medium", "usedFor": ["background"]}
+  ],
+  "qualityGate": {"sourceCountOk": true, "primaryOrAuthoritativeOk": true, "factInferenceSeparated": true, "supportsPersonCard": true, "supportsQuizSeeds": true, "supportsCaseQuestionStem": true, "hasRiskNotes": true, "reviewerNotes": ["Demo draft for quiz-design."]}
+}

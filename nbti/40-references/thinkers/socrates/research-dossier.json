@@ -1,0 +1,591 @@
+{
+  "id": "socrates",
+  "seriesId": "thinkers-v0",
+  "status": "DRAFT",
+  "updatedAt": "2026-05-18",
+  "person": {
+    "displayName": "苏格拉底",
+    "originalName": "Socrates",
+    "aliases": [
+      "Sokrates"
+    ],
+    "era": "469-399 BCE",
+    "domainTags": [
+      "ancient philosophy",
+      "ethics",
+      "dialogue",
+      "elenchus"
+    ],
+    "publicDomainNotes": "人物本身属于古代公共讨论对象；文本与视觉素材仍需逐项检查版权。"
+  },
+  "researchScope": {
+    "purpose": [
+      "person-card",
+      "quiz-design",
+      "report-material",
+      "safety-review"
+    ],
+    "materialMode": "PUBLIC_WEB",
+    "downstreamConsumers": [
+      "thinker-content",
+      "quiz-design",
+      "report-system",
+      "qa-safety"
+    ],
+    "knownLimitations": [
+      "Socrates wrote no surviving works.",
+      "Available evidence is mediated through Plato, Xenophon, Aristophanes and later interpretation.",
+      "The dossier models public textual presentation, not Socrates's inner psychology."
+    ]
+  },
+  "sourceSummary": {
+    "totalSources": 9,
+    "primarySources": 5,
+    "authoritativeSecondarySources": 4,
+    "ordinarySecondarySources": 0,
+    "weakOrExcludedSources": [
+      "Reddit discussions",
+      "SparkNotes",
+      "LitCharts",
+      "Wikipedia"
+    ],
+    "coverageNotes": [
+      "Strong coverage for elenchus, examined life, trial context and definition-seeking.",
+      "Need deeper specialist scholarship before final READY status."
+    ]
+  },
+  "coreConcepts": [
+    {
+      "id": "claim-socrates-001",
+      "label": "自知其无知",
+      "summary": "Wisdom begins by recognizing that one's claimed knowledge may not be knowledge.",
+      "evidenceSourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    },
+    {
+      "id": "claim-socrates-002",
+      "label": "反诘法",
+      "summary": "Tests definitions and claims through question-and-answer until contradictions or gaps appear.",
+      "evidenceSourceIds": [
+        "S2",
+        "S3",
+        "S7"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    },
+    {
+      "id": "claim-socrates-003",
+      "label": "定义优先",
+      "summary": "Moves from examples toward the general quality or definition behind a value term.",
+      "evidenceSourceIds": [
+        "S5",
+        "S6"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    }
+  ],
+  "thinkingMoves": [
+    {
+      "id": "claim-socrates-004",
+      "label": "把确信变成问题",
+      "summary": "Turns confident claims into examinable questions about definitions and reasons.",
+      "evidenceSourceIds": [
+        "S2",
+        "S5",
+        "S6"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    },
+    {
+      "id": "claim-socrates-005",
+      "label": "从对方前提出发",
+      "summary": "Uses the interlocutor's own commitments rather than imposing an external theory.",
+      "evidenceSourceIds": [
+        "S2",
+        "S7"
+      ],
+      "confidence": "medium",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    }
+  ],
+  "decisionHeuristics": [
+    {
+      "id": "claim-socrates-006",
+      "label": "不把共识当证据",
+      "summary": "A popular answer still needs to survive questioning.",
+      "evidenceSourceIds": [
+        "S2",
+        "S3"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    },
+    {
+      "id": "claim-socrates-007",
+      "label": "行动不能背叛论证",
+      "summary": "When consequences are costly, the action should still be tested against justice and wrongdoing.",
+      "evidenceSourceIds": [
+        "S4"
+      ],
+      "confidence": "medium",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    }
+  ],
+  "antiPatterns": [
+    {
+      "id": "claim-socrates-008",
+      "label": "漂亮但未经定义的答案",
+      "summary": "A fluent answer is not enough if it cannot define its central term.",
+      "evidenceSourceIds": [
+        "S5",
+        "S6"
+      ],
+      "confidence": "high",
+      "validation": {
+        "traceable": true,
+        "distinctive": true,
+        "translatable": true,
+        "lowRisk": true
+      }
+    }
+  ],
+  "typicalScenarios": [
+    {
+      "id": "scenario-socrates-001",
+      "title": "当别人说“这不是常识吗”",
+      "situation": "A group accepts a judgment because it sounds obvious.",
+      "thinkingPattern": "Ask what the key term means and what makes the judgment justified.",
+      "usefulFor": [
+        "card",
+        "quiz",
+        "report"
+      ],
+      "evidenceSourceIds": [
+        "S2",
+        "S5",
+        "S6"
+      ],
+      "riskLevel": "low"
+    },
+    {
+      "id": "scenario-socrates-002",
+      "title": "当原则和代价冲突",
+      "situation": "A person can avoid loss by doing something they regard as unjust.",
+      "thinkingPattern": "Test the action against justice before optimizing for safety or advantage.",
+      "usefulFor": [
+        "card",
+        "report"
+      ],
+      "evidenceSourceIds": [
+        "S4"
+      ],
+      "riskLevel": "medium"
+    }
+  ],
+  "differentiationPoints": [
+    {
+      "id": "diff-socrates-plato",
+      "comparedWith": [
+        "plato"
+      ],
+      "contrast": "Socrates clears false certainty through questioning; Plato more visibly builds ideal models.",
+      "usefulForQuiz": true,
+      "evidenceSourceIds": [
+        "S2",
+        "S7"
+      ]
+    },
+    {
+      "id": "diff-socrates-aristotle",
+      "comparedWith": [
+        "aristotle"
+      ],
+      "contrast": "Socrates seeks definitional clarity through dialogue; Aristotle is better suited to classification and systematic explanation.",
+      "usefulForQuiz": true,
+      "evidenceSourceIds": [
+        "S5",
+        "S6"
+      ]
+    }
+  ],
+  "translationHooks": [
+    {
+      "id": "hook-socrates-001",
+      "hook": "追问型清醒者",
+      "target": "person-card-title",
+      "sourceClaimIds": [
+        "claim-socrates-001",
+        "claim-socrates-002"
+      ]
+    },
+    {
+      "id": "hook-socrates-002",
+      "hook": "你不是急着证明自己知道，而是先把问题问到没有人能轻易糊弄过去。",
+      "target": "share-copy",
+      "sourceClaimIds": [
+        "claim-socrates-001",
+        "claim-socrates-004"
+      ]
+    }
+  ],
+  "quizSeeds": [
+    {
+      "id": "quiz-socrates-001",
+      "conflict": "Everyone agrees with a judgment, but no one can define the key term.",
+      "optionPattern": "Ask for definitions before choosing a side.",
+      "differentiatesFrom": [
+        "plato",
+        "aristotle",
+        "marx"
+      ],
+      "sourceClaimIds": [
+        "claim-socrates-002",
+        "claim-socrates-003"
+      ],
+      "caseSeedIds": [
+        "case-socrates-003",
+        "case-socrates-004"
+      ]
+    },
+    {
+      "id": "quiz-socrates-002",
+      "conflict": "A beautiful life motto sounds persuasive.",
+      "optionPattern": "Ask what assumptions it depends on and whether it survives counterexamples.",
+      "differentiatesFrom": [
+        "nietzsche",
+        "darwin",
+        "kant"
+      ],
+      "sourceClaimIds": [
+        "claim-socrates-004",
+        "claim-socrates-008"
+      ],
+      "caseSeedIds": [
+        "case-socrates-004"
+      ]
+    }
+  ],
+  "cardSeeds": [
+    {
+      "id": "card-socrates-001",
+      "candidateTitle": "追问型清醒者",
+      "candidateTags": [
+        "反诘",
+        "自知无知",
+        "定义追问",
+        "原则行动"
+      ],
+      "oneSentenceModel": "你不是急着证明自己知道，而是先把问题问到没有人能轻易糊弄过去。",
+      "sourceClaimIds": [
+        "claim-socrates-001",
+        "claim-socrates-002",
+        "claim-socrates-003"
+      ]
+    }
+  ],
+  "riskNotes": [
+    {
+      "id": "risk-socrates-001",
+      "category": "source-gap",
+      "note": "Socrates left no surviving writings; all source material is mediated.",
+      "mitigation": "Use 'public textual image/model' wording rather than direct claims about inner life.",
+      "severity": "high",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "risk-socrates-002",
+      "category": "diagnosis",
+      "note": "Questioning can be miswritten as a personality trait such as being combative.",
+      "mitigation": "Frame it as a thinking move, not a personality diagnosis.",
+      "severity": "medium",
+      "sourceIds": [
+        "S2",
+        "S7"
+      ]
+    },
+    {
+      "id": "risk-socrates-003",
+      "category": "overclaim",
+      "note": "The 'knows that he does not know' motif can be flattened into generic humility.",
+      "mitigation": "Emphasize knowledge claims and examination, not moralized modesty.",
+      "severity": "medium",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Stanford Encyclopedia of Philosophy: Socrates",
+      "url": "https://plato.stanford.edu/entries/socrates/index.html",
+      "sourceType": "authoritative-secondary",
+      "credibility": "high",
+      "usedFor": [
+        "background",
+        "safety"
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Internet Encyclopedia of Philosophy: Socrates",
+      "url": "https://iep.utm.edu/socrates/",
+      "sourceType": "authoritative-secondary",
+      "credibility": "high",
+      "usedFor": [
+        "card",
+        "quiz",
+        "safety"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Project Gutenberg: Plato, Apology",
+      "url": "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm",
+      "sourceType": "primary",
+      "credibility": "high",
+      "usedFor": [
+        "card",
+        "report",
+        "safety"
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Project Gutenberg: Plato, Crito",
+      "url": "https://www.gutenberg.org/ebooks/1657",
+      "sourceType": "primary",
+      "credibility": "high",
+      "usedFor": [
+        "card",
+        "report"
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Project Gutenberg: Plato, Euthyphro",
+      "url": "https://www.gutenberg.org/ebooks/1642.html.images",
+      "sourceType": "primary",
+      "credibility": "high",
+      "usedFor": [
+        "card",
+        "quiz"
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Project Gutenberg: Plato, Laches",
+      "url": "https://www.gutenberg.org/files/1584/1584-h/1584-h.htm",
+      "sourceType": "primary",
+      "credibility": "high",
+      "usedFor": [
+        "card",
+        "quiz"
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "Internet Encyclopedia of Philosophy: Plato",
+      "url": "https://iep.utm.edu/plato/",
+      "sourceType": "authoritative-secondary",
+      "credibility": "high",
+      "usedFor": [
+        "quiz",
+        "background"
+      ]
+    },
+    {
+      "id": "S8",
+      "title": "Perseus: Xenophon, Apology of Socrates",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0212",
+      "sourceType": "primary",
+      "credibility": "high",
+      "usedFor": [
+        "background",
+        "safety"
+      ]
+    },
+    {
+      "id": "S9",
+      "title": "Britannica: Apology by Plato",
+      "url": "https://www.britannica.com/topic/Apology-by-Plato",
+      "sourceType": "authoritative-secondary",
+      "credibility": "medium",
+      "usedFor": [
+        "background"
+      ]
+    }
+  ],
+  "qualityGate": {
+    "sourceCountOk": true,
+    "primaryOrAuthoritativeOk": true,
+    "factInferenceSeparated": false,
+    "supportsPersonCard": true,
+    "supportsQuizSeeds": true,
+    "hasRiskNotes": true,
+    "reviewerNotes": [
+      "Suitable as a first DRAFT run.",
+      "Need stricter claim normalization before scaling to all 18 thinkers."
+    ],
+    "supportsCaseQuestionStem": true
+  },
+  "caseSeeds": [
+    {
+      "id": "case-socrates-001",
+      "title": "审判中的自辩",
+      "caseType": "verified-history",
+      "historicityRisk": "medium",
+      "historicalContext": "Socrates was tried in Athens on charges including impiety and corrupting the youth.",
+      "constraints": [
+        "Possible death sentence",
+        "Public misunderstanding",
+        "Pressure to persuade a jury"
+      ],
+      "keyChoiceOrResponse": "He explains his questioning mission and refuses to rely on flattering rhetoric.",
+      "consequence": "He is condemned, making the trial a central scene for the examined life motif.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Use as a public trial scene about defending inquiry under pressure; do not claim exact inner motives.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report",
+        "safety"
+      ],
+      "evidenceSourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S9"
+      ],
+      "confidence": "high",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "case-socrates-002",
+      "title": "拒绝越狱",
+      "caseType": "textual-example",
+      "historicityRisk": "medium",
+      "historicalContext": "In Plato's Crito, Crito urges Socrates to escape prison before execution.",
+      "constraints": [
+        "Friends can arrange escape",
+        "A wrongful verdict is already in place",
+        "Escape conflicts with arguments about law and justice"
+      ],
+      "keyChoiceOrResponse": "He refuses to answer injustice with injustice and chooses to remain.",
+      "consequence": "The scene becomes a strong example of principle under cost.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Use as a principle-versus-survival decision scene; mark that it is Plato's dialogue, not neutral biography.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report",
+        "safety"
+      ],
+      "evidenceSourceIds": [
+        "S4"
+      ],
+      "confidence": "medium",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "case-socrates-003",
+      "title": "追问虔敬定义",
+      "caseType": "textual-example",
+      "historicityRisk": "medium",
+      "historicalContext": "In Plato's Euthyphro, Socrates meets someone confident about piety while Socrates himself faces an impiety charge.",
+      "constraints": [
+        "The interlocutor is confident",
+        "The topic relates to Socrates's own trial context",
+        "Religious language carries public risk"
+      ],
+      "keyChoiceOrResponse": "He asks what piety itself is, pressing beyond examples and attributes.",
+      "consequence": "The dialogue exposes gaps in confident definitions without settling a final answer.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Use for definition-seeking; avoid turning theological dispute into modern religious judgment.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report",
+        "safety"
+      ],
+      "evidenceSourceIds": [
+        "S5"
+      ],
+      "confidence": "high",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "case-socrates-004",
+      "title": "追问勇敢定义",
+      "caseType": "textual-example",
+      "historicityRisk": "low",
+      "historicalContext": "In Plato's Laches, Socrates discusses courage with military figures and elders concerned with education.",
+      "constraints": [
+        "Participants have practical authority",
+        "The initial answer relies on battlefield examples",
+        "The concept must work across cases"
+      ],
+      "keyChoiceOrResponse": "He moves from examples of courage to the shared quality that would define courage.",
+      "consequence": "Courage becomes a concept to examine rather than a simple social label.",
+      "usableAsQuestionStem": true,
+      "rewriteBoundary": "Use as a scene about moving from example to definition; avoid implying this records a modern historical transcript.",
+      "usefulFor": [
+        "quiz",
+        "card",
+        "report"
+      ],
+      "evidenceSourceIds": [
+        "S6"
+      ],
+      "confidence": "high",
+      "riskLevel": "low"
+    }
+  ]
+}

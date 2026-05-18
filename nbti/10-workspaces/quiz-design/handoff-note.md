@@ -1,0 +1,94 @@
+# Quiz Design Handoff Note
+
+更新时间：2026-05-18  
+状态：DRAFT
+
+## From
+
+工作区 / Agent：`quiz-design` / Quiz Design Agent
+
+## To
+
+建议下一站：
+
+- `scoring-system`：实现维度计分、人物匹配、回放测试。
+- `qa-safety`：审核 POC 题目风险和题目写作脚手架规则。
+- `orchestrator`：决定是否将当前 POC 纳入 `thinkers-v0` 系列内容包草案。
+
+## Summary
+
+题目设计系统已完成第一阶段搭建，并基于 5 人 demo set 完成试运行：
+
+- 苏格拉底：追问型清醒者。
+- 老子：反向松弛大师。
+- 柏拉图：理想结构师。
+- 马克思：系统拆墙人。
+- 尼采：价值爆破手。
+
+当前系统已经能把上游 `research-dossier` 与 `person-card-draft` 转为：
+
+- 维度候选。
+- 题目设计契约。
+- POC 题库。
+- 权重规则。
+- 写作脚手架。
+- 隐藏触发机制草案。
+- 样例答案矩阵。
+- 给 scoring-system 的交接说明。
+
+## Files
+
+- `README.md`
+- `demo-person-set.md`
+- `quiz-design-system.md`
+- `quiz-contract.schema.md`
+- `dimension-candidates.md`
+- `question-style-guide.md`
+- `question-writing-scaffold/`
+- `option-weighting-rules.md`
+- `question-bank-poc.md`
+- `hidden-trigger-rules-draft.md`
+- `replay-matrix-draft.md`
+- `handoff-to-scoring.md`
+- `qa-notes.md`
+
+## Decisions Made
+
+- 首版问题设计不复用 SBTI 的四轴模型，只借鉴其短场景、具体物件、轻微夸张和选项权重稳定的题感。
+- 题目测“思维动作”，不测哲学知识，也不直接问用户像哪个思想家。
+- POC 使用 6 个候选维度，后续 12+6 人物补齐后需要重新聚类。
+- 当前题目采用固定问卷 POC，不启用完整动态分支。
+- 隐藏人物触发机制先保留草案，等隐藏人物名单确定后再正式设计。
+- 写作脚手架只能改表达，不能改维度、权重、人物分叉和来源锚点。
+
+## Open Questions
+
+- 12+6 正式人物池尚未确定。
+- 6 个候选维度是否能覆盖完整思想家池，仍需后续验证。
+- `Q3_OVERPACKED_PLAN` 的 C 选项使用 future `aristotle` 占位，正式题库需替换或补齐亚里士多德材料。
+- POC 题库尚未补成机器可读 JSON。
+- 每个选项尚未补齐完整 `dimensionWeights`、`personWeights`、`explanationKeys`、`sourceClaimIds`。
+- scoring-system 尚未验证 replay matrix 是否稳定命中预期人物。
+- 隐藏触发率目标尚未用数据校准。
+
+## Risks
+
+- 当前 POC 只有 5 人，维度可能偏向这 5 人，扩展到 18 人时需要重构。
+- 部分题目涉及尼采、马克思和原则代价，需要 QA/Safety 防止误读为现实政治立场、强者崇拜或道德规训。
+- POC 题目已有趣味改写，但还未做用户测试，仍可能存在选项吸引力不均衡。
+- 未进入 READY 状态，不能作为用户可见正式题库发布。
+
+## Required Next Action
+
+建议下一步进入 `scoring-system`：
+
+1. 将 `question-bank-poc.md` 转成机器可读 POC JSON。
+2. 为 8 道题补齐选项权重和解释标签。
+3. 实现简单评分回放：直接人物权重 + 维度相似度。
+4. 跑 `replay-matrix-draft.md` 中的 5 条典型路径和 2 条混合路径。
+5. 反向标记哪些题目需要调整权重或改写选项。
+
+并行建议：
+
+- `qa-safety` 审核 `question-bank-poc.md`、`question-writing-scaffold/risk-rules.md`、`qa-notes.md`。
+- `orchestrator` 决定是否把 `quiz-contract.schema.md` 提升到 `20-contracts` 共享契约草案。
