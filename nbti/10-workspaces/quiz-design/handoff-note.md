@@ -45,6 +45,7 @@
 - `dimension-candidates.md`
 - `question-style-guide.md`
 - `question-writing-scaffold/`
+- `machine-readable/thinkers-poc-weighted-pack.json`
 - `option-weighting-rules.md`
 - `question-bank-poc.md`
 - `hidden-trigger-rules-draft.md`
@@ -66,8 +67,8 @@
 - 12+6 正式人物池尚未确定。
 - 6 个候选维度是否能覆盖完整思想家池，仍需后续验证。
 - `Q3_OVERPACKED_PLAN` 的 C 选项使用 future `aristotle` 占位，正式题库需替换或补齐亚里士多德材料。
-- POC 题库尚未补成机器可读 JSON。
-- 每个选项尚未补齐完整 `dimensionWeights`、`personWeights`、`explanationKeys`、`sourceClaimIds`。
+- POC 题库已补成机器可读 JSON，但仍为 DRAFT，需要 scoring-system 与 QA/Safety 对齐审核。
+- 每个选项已补齐 POC 级 `dimensionWeights`、`personWeights`、`explanationKeys`、`sourceClaimIds`；后续 12+6 正式池仍需重校准。
 - scoring-system 尚未验证 replay matrix 是否稳定命中预期人物。
 - 隐藏触发率目标尚未用数据校准。
 
@@ -82,9 +83,9 @@
 
 建议下一步进入 `scoring-system`：
 
-1. 将 `question-bank-poc.md` 转成机器可读 POC JSON。
-2. 为 8 道题补齐选项权重和解释标签。
-3. 实现简单评分回放：直接人物权重 + 维度相似度。
+1. 用 `machine-readable/thinkers-poc-weighted-pack.json` 替换或生成 scoring-system 的 POC fixture。
+2. 确认 scoring-system 当前回放结果是否仍稳定。
+3. 对比 scoring-system 原 `fixtures/thinkers-poc.js`，标记所有权重差异。
 4. 跑 `replay-matrix-draft.md` 中的 5 条典型路径和 2 条混合路径。
 5. 反向标记哪些题目需要调整权重或改写选项。
 

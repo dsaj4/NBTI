@@ -1,0 +1,29 @@
+{
+  "id": "thinkers-poc",
+  "version": "2026-05-20-series-pack-draft",
+  "status": "DRAFT",
+  "contentHash": "f46da1f1965ee48760c6d34fce100c49bb1341a0caa8d446d201826040e36a55",
+  "builtAt": "2026-05-20T00:00:00.000+08:00",
+  "builderVersion": "series-pack-builder-v0",
+  "files": {
+    "seriesPack": "series-pack.json",
+    "buildReport": "build-report.md",
+    "validationReport": "validation-report.md"
+  },
+  "counts": {
+    "thinkingProfiles": 5,
+    "people": 5,
+    "hiddenPeople": 0,
+    "dimensions": 6,
+    "questions": 8,
+    "replayPersonas": 7,
+    "personCards": 5,
+    "imageAssetBriefs": 5,
+    "analyticsEvents": 6
+  },
+  "validation": {
+    "status": "WARN",
+    "warnings": 4,
+    "blockers": 0
+  }
+}

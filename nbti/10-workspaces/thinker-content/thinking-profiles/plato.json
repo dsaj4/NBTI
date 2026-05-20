@@ -1,0 +1,158 @@
+{
+  "id": "thinking-profile-plato-poc-v0",
+  "personId": "plato",
+  "seriesId": "thinkers-poc",
+  "status": "DRAFT",
+  "updatedAt": "2026-05-19",
+  "display": {
+    "displayName": "柏拉图",
+    "resultName": "理想结构师",
+    "oneLineProfile": "从表面现象退后一步，先寻找更稳定的模型、结构和秩序。"
+  },
+  "measurement": {
+    "dimensionTargets": {
+      "D1_CONCEPT_VS_SITUATION": 1,
+      "D2_STRUCTURE_VS_MODEL": -2,
+      "D3_VALUE_REVALUATION": -1,
+      "D4_INTERVENTION_VS_MINIMAL_ACTION": 0,
+      "D5_PRINCIPLE_VS_DETOUR": 1,
+      "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+    },
+    "primaryDimensionIds": ["D2_STRUCTURE_VS_MODEL", "D1_CONCEPT_VS_SITUATION"],
+    "secondaryDimensionIds": ["D5_PRINCIPLE_VS_DETOUR"],
+    "expectedExplanationKeys": ["move.ideal-model", "move.classify"],
+    "confusableWithPersonIds": ["socrates", "marx"]
+  },
+  "coreMoves": [
+    {
+      "id": "ideal-model",
+      "label": "上层模型建构",
+      "description": "不满足于处理表面症状，而是先寻找背后更稳定的模型。",
+      "measurementSignal": "用户选择搭框架、找模型、校准现象，而不是只拆结构或追问词义。",
+      "reportLanguage": "你会先看这个问题背后有没有一套更清楚的结构。",
+      "sourceClaimIds": ["claim-plato-001", "claim-plato-004"]
+    },
+    {
+      "id": "cave-turn",
+      "label": "从影子转向真实结构",
+      "description": "把眼前现象视为可能的投影，试图找到让现象出现的来源。",
+      "measurementSignal": "用户面对表面补丁时选择寻找更深模型。",
+      "reportLanguage": "你不急着修影子，而是想看见影子背后的东西。",
+      "sourceClaimIds": ["claim-plato-002", "claim-plato-004"]
+    }
+  ],
+  "distinguishingMoves": [
+    {
+      "id": "plato-vs-socrates",
+      "label": "搭模型，而不是只追问定义",
+      "differentiatesFromPersonIds": ["socrates"],
+      "description": "柏拉图型会把问题放进更大模型；苏格拉底型更聚焦关键概念是否说清。",
+      "scoringSignal": "D2 低且 D1 中高支持柏拉图；D1 高且 D5 高支持苏格拉底。",
+      "sourceClaimIds": ["claim-plato-001", "claim-socrates-003"]
+    },
+    {
+      "id": "plato-vs-marx",
+      "label": "寻找理想结构，而不是揭露利益结构",
+      "differentiatesFromPersonIds": ["marx"],
+      "description": "柏拉图型倾向上层建模；马克思型倾向拆解表象背后的生产关系和代价。",
+      "scoringSignal": "D2 低支持柏拉图，D2 高支持马克思。",
+      "sourceClaimIds": ["claim-plato-004", "claim-marx-004"]
+    }
+  ],
+  "antiPatterns": [
+    {
+      "id": "plato-antipattern-direct-structure-blame",
+      "label": "直接归因到利益结构",
+      "description": "用户不搭上层模型，而是直接追问谁受益、谁付代价。",
+      "shouldReduceMatchForPersonIds": ["plato"],
+      "expectedDimensionDirection": {
+        "D2_STRUCTURE_VS_MODEL": "high",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": "low"
+      },
+      "sourceClaimIds": ["claim-marx-004", "claim-marx-005"]
+    },
+    {
+      "id": "plato-antipattern-low-intervention-flow",
+      "label": "顺势留白",
+      "description": "用户倾向减少动作、顺势绕行，而不是抽象建模。",
+      "shouldReduceMatchForPersonIds": ["plato"],
+      "expectedDimensionDirection": {
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": "low",
+        "D5_PRINCIPLE_VS_DETOUR": "low"
+      },
+      "sourceClaimIds": ["claim-laozi-003"]
+    }
+  ],
+  "quizSeeds": [
+    {
+      "id": "quiz-seed-plato-surface-patch",
+      "conflict": "团队忙着给表面症状贴补丁。",
+      "expectedChoicePattern": "退后一步，建立背后的模型或结构骨架。",
+      "avoidChoicePattern": "直接找利益结构、减少动作或只问词义。",
+      "targetDimensionIds": ["D2_STRUCTURE_VS_MODEL"],
+      "differentiatesFromPersonIds": ["marx", "laozi", "socrates"],
+      "sourceClaimIds": ["claim-plato-001", "claim-plato-002", "claim-plato-004"],
+      "caseSeedIds": ["case-plato-001"]
+    },
+    {
+      "id": "quiz-seed-plato-overpacked-plan",
+      "conflict": "一个方案塞满功能，缺少清楚的骨架。",
+      "expectedChoicePattern": "画出核心模型，区分骨架和装饰。",
+      "avoidChoicePattern": "只删减留白或只追问定义。",
+      "targetDimensionIds": ["D2_STRUCTURE_VS_MODEL", "D1_CONCEPT_VS_SITUATION"],
+      "differentiatesFromPersonIds": ["laozi", "socrates"],
+      "sourceClaimIds": ["claim-plato-001", "claim-plato-004"],
+      "caseSeedIds": ["case-plato-001"]
+    }
+  ],
+  "reportSeeds": [
+    {
+      "id": "report-seed-plato-ideal-model",
+      "explanationKey": "move.ideal-model",
+      "userFacingClaim": "你不满足于表面修补，会先找更稳定的模型。",
+      "allowedLanguage": ["上层模型", "结构骨架", "洞穴寓言式转身"],
+      "forbiddenLanguage": ["脱离现实", "优越", "真实内心"],
+      "sourceClaimIds": ["claim-plato-001", "claim-plato-004"]
+    },
+    {
+      "id": "report-seed-plato-classify",
+      "explanationKey": "move.classify",
+      "userFacingClaim": "你会把混乱现象放进可讨论的结构中。",
+      "allowedLanguage": ["分类", "框架", "校准现实"],
+      "forbiddenLanguage": ["政治理想国断言", "现实配不上你", "人物授权"],
+      "sourceClaimIds": ["claim-plato-004", "claim-plato-006"]
+    }
+  ],
+  "visualSeeds": [
+    {
+      "id": "visual-seed-plato-cave-model",
+      "visualIntent": "表现影子、模型和转身，不做写实柏拉图肖像。",
+      "symbols": ["cave shadow", "sun outside frame", "geometric model", "structured grid"],
+      "compositionHints": ["surface layer versus model layer", "clean diagrammatic depth", "abstract light transition"],
+      "avoidVisuals": ["realistic Plato portrait", "political utopia imagery", "religious revelation"],
+      "sourceClaimIds": ["claim-plato-001", "claim-plato-002"],
+      "riskNoteIds": ["risk-plato-001", "risk-plato-002"]
+    }
+  ],
+  "riskNotes": [
+    {
+      "id": "thinking-risk-plato-001",
+      "riskLevel": "medium",
+      "risk": "柏拉图相关表达容易被写成现实政治立场或理想国断言。",
+      "mitigation": "只使用模型、结构和认知转向，不做现代政治类比。",
+      "appliesTo": ["report", "image", "share"]
+    }
+  ],
+  "traceability": {
+    "sourceDossierId": "plato",
+    "sourcePersonCardId": "person-card-plato-v0",
+    "sourceClaimIds": ["claim-plato-001", "claim-plato-002", "claim-plato-003", "claim-plato-004", "claim-plato-006"],
+    "caseSeedIds": ["case-plato-001"],
+    "riskNoteIds": ["risk-plato-001", "risk-plato-002"],
+    "sourceIds": ["P1", "P2", "P3", "P4", "P5"]
+  },
+  "quality": {
+    "coverageNotes": ["当前画像覆盖上层建模和洞穴寓言式认知转向。"],
+    "openQuestions": ["Q3 选项 C 使用 move.classify 且给马克思/柏拉图弱加分，正式版需确认是否保留。"]
+  }
+}

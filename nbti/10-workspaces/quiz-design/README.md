@@ -37,6 +37,7 @@ Quiz Design Agent
 - `dimension-candidates.md`：基于 5 人 demo set 的首版思维维度候选。
 - `question-style-guide.md`：题干、选项、语气、风险改写规则。
 - `question-writing-scaffold/`：题目写作脚手架，用于在不削弱评估效力的前提下提升趣味、画面感和易答性。
+- `machine-readable/`：quiz-design 侧机器可读题库与权重输出，供 scoring-system 对齐。
 - `option-weighting-rules.md`：维度权重、人物权重、解释标签和覆盖规则。
 - `question-bank-poc.md`：5 人 proof-of-concept 题库草案。
 - `hidden-trigger-rules-draft.md`：隐藏人物触发规则设计占位。

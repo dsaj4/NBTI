@@ -1,0 +1,3695 @@
+{
+  "id": "thinkers-poc",
+  "version": "2026-05-20-series-pack-draft",
+  "status": "DRAFT",
+  "authority": "series-pack",
+  "metadata": {
+    "title": "思想家系列 POC",
+    "subtitle": "5 人可测思维画像闭环草案",
+    "audience": "年轻化泛流量用户，用趣味测试理解自己的公开思维模式倾向",
+    "description": "基于 5 位思想家的公开文本抽象出可测思维画像，并打通题目、评分、报告和视觉 brief。",
+    "entrySurface": "internal-preview",
+    "visionTreeUrl": "http://visiontreeai.com/",
+    "defaultLocale": "zh-CN"
+  },
+  "build": {
+    "buildId": "thinkers-poc-2026-05-20-series-pack-draft",
+    "builtAt": "2026-05-20T00:00:00.000+08:00",
+    "builderVersion": "series-pack-builder-v0",
+    "contentHash": "f46da1f1965ee48760c6d34fce100c49bb1341a0caa8d446d201826040e36a55",
+    "validationStatus": "WARN",
+    "warnings": [
+      "series pack is DRAFT and cannot be published without QA/Safety review",
+      "reportCopyMap contains hiddenRuleFragments but hiddenPeople/hiddenTriggerRules are not enabled in this POC pack",
+      "imageAssetBriefs are DRAFT; visual assets are not publish-ready",
+      "one or more sourceRefs are DRAFT"
+    ],
+    "blockers": []
+  },
+  "sourceRefs": [
+    {
+      "workspace": "quiz-design",
+      "path": "nbti/10-workspaces/quiz-design/machine-readable/thinkers-poc-weighted-pack.json",
+      "status": "DRAFT",
+      "role": "quiz-pack"
+    },
+    {
+      "workspace": "scoring-system",
+      "path": "nbti/10-workspaces/scoring-system/src/scoring.js",
+      "status": "DRAFT",
+      "role": "scoring-config"
+    },
+    {
+      "workspace": "report-system",
+      "path": "nbti/10-workspaces/report-system/fixtures/thinkers-poc-report.js",
+      "status": "DRAFT",
+      "role": "report-copy"
+    },
+    {
+      "workspace": "image-asset-system",
+      "path": "nbti/10-workspaces/image-asset-system/examples.md",
+      "status": "DRAFT",
+      "role": "image-brief"
+    },
+    {
+      "workspace": "thinker-content",
+      "path": "nbti/10-workspaces/thinker-content/thinking-profiles/laozi.json",
+      "status": "DRAFT",
+      "role": "thinking-profile"
+    },
+    {
+      "workspace": "thinker-content",
+      "path": "nbti/10-workspaces/thinker-content/thinking-profiles/marx.json",
+      "status": "DRAFT",
+      "role": "thinking-profile"
+    },
+    {
+      "workspace": "thinker-content",
+      "path": "nbti/10-workspaces/thinker-content/thinking-profiles/nietzsche.json",
+      "status": "DRAFT",
+      "role": "thinking-profile"
+    },
+    {
+      "workspace": "thinker-content",
+      "path": "nbti/10-workspaces/thinker-content/thinking-profiles/plato.json",
+      "status": "DRAFT",
+      "role": "thinking-profile"
+    },
+    {
+      "workspace": "thinker-content",
+      "path": "nbti/10-workspaces/thinker-content/thinking-profiles/socrates.json",
+      "status": "DRAFT",
+      "role": "thinking-profile"
+    }
+  ],
+  "thinkingProfiles": [
+    {
+      "id": "thinking-profile-laozi-poc-v0",
+      "personId": "laozi",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "updatedAt": "2026-05-19",
+      "display": {
+        "displayName": "老子",
+        "resultName": "反向松弛大师",
+        "oneLineProfile": "先识别过度用力，再用留白、低位和顺势让系统恢复弹性。"
+      },
+      "measurement": {
+        "dimensionTargets": {
+          "D1_CONCEPT_VS_SITUATION": -2,
+          "D2_STRUCTURE_VS_MODEL": 0,
+          "D3_VALUE_REVALUATION": -1,
+          "D4_INTERVENTION_VS_MINIMAL_ACTION": -2,
+          "D5_PRINCIPLE_VS_DETOUR": -2,
+          "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+        },
+        "primaryDimensionIds": [
+          "D4_INTERVENTION_VS_MINIMAL_ACTION",
+          "D5_PRINCIPLE_VS_DETOUR"
+        ],
+        "secondaryDimensionIds": [
+          "D1_CONCEPT_VS_SITUATION"
+        ],
+        "expectedExplanationKeys": [
+          "move.reduce-intervention",
+          "move.empty-space",
+          "move.flexible-detour"
+        ],
+        "confusableWithPersonIds": [
+          "socrates",
+          "plato"
+        ]
+      },
+      "coreMoves": [
+        {
+          "id": "reduce-intervention",
+          "label": "减少强行干预",
+          "description": "先识别问题是否因为过度控制而变得更僵。",
+          "measurementSignal": "用户选择少做、放松控制或等待系统露出出口。",
+          "reportLanguage": "你能看见有些问题是被过度处理出来的。",
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-laozi-004"
+          ]
+        },
+        {
+          "id": "flexible-detour",
+          "label": "柔性绕行",
+          "description": "不把胜负押在硬碰硬上，而是寻找低位、柔软、顺势的路径。",
+          "measurementSignal": "用户在冲突或边界问题里选择绕开阻力，而不是正面硬扛。",
+          "reportLanguage": "你倾向用更低、更软的路径处理阻力。",
+          "sourceClaimIds": [
+            "claim-laozi-003",
+            "claim-laozi-006"
+          ]
+        },
+        {
+          "id": "empty-space",
+          "label": "留白与缓冲",
+          "description": "把空白、缓冲和不做视为实际功能，而不是缺失。",
+          "measurementSignal": "用户在过满计划中选择删减、留白、降噪。",
+          "reportLanguage": "你会给系统留呼吸口。",
+          "sourceClaimIds": [
+            "claim-laozi-005",
+            "claim-laozi-006"
+          ]
+        }
+      ],
+      "distinguishingMoves": [
+        {
+          "id": "laozi-vs-socrates",
+          "label": "先松开，而不是先追问",
+          "differentiatesFromPersonIds": [
+            "socrates"
+          ],
+          "description": "老子型面对混乱更倾向减少动作；苏格拉底型更倾向追问定义和正当性。",
+          "scoringSignal": "D4 低、D5 低支持老子；D1 高、D5 高支持苏格拉底。",
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-socrates-003"
+          ]
+        },
+        {
+          "id": "laozi-vs-marx",
+          "label": "给系统降噪，而不是拆出结构矛盾",
+          "differentiatesFromPersonIds": [
+            "marx"
+          ],
+          "description": "老子型会减少干预和控制；马克思型会追问背后的制度、关系和代价。",
+          "scoringSignal": "D4 低支持老子，D2 高且 D4 高支持马克思。",
+          "sourceClaimIds": [
+            "claim-laozi-004",
+            "claim-marx-004"
+          ]
+        }
+      ],
+      "antiPatterns": [
+        {
+          "id": "laozi-antipattern-principle-hardline",
+          "label": "原则硬扛",
+          "description": "用户优先坚持边界并正面承担成本，不寻找柔性路径。",
+          "shouldReduceMatchForPersonIds": [
+            "laozi"
+          ],
+          "expectedDimensionDirection": {
+            "D5_PRINCIPLE_VS_DETOUR": "high"
+          },
+          "sourceClaimIds": [
+            "claim-socrates-006"
+          ]
+        },
+        {
+          "id": "laozi-antipattern-direct-intervention",
+          "label": "主动强介入",
+          "description": "用户选择加规则、加强控制、推动结构变化，而不是降噪。",
+          "shouldReduceMatchForPersonIds": [
+            "laozi"
+          ],
+          "expectedDimensionDirection": {
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": "high"
+          },
+          "sourceClaimIds": [
+            "claim-marx-004"
+          ]
+        }
+      ],
+      "quizSeeds": [
+        {
+          "id": "quiz-seed-laozi-overpacked",
+          "conflict": "计划被功能、目标和时间表塞满，越调越紧。",
+          "expectedChoicePattern": "先删减、留白、降低干预，让系统恢复弹性。",
+          "avoidChoicePattern": "继续加结构、加原则、加控制。",
+          "targetDimensionIds": [
+            "D4_INTERVENTION_VS_MINIMAL_ACTION",
+            "D5_PRINCIPLE_VS_DETOUR"
+          ],
+          "differentiatesFromPersonIds": [
+            "plato",
+            "socrates",
+            "marx"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-005",
+            "claim-laozi-006"
+          ],
+          "caseSeedIds": [
+            "case-laozi-003"
+          ]
+        },
+        {
+          "id": "quiz-seed-laozi-strong-opponent",
+          "conflict": "对方想把局面推成正面对抗。",
+          "expectedChoicePattern": "退到低处绕开阻力，不把胜负押在硬碰硬上。",
+          "avoidChoicePattern": "正面原则硬扛或把冲突升级为结构斗争。",
+          "targetDimensionIds": [
+            "D5_PRINCIPLE_VS_DETOUR",
+            "D4_INTERVENTION_VS_MINIMAL_ACTION"
+          ],
+          "differentiatesFromPersonIds": [
+            "socrates",
+            "marx",
+            "nietzsche"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-003",
+            "claim-laozi-004"
+          ],
+          "caseSeedIds": [
+            "case-laozi-003"
+          ]
+        }
+      ],
+      "reportSeeds": [
+        {
+          "id": "report-seed-laozi-reduce-intervention",
+          "explanationKey": "move.reduce-intervention",
+          "userFacingClaim": "你会注意到有些问题越处理越乱。",
+          "allowedLanguage": [
+            "减少干预",
+            "留出弹性",
+            "给局面降噪"
+          ],
+          "forbiddenLanguage": [
+            "摆烂",
+            "无能",
+            "逃避责任"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-laozi-004"
+          ]
+        },
+        {
+          "id": "report-seed-laozi-flexible-detour",
+          "explanationKey": "move.flexible-detour",
+          "userFacingClaim": "你会寻找绕开硬阻力的路径。",
+          "allowedLanguage": [
+            "柔性绕行",
+            "顺势",
+            "低位处理"
+          ],
+          "forbiddenLanguage": [
+            "没有原则",
+            "消极",
+            "真实内心"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-003",
+            "claim-laozi-006"
+          ]
+        }
+      ],
+      "visualSeeds": [
+        {
+          "id": "visual-seed-laozi-water",
+          "visualIntent": "表现水、留白、绕开硬石的思维动作，而不是仙风道骨肖像。",
+          "symbols": [
+            "flowing water",
+            "empty space",
+            "soft curve around stone",
+            "breathing margin"
+          ],
+          "compositionHints": [
+            "calm movement",
+            "low-position flow",
+            "minimal but intentional layout"
+          ],
+          "avoidVisuals": [
+            "realistic Laozi portrait",
+            "mystical deity look",
+            "overly religious symbols"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-003",
+            "claim-laozi-005"
+          ],
+          "riskNoteIds": [
+            "risk-laozi-001",
+            "risk-laozi-002"
+          ]
+        }
+      ],
+      "riskNotes": [
+        {
+          "id": "thinking-risk-laozi-001",
+          "riskLevel": "medium",
+          "risk": "容易把无为误写成不行动、摆烂或逃避。",
+          "mitigation": "强调减少不必要干预和系统弹性，不写成消极退缩。",
+          "appliesTo": [
+            "quiz",
+            "report",
+            "share"
+          ]
+        }
+      ],
+      "traceability": {
+        "sourceDossierId": "laozi",
+        "sourcePersonCardId": "person-card-laozi-v0",
+        "sourceClaimIds": [
+          "claim-laozi-001",
+          "claim-laozi-002",
+          "claim-laozi-003",
+          "claim-laozi-004",
+          "claim-laozi-005",
+          "claim-laozi-006"
+        ],
+        "caseSeedIds": [
+          "case-laozi-003"
+        ],
+        "riskNoteIds": [
+          "risk-laozi-001",
+          "risk-laozi-002",
+          "risk-laozi-003"
+        ],
+        "sourceIds": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+        ]
+      },
+      "quality": {
+        "coverageNotes": [
+          "当前画像覆盖低干预、绕行、留白三组主要信号。"
+        ],
+        "openQuestions": [
+          "正式 READY 前需确认老子与柏拉图在 Q3 的过满计划题中是否有足够区分。"
+        ]
+      }
+    },
+    {
+      "id": "thinking-profile-marx-poc-v0",
+      "personId": "marx",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "updatedAt": "2026-05-19",
+      "display": {
+        "displayName": "马克思",
+        "resultName": "系统拆墙人",
+        "oneLineProfile": "把反复出现的问题还原到结构、关系、生产和代价。"
+      },
+      "measurement": {
+        "dimensionTargets": {
+          "D1_CONCEPT_VS_SITUATION": 0,
+          "D2_STRUCTURE_VS_MODEL": 2,
+          "D3_VALUE_REVALUATION": 0,
+          "D4_INTERVENTION_VS_MINIMAL_ACTION": 2,
+          "D5_PRINCIPLE_VS_DETOUR": 0,
+          "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -2
+        },
+        "primaryDimensionIds": [
+          "D2_STRUCTURE_VS_MODEL",
+          "D4_INTERVENTION_VS_MINIMAL_ACTION",
+          "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+        ],
+        "secondaryDimensionIds": [
+          "D1_CONCEPT_VS_SITUATION"
+        ],
+        "expectedExplanationKeys": [
+          "move.structure-backside",
+          "move.structure-pressure",
+          "move.structure-conflict"
+        ],
+        "confusableWithPersonIds": [
+          "plato",
+          "nietzsche"
+        ]
+      },
+      "coreMoves": [
+        {
+          "id": "structure-backside",
+          "label": "表象背面追问",
+          "description": "不把问题停在个人表现或物品表面，而是追问背后的关系、流程和代价。",
+          "measurementSignal": "用户选择看谁受益、谁付代价、什么结构让问题反复出现。",
+          "reportLanguage": "你会把重复问题还原到结构和关系里。",
+          "sourceClaimIds": [
+            "claim-marx-001",
+            "claim-marx-004",
+            "claim-marx-005"
+          ]
+        },
+        {
+          "id": "structure-pressure",
+          "label": "结构压力识别",
+          "description": "识别个体选择如何被更大的制度、分工和激励塑造。",
+          "measurementSignal": "用户不急着责怪个人，而是找共同结构如何塑造选择。",
+          "reportLanguage": "你会先看是哪堵看不见的墙把大家推成这样。",
+          "sourceClaimIds": [
+            "claim-marx-004",
+            "claim-marx-006"
+          ]
+        }
+      ],
+      "distinguishingMoves": [
+        {
+          "id": "marx-vs-plato",
+          "label": "拆表象背后的关系，而不是建理想模型",
+          "differentiatesFromPersonIds": [
+            "plato"
+          ],
+          "description": "马克思型追问生产关系和代价；柏拉图型寻找上层模型和理想结构。",
+          "scoringSignal": "D2 高支持马克思，D2 低支持柏拉图。",
+          "sourceClaimIds": [
+            "claim-marx-004",
+            "claim-plato-001"
+          ]
+        },
+        {
+          "id": "marx-vs-nietzsche",
+          "label": "看共同结构，而不是自我重估",
+          "differentiatesFromPersonIds": [
+            "nietzsche"
+          ],
+          "description": "马克思型追问共同结构如何塑造选择；尼采型追问价值来源与自我超越。",
+          "scoringSignal": "D6 低支持马克思，D6 高支持尼采。",
+          "sourceClaimIds": [
+            "claim-marx-004",
+            "claim-nietzsche-002"
+          ]
+        }
+      ],
+      "antiPatterns": [
+        {
+          "id": "marx-antipattern-individual-moral-blame",
+          "label": "个人道德归因",
+          "description": "用户把反复问题主要解释为某个人不够努力或不可靠。",
+          "shouldReduceMatchForPersonIds": [
+            "marx"
+          ],
+          "expectedDimensionDirection": {
+            "D2_STRUCTURE_VS_MODEL": "mid"
+          },
+          "sourceClaimIds": [
+            "claim-marx-004"
+          ]
+        },
+        {
+          "id": "marx-antipattern-self-creation",
+          "label": "把问题改写为自我创造",
+          "description": "用户把冲突主要理解为重新定义自己，而不是结构分析。",
+          "shouldReduceMatchForPersonIds": [
+            "marx"
+          ],
+          "expectedDimensionDirection": {
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": "high",
+            "D3_VALUE_REVALUATION": "high"
+          },
+          "sourceClaimIds": [
+            "claim-nietzsche-002",
+            "claim-nietzsche-004"
+          ]
+        }
+      ],
+      "quizSeeds": [
+        {
+          "id": "quiz-seed-marx-repeated-failure",
+          "conflict": "同一个团队第三次掉进同一个坑，大家开始责怪个人。",
+          "expectedChoicePattern": "看是什么结构让不同的人做出相似选择。",
+          "avoidChoicePattern": "只定义不可靠、只重估价值或减少干预。",
+          "targetDimensionIds": [
+            "D2_STRUCTURE_VS_MODEL",
+            "D4_INTERVENTION_VS_MINIMAL_ACTION"
+          ],
+          "differentiatesFromPersonIds": [
+            "socrates",
+            "nietzsche",
+            "laozi"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-001",
+            "claim-marx-004",
+            "claim-marx-006"
+          ],
+          "caseSeedIds": [
+            "case-marx-001"
+          ]
+        },
+        {
+          "id": "quiz-seed-marx-hidden-relations",
+          "conflict": "一个漂亮产品或方案遮住了背后的劳动、关系和激励。",
+          "expectedChoicePattern": "追问谁生产、谁受益、谁承担代价。",
+          "avoidChoicePattern": "只看模型美感或个人生命强度。",
+          "targetDimensionIds": [
+            "D2_STRUCTURE_VS_MODEL",
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+          ],
+          "differentiatesFromPersonIds": [
+            "plato",
+            "nietzsche"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-003",
+            "claim-marx-005"
+          ],
+          "caseSeedIds": [
+            "case-marx-001"
+          ]
+        }
+      ],
+      "reportSeeds": [
+        {
+          "id": "report-seed-marx-structure-backside",
+          "explanationKey": "move.structure-backside",
+          "userFacingClaim": "你会追问现象背后的流程、关系和代价。",
+          "allowedLanguage": [
+            "结构背面",
+            "重复问题",
+            "关系和代价"
+          ],
+          "forbiddenLanguage": [
+            "现实政治立场",
+            "阶级标签化用户",
+            "你真实想法是"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-001",
+            "claim-marx-004"
+          ]
+        },
+        {
+          "id": "report-seed-marx-structure-pressure",
+          "explanationKey": "move.structure-pressure",
+          "userFacingClaim": "你会识别共同结构如何塑造个体选择。",
+          "allowedLanguage": [
+            "结构压力",
+            "共同条件",
+            "系统性反复"
+          ],
+          "forbiddenLanguage": [
+            "政治动员",
+            "仇恨表达",
+            "授权背书"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-004",
+            "claim-marx-006"
+          ]
+        }
+      ],
+      "visualSeeds": [
+        {
+          "id": "visual-seed-marx-structure-map",
+          "visualIntent": "表现墙后结构、关系图、隐藏流程，而不是政治宣传图像。",
+          "symbols": [
+            "wall cutaway",
+            "relation map",
+            "production flow",
+            "hidden layer diagram"
+          ],
+          "compositionHints": [
+            "surface card peeled back",
+            "visible system diagram",
+            "strong but neutral contrast"
+          ],
+          "avoidVisuals": [
+            "propaganda poster style",
+            "realistic Marx portrait",
+            "party symbols",
+            "conflict violence"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-001",
+            "claim-marx-004",
+            "claim-marx-005"
+          ],
+          "riskNoteIds": [
+            "risk-marx-001",
+            "risk-marx-002"
+          ]
+        }
+      ],
+      "riskNotes": [
+        {
+          "id": "thinking-risk-marx-001",
+          "riskLevel": "high",
+          "risk": "马克思相关内容容易被理解为现实政治立场或宣传。",
+          "mitigation": "只表达结构分析这一思维动作，不使用政治动员、阵营化或仇恨表达。",
+          "appliesTo": [
+            "quiz",
+            "report",
+            "image",
+            "share"
+          ]
+        }
+      ],
+      "traceability": {
+        "sourceDossierId": "marx",
+        "sourcePersonCardId": "person-card-marx-v0",
+        "sourceClaimIds": [
+          "claim-marx-001",
+          "claim-marx-003",
+          "claim-marx-004",
+          "claim-marx-005",
+          "claim-marx-006"
+        ],
+        "caseSeedIds": [
+          "case-marx-001"
+        ],
+        "riskNoteIds": [
+          "risk-marx-001",
+          "risk-marx-002"
+        ],
+        "sourceIds": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ]
+      },
+      "quality": {
+        "coverageNotes": [
+          "当前画像覆盖结构归因、表象背面和共同结构三个主要评分信号。"
+        ],
+        "openQuestions": [
+          "正式 READY 前需 QA/Safety 审核所有分享卡和视觉素材，避免政治化。"
+        ]
+      }
+    },
+    {
+      "id": "thinking-profile-nietzsche-poc-v0",
+      "personId": "nietzsche",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "updatedAt": "2026-05-19",
+      "display": {
+        "displayName": "尼采",
+        "resultName": "价值爆破手",
+        "oneLineProfile": "追问价值从哪里来，并把危机当成重新定义自己的机会。"
+      },
+      "measurement": {
+        "dimensionTargets": {
+          "D1_CONCEPT_VS_SITUATION": 0,
+          "D2_STRUCTURE_VS_MODEL": 0,
+          "D3_VALUE_REVALUATION": 2,
+          "D4_INTERVENTION_VS_MINIMAL_ACTION": 2,
+          "D5_PRINCIPLE_VS_DETOUR": 0,
+          "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
+        },
+        "primaryDimensionIds": [
+          "D3_VALUE_REVALUATION",
+          "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+        ],
+        "secondaryDimensionIds": [
+          "D4_INTERVENTION_VS_MINIMAL_ACTION"
+        ],
+        "expectedExplanationKeys": [
+          "move.value-genealogy",
+          "move.self-overcome"
+        ],
+        "confusableWithPersonIds": [
+          "socrates",
+          "marx",
+          "plato"
+        ]
+      },
+      "coreMoves": [
+        {
+          "id": "value-genealogy",
+          "label": "价值来源追问",
+          "description": "不直接接受某套价值判断，而是追问它从哪里来、服务什么生命状态。",
+          "measurementSignal": "用户选择追溯价值来源，而不是只服从规范或分析结构。",
+          "reportLanguage": "你会先问这套价值是谁写的，以及它让人更有生命力还是更听话。",
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-003",
+            "claim-nietzsche-004"
+          ]
+        },
+        {
+          "id": "self-overcome",
+          "label": "自我超越",
+          "description": "把冲突或危机理解为重写自我和价值坐标的机会。",
+          "measurementSignal": "用户选择以自我创造和生命强度为判断标准。",
+          "reportLanguage": "你更愿意借这个节点重新定义自己要成为什么。",
+          "sourceClaimIds": [
+            "claim-nietzsche-002",
+            "claim-nietzsche-005"
+          ]
+        }
+      ],
+      "distinguishingMoves": [
+        {
+          "id": "nietzsche-vs-socrates",
+          "label": "追问价值来源，而不是概念定义",
+          "differentiatesFromPersonIds": [
+            "socrates"
+          ],
+          "description": "尼采型追问价值谱系和生命状态；苏格拉底型追问定义和正当性。",
+          "scoringSignal": "D3 高、D6 高支持尼采；D1 高、D5 高支持苏格拉底。",
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-socrates-003"
+          ]
+        },
+        {
+          "id": "nietzsche-vs-marx",
+          "label": "自我重估，而不是共同结构归因",
+          "differentiatesFromPersonIds": [
+            "marx"
+          ],
+          "description": "尼采型把危机看成价值与自我创造问题；马克思型把问题放回共同结构。",
+          "scoringSignal": "D6 高支持尼采，D6 低支持马克思。",
+          "sourceClaimIds": [
+            "claim-nietzsche-002",
+            "claim-marx-004"
+          ]
+        }
+      ],
+      "antiPatterns": [
+        {
+          "id": "nietzsche-antipattern-norm-obedience",
+          "label": "规范承接",
+          "description": "用户接受既有价值判断，不追问来源和生命状态。",
+          "shouldReduceMatchForPersonIds": [
+            "nietzsche"
+          ],
+          "expectedDimensionDirection": {
+            "D3_VALUE_REVALUATION": "low"
+          },
+          "sourceClaimIds": [
+            "claim-nietzsche-001"
+          ]
+        },
+        {
+          "id": "nietzsche-antipattern-common-structure-first",
+          "label": "共同结构优先",
+          "description": "用户把问题主要归因于制度、流程和共同结构，而不是价值重估。",
+          "shouldReduceMatchForPersonIds": [
+            "nietzsche"
+          ],
+          "expectedDimensionDirection": {
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": "low",
+            "D2_STRUCTURE_VS_MODEL": "high"
+          },
+          "sourceClaimIds": [
+            "claim-marx-004"
+          ]
+        }
+      ],
+      "quizSeeds": [
+        {
+          "id": "quiz-seed-nietzsche-value-rule",
+          "conflict": "一个流行价值看起来高尚，但也让人不舒服。",
+          "expectedChoicePattern": "追问这套价值从哪里来，服务什么生命状态。",
+          "avoidChoicePattern": "只定义词义、只看结构受益者或先顺势退让。",
+          "targetDimensionIds": [
+            "D3_VALUE_REVALUATION",
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+          ],
+          "differentiatesFromPersonIds": [
+            "socrates",
+            "marx",
+            "laozi"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-004"
+          ],
+          "caseSeedIds": [
+            "case-nietzsche-002"
+          ]
+        },
+        {
+          "id": "quiz-seed-nietzsche-transformation",
+          "conflict": "你可以保持安全，也可以付出代价重写自己。",
+          "expectedChoicePattern": "选择那个能让自己更真实、更有力量的方向。",
+          "avoidChoicePattern": "只守原则、只绕行或只看共同结构。",
+          "targetDimensionIds": [
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE",
+            "D3_VALUE_REVALUATION"
+          ],
+          "differentiatesFromPersonIds": [
+            "socrates",
+            "laozi",
+            "marx"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-002",
+            "claim-nietzsche-005"
+          ],
+          "caseSeedIds": [
+            "case-nietzsche-001",
+            "case-nietzsche-003"
+          ]
+        }
+      ],
+      "reportSeeds": [
+        {
+          "id": "report-seed-nietzsche-value-genealogy",
+          "explanationKey": "move.value-genealogy",
+          "userFacingClaim": "你会追问价值判断的来源，而不是只接受标签。",
+          "allowedLanguage": [
+            "价值来源",
+            "重估",
+            "生命力"
+          ],
+          "forbiddenLanguage": [
+            "强者崇拜",
+            "蔑视他人",
+            "危险冲动"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-004"
+          ]
+        },
+        {
+          "id": "report-seed-nietzsche-self-overcome",
+          "explanationKey": "move.self-overcome",
+          "userFacingClaim": "你会把危机看成重新定义自己的机会。",
+          "allowedLanguage": [
+            "自我超越",
+            "重写自己",
+            "生命强度"
+          ],
+          "forbiddenLanguage": [
+            "伤害他人",
+            "反社会",
+            "授权背书"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-002",
+            "claim-nietzsche-005"
+          ]
+        }
+      ],
+      "visualSeeds": [
+        {
+          "id": "visual-seed-nietzsche-value-fracture",
+          "visualIntent": "表现价值裂纹、重估和自我重写，而不是阴暗危险或强者崇拜。",
+          "symbols": [
+            "cracked value tablet",
+            "rewriting line",
+            "bright rupture",
+            "mirror transformation"
+          ],
+          "compositionHints": [
+            "energetic but controlled",
+            "value layer breaking open",
+            "clear card hierarchy"
+          ],
+          "avoidVisuals": [
+            "violent explosion",
+            "superman imagery",
+            "realistic Nietzsche portrait",
+            "dark cult tone"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-002"
+          ],
+          "riskNoteIds": [
+            "risk-nietzsche-001",
+            "risk-nietzsche-002"
+          ]
+        }
+      ],
+      "riskNotes": [
+        {
+          "id": "thinking-risk-nietzsche-001",
+          "riskLevel": "high",
+          "risk": "尼采相关内容容易被误写成强者崇拜、蔑视或危险叛逆。",
+          "mitigation": "强调价值来源追问和自我超越，不使用伤害、优越、支配他人的表达。",
+          "appliesTo": [
+            "quiz",
+            "report",
+            "image",
+            "share"
+          ]
+        }
+      ],
+      "traceability": {
+        "sourceDossierId": "nietzsche",
+        "sourcePersonCardId": "person-card-nietzsche-v0",
+        "sourceClaimIds": [
+          "claim-nietzsche-001",
+          "claim-nietzsche-002",
+          "claim-nietzsche-003",
+          "claim-nietzsche-004",
+          "claim-nietzsche-006"
+        ],
+        "caseSeedIds": [
+          "case-nietzsche-001",
+          "case-nietzsche-002",
+          "case-nietzsche-003"
+        ],
+        "riskNoteIds": [
+          "risk-nietzsche-001",
+          "risk-nietzsche-002"
+        ],
+        "sourceIds": [
+          "N1",
+          "N2",
+          "N3",
+          "N4",
+          "N5"
+        ]
+      },
+      "quality": {
+        "coverageNotes": [
+          "当前画像覆盖价值谱系、自我超越和自我创造方向。"
+        ],
+        "openQuestions": [
+          "正式 READY 前需确认所有视觉 prompt 避免强者崇拜和危险叛逆氛围。"
+        ]
+      }
+    },
+    {
+      "id": "thinking-profile-plato-poc-v0",
+      "personId": "plato",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "updatedAt": "2026-05-19",
+      "display": {
+        "displayName": "柏拉图",
+        "resultName": "理想结构师",
+        "oneLineProfile": "从表面现象退后一步，先寻找更稳定的模型、结构和秩序。"
+      },
+      "measurement": {
+        "dimensionTargets": {
+          "D1_CONCEPT_VS_SITUATION": 1,
+          "D2_STRUCTURE_VS_MODEL": -2,
+          "D3_VALUE_REVALUATION": -1,
+          "D4_INTERVENTION_VS_MINIMAL_ACTION": 0,
+          "D5_PRINCIPLE_VS_DETOUR": 1,
+          "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+        },
+        "primaryDimensionIds": [
+          "D2_STRUCTURE_VS_MODEL",
+          "D1_CONCEPT_VS_SITUATION"
+        ],
+        "secondaryDimensionIds": [
+          "D5_PRINCIPLE_VS_DETOUR"
+        ],
+        "expectedExplanationKeys": [
+          "move.ideal-model",
+          "move.classify"
+        ],
+        "confusableWithPersonIds": [
+          "socrates",
+          "marx"
+        ]
+      },
+      "coreMoves": [
+        {
+          "id": "ideal-model",
+          "label": "上层模型建构",
+          "description": "不满足于处理表面症状，而是先寻找背后更稳定的模型。",
+          "measurementSignal": "用户选择搭框架、找模型、校准现象，而不是只拆结构或追问词义。",
+          "reportLanguage": "你会先看这个问题背后有没有一套更清楚的结构。",
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-004"
+          ]
+        },
+        {
+          "id": "cave-turn",
+          "label": "从影子转向真实结构",
+          "description": "把眼前现象视为可能的投影，试图找到让现象出现的来源。",
+          "measurementSignal": "用户面对表面补丁时选择寻找更深模型。",
+          "reportLanguage": "你不急着修影子，而是想看见影子背后的东西。",
+          "sourceClaimIds": [
+            "claim-plato-002",
+            "claim-plato-004"
+          ]
+        }
+      ],
+      "distinguishingMoves": [
+        {
+          "id": "plato-vs-socrates",
+          "label": "搭模型，而不是只追问定义",
+          "differentiatesFromPersonIds": [
+            "socrates"
+          ],
+          "description": "柏拉图型会把问题放进更大模型；苏格拉底型更聚焦关键概念是否说清。",
+          "scoringSignal": "D2 低且 D1 中高支持柏拉图；D1 高且 D5 高支持苏格拉底。",
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-socrates-003"
+          ]
+        },
+        {
+          "id": "plato-vs-marx",
+          "label": "寻找理想结构，而不是揭露利益结构",
+          "differentiatesFromPersonIds": [
+            "marx"
+          ],
+          "description": "柏拉图型倾向上层建模；马克思型倾向拆解表象背后的生产关系和代价。",
+          "scoringSignal": "D2 低支持柏拉图，D2 高支持马克思。",
+          "sourceClaimIds": [
+            "claim-plato-004",
+            "claim-marx-004"
+          ]
+        }
+      ],
+      "antiPatterns": [
+        {
+          "id": "plato-antipattern-direct-structure-blame",
+          "label": "直接归因到利益结构",
+          "description": "用户不搭上层模型，而是直接追问谁受益、谁付代价。",
+          "shouldReduceMatchForPersonIds": [
+            "plato"
+          ],
+          "expectedDimensionDirection": {
+            "D2_STRUCTURE_VS_MODEL": "high",
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": "low"
+          },
+          "sourceClaimIds": [
+            "claim-marx-004",
+            "claim-marx-005"
+          ]
+        },
+        {
+          "id": "plato-antipattern-low-intervention-flow",
+          "label": "顺势留白",
+          "description": "用户倾向减少动作、顺势绕行，而不是抽象建模。",
+          "shouldReduceMatchForPersonIds": [
+            "plato"
+          ],
+          "expectedDimensionDirection": {
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": "low",
+            "D5_PRINCIPLE_VS_DETOUR": "low"
+          },
+          "sourceClaimIds": [
+            "claim-laozi-003"
+          ]
+        }
+      ],
+      "quizSeeds": [
+        {
+          "id": "quiz-seed-plato-surface-patch",
+          "conflict": "团队忙着给表面症状贴补丁。",
+          "expectedChoicePattern": "退后一步，建立背后的模型或结构骨架。",
+          "avoidChoicePattern": "直接找利益结构、减少动作或只问词义。",
+          "targetDimensionIds": [
+            "D2_STRUCTURE_VS_MODEL"
+          ],
+          "differentiatesFromPersonIds": [
+            "marx",
+            "laozi",
+            "socrates"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-002",
+            "claim-plato-004"
+          ],
+          "caseSeedIds": [
+            "case-plato-001"
+          ]
+        },
+        {
+          "id": "quiz-seed-plato-overpacked-plan",
+          "conflict": "一个方案塞满功能，缺少清楚的骨架。",
+          "expectedChoicePattern": "画出核心模型，区分骨架和装饰。",
+          "avoidChoicePattern": "只删减留白或只追问定义。",
+          "targetDimensionIds": [
+            "D2_STRUCTURE_VS_MODEL",
+            "D1_CONCEPT_VS_SITUATION"
+          ],
+          "differentiatesFromPersonIds": [
+            "laozi",
+            "socrates"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-004"
+          ],
+          "caseSeedIds": [
+            "case-plato-001"
+          ]
+        }
+      ],
+      "reportSeeds": [
+        {
+          "id": "report-seed-plato-ideal-model",
+          "explanationKey": "move.ideal-model",
+          "userFacingClaim": "你不满足于表面修补，会先找更稳定的模型。",
+          "allowedLanguage": [
+            "上层模型",
+            "结构骨架",
+            "洞穴寓言式转身"
+          ],
+          "forbiddenLanguage": [
+            "脱离现实",
+            "优越",
+            "真实内心"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-004"
+          ]
+        },
+        {
+          "id": "report-seed-plato-classify",
+          "explanationKey": "move.classify",
+          "userFacingClaim": "你会把混乱现象放进可讨论的结构中。",
+          "allowedLanguage": [
+            "分类",
+            "框架",
+            "校准现实"
+          ],
+          "forbiddenLanguage": [
+            "政治理想国断言",
+            "现实配不上你",
+            "人物授权"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-004",
+            "claim-plato-006"
+          ]
+        }
+      ],
+      "visualSeeds": [
+        {
+          "id": "visual-seed-plato-cave-model",
+          "visualIntent": "表现影子、模型和转身，不做写实柏拉图肖像。",
+          "symbols": [
+            "cave shadow",
+            "sun outside frame",
+            "geometric model",
+            "structured grid"
+          ],
+          "compositionHints": [
+            "surface layer versus model layer",
+            "clean diagrammatic depth",
+            "abstract light transition"
+          ],
+          "avoidVisuals": [
+            "realistic Plato portrait",
+            "political utopia imagery",
+            "religious revelation"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-002"
+          ],
+          "riskNoteIds": [
+            "risk-plato-001",
+            "risk-plato-002"
+          ]
+        }
+      ],
+      "riskNotes": [
+        {
+          "id": "thinking-risk-plato-001",
+          "riskLevel": "medium",
+          "risk": "柏拉图相关表达容易被写成现实政治立场或理想国断言。",
+          "mitigation": "只使用模型、结构和认知转向，不做现代政治类比。",
+          "appliesTo": [
+            "report",
+            "image",
+            "share"
+          ]
+        }
+      ],
+      "traceability": {
+        "sourceDossierId": "plato",
+        "sourcePersonCardId": "person-card-plato-v0",
+        "sourceClaimIds": [
+          "claim-plato-001",
+          "claim-plato-002",
+          "claim-plato-003",
+          "claim-plato-004",
+          "claim-plato-006"
+        ],
+        "caseSeedIds": [
+          "case-plato-001"
+        ],
+        "riskNoteIds": [
+          "risk-plato-001",
+          "risk-plato-002"
+        ],
+        "sourceIds": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      },
+      "quality": {
+        "coverageNotes": [
+          "当前画像覆盖上层建模和洞穴寓言式认知转向。"
+        ],
+        "openQuestions": [
+          "Q3 选项 C 使用 move.classify 且给马克思/柏拉图弱加分，正式版需确认是否保留。"
+        ]
+      }
+    },
+    {
+      "id": "thinking-profile-socrates-poc-v0",
+      "personId": "socrates",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "updatedAt": "2026-05-19",
+      "display": {
+        "displayName": "苏格拉底",
+        "resultName": "追问型清醒者",
+        "oneLineProfile": "把确信变成可检验的问题，先澄清概念，再承担原则成本。"
+      },
+      "measurement": {
+        "dimensionTargets": {
+          "D1_CONCEPT_VS_SITUATION": 2,
+          "D2_STRUCTURE_VS_MODEL": 0,
+          "D3_VALUE_REVALUATION": 0,
+          "D4_INTERVENTION_VS_MINIMAL_ACTION": 0,
+          "D5_PRINCIPLE_VS_DETOUR": 2,
+          "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+        },
+        "primaryDimensionIds": [
+          "D1_CONCEPT_VS_SITUATION",
+          "D5_PRINCIPLE_VS_DETOUR"
+        ],
+        "secondaryDimensionIds": [
+          "D2_STRUCTURE_VS_MODEL"
+        ],
+        "expectedExplanationKeys": [
+          "move.definition-check",
+          "move.principle-cost"
+        ],
+        "confusableWithPersonIds": [
+          "plato",
+          "nietzsche"
+        ]
+      },
+      "coreMoves": [
+        {
+          "id": "definition-check",
+          "label": "定义追问",
+          "description": "遇到共识或价值词时，先追问关键概念到底指什么。",
+          "measurementSignal": "用户选择先澄清词义、前提和判断标准，而不是立刻站队或执行。",
+          "reportLanguage": "你的回答反复出现先把概念问清楚的动作。",
+          "sourceClaimIds": [
+            "claim-socrates-002",
+            "claim-socrates-003",
+            "claim-socrates-004"
+          ]
+        },
+        {
+          "id": "principle-cost",
+          "label": "原则成本检查",
+          "description": "在现实利益或压力出现时，先检查行为是否仍然正当。",
+          "measurementSignal": "用户愿意为了正当性放慢、拒绝或重新审查一个有诱惑力的选择。",
+          "reportLanguage": "你会先看这件事是否值得用越界方式换来。",
+          "sourceClaimIds": [
+            "claim-socrates-006",
+            "claim-socrates-007"
+          ]
+        }
+      ],
+      "distinguishingMoves": [
+        {
+          "id": "socrates-vs-plato",
+          "label": "先问定义，而不是先搭模型",
+          "differentiatesFromPersonIds": [
+            "plato"
+          ],
+          "description": "苏格拉底型更常把问题拆成可追问的定义；柏拉图型更常先寻找上层结构或理想模型。",
+          "scoringSignal": "D1 高且 D2 不明显偏向上层建模时，优先支持苏格拉底。",
+          "sourceClaimIds": [
+            "claim-socrates-003",
+            "claim-plato-001"
+          ]
+        },
+        {
+          "id": "socrates-vs-laozi",
+          "label": "守住正当性，而不是绕开阻力",
+          "differentiatesFromPersonIds": [
+            "laozi"
+          ],
+          "description": "苏格拉底型会把原则边界说清楚；老子型更倾向降低干预、顺势绕行。",
+          "scoringSignal": "D5 高支持苏格拉底，D5 低且 D4 低支持老子。",
+          "sourceClaimIds": [
+            "claim-socrates-006",
+            "claim-laozi-003"
+          ]
+        }
+      ],
+      "antiPatterns": [
+        {
+          "id": "socrates-antipattern-flow-first",
+          "label": "先顺势，不追问",
+          "description": "用户优先观察局势、绕开冲突或减少动作，而不是追问概念与正当性。",
+          "shouldReduceMatchForPersonIds": [
+            "socrates"
+          ],
+          "expectedDimensionDirection": {
+            "D1_CONCEPT_VS_SITUATION": "low",
+            "D5_PRINCIPLE_VS_DETOUR": "low"
+          },
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-laozi-003"
+          ]
+        },
+        {
+          "id": "socrates-antipattern-structure-blame",
+          "label": "只看结构归因",
+          "description": "用户跳过定义追问，直接把问题归因到关系、流程或利益结构。",
+          "shouldReduceMatchForPersonIds": [
+            "socrates"
+          ],
+          "expectedDimensionDirection": {
+            "D2_STRUCTURE_VS_MODEL": "high"
+          },
+          "sourceClaimIds": [
+            "claim-marx-004"
+          ]
+        }
+      ],
+      "quizSeeds": [
+        {
+          "id": "quiz-seed-socrates-definition",
+          "conflict": "所有人都同意一个判断，但关键概念没有被定义。",
+          "expectedChoicePattern": "先问清这个词具体意味着什么，以及判断标准是什么。",
+          "avoidChoicePattern": "直接接受共识、顺势推进或先找系统结构。",
+          "targetDimensionIds": [
+            "D1_CONCEPT_VS_SITUATION"
+          ],
+          "differentiatesFromPersonIds": [
+            "laozi",
+            "marx",
+            "plato"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-003",
+            "claim-socrates-004"
+          ],
+          "caseSeedIds": []
+        },
+        {
+          "id": "quiz-seed-socrates-principle-cost",
+          "conflict": "一个机会很有利，但需要越过重要边界。",
+          "expectedChoicePattern": "先检查是否用不正当方式换取结果。",
+          "avoidChoicePattern": "只看收益、绕行技巧或自我创造感。",
+          "targetDimensionIds": [
+            "D5_PRINCIPLE_VS_DETOUR"
+          ],
+          "differentiatesFromPersonIds": [
+            "laozi",
+            "nietzsche",
+            "marx"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-006",
+            "claim-socrates-007"
+          ],
+          "caseSeedIds": [
+            "case-socrates-001"
+          ]
+        }
+      ],
+      "reportSeeds": [
+        {
+          "id": "report-seed-socrates-definition-check",
+          "explanationKey": "move.definition-check",
+          "userFacingClaim": "你会把漂亮结论拆回关键概念和前提。",
+          "allowedLanguage": [
+            "更接近苏格拉底式追问",
+            "先澄清概念",
+            "检查前提"
+          ],
+          "forbiddenLanguage": [
+            "你就是苏格拉底",
+            "你天生爱抬杠",
+            "你的人格是审判型"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-002",
+            "claim-socrates-003"
+          ]
+        },
+        {
+          "id": "report-seed-socrates-principle-cost",
+          "explanationKey": "move.principle-cost",
+          "userFacingClaim": "当代价出现时，你仍会检查正当性。",
+          "allowedLanguage": [
+            "原则边界",
+            "正当性检查",
+            "承担成本"
+          ],
+          "forbiddenLanguage": [
+            "道德优越",
+            "一定正确",
+            "真实内心"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-006",
+            "claim-socrates-007"
+          ]
+        }
+      ],
+      "visualSeeds": [
+        {
+          "id": "visual-seed-socrates-dialogue",
+          "visualIntent": "表现追问、对话、概念澄清，而不是写实古希腊肖像。",
+          "symbols": [
+            "question mark",
+            "dialogue bubbles",
+            "chalk line",
+            "simple column silhouette"
+          ],
+          "compositionHints": [
+            "structured question flow",
+            "clean debate card",
+            "bright focal question"
+          ],
+          "avoidVisuals": [
+            "realistic Socrates portrait",
+            "trial scene as factual reenactment",
+            "religious halo"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-002",
+            "claim-socrates-003"
+          ],
+          "riskNoteIds": [
+            "risk-socrates-001",
+            "risk-socrates-002"
+          ]
+        }
+      ],
+      "riskNotes": [
+        {
+          "id": "thinking-risk-socrates-001",
+          "riskLevel": "medium",
+          "risk": "苏格拉底没有存世自著，公开形象经由文本中介。",
+          "mitigation": "报告和视觉只说公开文本中的思维模型，不推断真实内心。",
+          "appliesTo": [
+            "report",
+            "image",
+            "share"
+          ]
+        }
+      ],
+      "traceability": {
+        "sourceDossierId": "socrates",
+        "sourcePersonCardId": "person-card-socrates-v0",
+        "sourceClaimIds": [
+          "claim-socrates-001",
+          "claim-socrates-002",
+          "claim-socrates-003",
+          "claim-socrates-004",
+          "claim-socrates-006",
+          "claim-socrates-007"
+        ],
+        "caseSeedIds": [
+          "case-socrates-001"
+        ],
+        "riskNoteIds": [
+          "risk-socrates-001",
+          "risk-socrates-002",
+          "risk-socrates-003"
+        ],
+        "sourceIds": [
+          "S1",
+          "S2",
+          "S3",
+          "S5",
+          "S6",
+          "S7",
+          "S9"
+        ]
+      },
+      "quality": {
+        "coverageNotes": [
+          "当前画像已覆盖定义追问和原则成本两个主要测量方向。"
+        ],
+        "openQuestions": [
+          "正式 READY 前需确认 Q1 中给尼采的弱加分是否会稀释苏格拉底的定义追问信号。"
+        ]
+      }
+    }
+  ],
+  "people": [
+    {
+      "personId": "socrates",
+      "seriesId": "thinkers-poc",
+      "resultName": "追问型清醒者",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": 2,
+        "D2_STRUCTURE_VS_MODEL": 0,
+        "D3_VALUE_REVALUATION": 0,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": 0,
+        "D5_PRINCIPLE_VS_DETOUR": 2,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+      },
+      "signatureMoves": [
+        "definition-check",
+        "elenchus",
+        "principle-cost"
+      ],
+      "sourceDossierId": "socrates",
+      "sourceClaimIds": [
+        "claim-socrates-001",
+        "claim-socrates-002",
+        "claim-socrates-003",
+        "claim-socrates-004",
+        "claim-socrates-006",
+        "claim-socrates-007"
+      ],
+      "thinkingProfileId": "thinking-profile-socrates-poc-v0",
+      "resultKind": "regular",
+      "riskNoteIds": [
+        "risk-socrates-001",
+        "risk-socrates-002",
+        "risk-socrates-003"
+      ]
+    },
+    {
+      "personId": "laozi",
+      "seriesId": "thinkers-poc",
+      "resultName": "反向松弛大师",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": -2,
+        "D2_STRUCTURE_VS_MODEL": 0,
+        "D3_VALUE_REVALUATION": -1,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": -2,
+        "D5_PRINCIPLE_VS_DETOUR": -2,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+      },
+      "signatureMoves": [
+        "reduce-intervention",
+        "empty-space",
+        "flexible-detour"
+      ],
+      "sourceDossierId": "laozi",
+      "sourceClaimIds": [
+        "claim-laozi-001",
+        "claim-laozi-002",
+        "claim-laozi-003",
+        "claim-laozi-004",
+        "claim-laozi-005",
+        "claim-laozi-006"
+      ],
+      "thinkingProfileId": "thinking-profile-laozi-poc-v0",
+      "resultKind": "regular",
+      "riskNoteIds": [
+        "risk-laozi-001",
+        "risk-laozi-002",
+        "risk-laozi-003"
+      ]
+    },
+    {
+      "personId": "plato",
+      "seriesId": "thinkers-poc",
+      "resultName": "理想结构师",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": 1,
+        "D2_STRUCTURE_VS_MODEL": -2,
+        "D3_VALUE_REVALUATION": -1,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": 0,
+        "D5_PRINCIPLE_VS_DETOUR": 1,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+      },
+      "signatureMoves": [
+        "ideal-model",
+        "forms",
+        "cave-turn"
+      ],
+      "sourceDossierId": "plato",
+      "sourceClaimIds": [
+        "claim-plato-001",
+        "claim-plato-002",
+        "claim-plato-003",
+        "claim-plato-004",
+        "claim-plato-006"
+      ],
+      "thinkingProfileId": "thinking-profile-plato-poc-v0",
+      "resultKind": "regular",
+      "riskNoteIds": [
+        "risk-plato-001",
+        "risk-plato-002"
+      ]
+    },
+    {
+      "personId": "marx",
+      "seriesId": "thinkers-poc",
+      "resultName": "系统拆墙人",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": 0,
+        "D2_STRUCTURE_VS_MODEL": 2,
+        "D3_VALUE_REVALUATION": 0,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": 2,
+        "D5_PRINCIPLE_VS_DETOUR": 0,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -2
+      },
+      "signatureMoves": [
+        "structure-backside",
+        "production-relations",
+        "structure-pressure"
+      ],
+      "sourceDossierId": "marx",
+      "sourceClaimIds": [
+        "claim-marx-001",
+        "claim-marx-003",
+        "claim-marx-004",
+        "claim-marx-005",
+        "claim-marx-006"
+      ],
+      "thinkingProfileId": "thinking-profile-marx-poc-v0",
+      "resultKind": "regular",
+      "riskNoteIds": [
+        "risk-marx-001",
+        "risk-marx-002"
+      ]
+    },
+    {
+      "personId": "nietzsche",
+      "seriesId": "thinkers-poc",
+      "resultName": "价值爆破手",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": 0,
+        "D2_STRUCTURE_VS_MODEL": 0,
+        "D3_VALUE_REVALUATION": 2,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": 2,
+        "D5_PRINCIPLE_VS_DETOUR": 0,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
+      },
+      "signatureMoves": [
+        "value-genealogy",
+        "self-overcome",
+        "life-intensity"
+      ],
+      "sourceDossierId": "nietzsche",
+      "sourceClaimIds": [
+        "claim-nietzsche-001",
+        "claim-nietzsche-002",
+        "claim-nietzsche-003",
+        "claim-nietzsche-004",
+        "claim-nietzsche-006"
+      ],
+      "thinkingProfileId": "thinking-profile-nietzsche-poc-v0",
+      "resultKind": "regular",
+      "riskNoteIds": [
+        "risk-nietzsche-001",
+        "risk-nietzsche-002"
+      ]
+    }
+  ],
+  "hiddenPeople": [],
+  "dimensions": [
+    {
+      "id": "D1_CONCEPT_VS_SITUATION",
+      "label": "概念澄清 vs 情势顺应",
+      "lowPole": "情势顺应",
+      "highPole": "概念澄清"
+    },
+    {
+      "id": "D2_STRUCTURE_VS_MODEL",
+      "label": "表象拆解 vs 上层建模",
+      "lowPole": "上层建模",
+      "highPole": "表象拆解"
+    },
+    {
+      "id": "D3_VALUE_REVALUATION",
+      "label": "价值重估",
+      "lowPole": "规范承接",
+      "highPole": "价值重估"
+    },
+    {
+      "id": "D4_INTERVENTION_VS_MINIMAL_ACTION",
+      "label": "直接介入 vs 最少动作",
+      "lowPole": "最少动作",
+      "highPole": "直接介入"
+    },
+    {
+      "id": "D5_PRINCIPLE_VS_DETOUR",
+      "label": "原则承担 vs 弹性绕行",
+      "lowPole": "弹性绕行",
+      "highPole": "原则承担"
+    },
+    {
+      "id": "D6_SELF_CREATION_VS_COMMON_STRUCTURE",
+      "label": "自我创造 vs 共同结构",
+      "lowPole": "共同结构",
+      "highPole": "自我创造"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1_REASONABLE",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": [
+        "D1_CONCEPT_VS_SITUATION",
+        "D2_STRUCTURE_VS_MODEL",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION",
+        "D5_PRINCIPLE_VS_DETOUR",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+      ],
+      "differentiatesPersonIds": [
+        "socrates",
+        "laozi",
+        "marx",
+        "plato"
+      ],
+      "sourceDossierIds": [
+        "socrates",
+        "laozi",
+        "marx",
+        "plato"
+      ],
+      "riskLevel": "low",
+      "prompt": "会议开到最后，大家都说“这个方案挺合理”。你看着白板，突然发现没人说清它到底合理在哪里。你会先：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "问清楚：“合理”是省钱、低风险，还是长期值得？",
+          "dimensionWeights": {
+            "D1_CONCEPT_VS_SITUATION": 2,
+            "D5_PRINCIPLE_VS_DETOUR": 1
+          },
+          "personWeights": {
+            "socrates": 2,
+            "nietzsche": 1
+          },
+          "explanationKeys": [
+            "move.definition-check"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-003",
+            "claim-socrates-004",
+            "claim-socrates-006"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "退一步，看是不是管得太细，方案才越来越僵。",
+          "dimensionWeights": {
+            "D1_CONCEPT_VS_SITUATION": -2,
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": -2
+          },
+          "personWeights": {
+            "laozi": 2
+          },
+          "explanationKeys": [
+            "move.reduce-intervention"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-laozi-004",
+            "claim-laozi-006"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "看谁会从这个方案里受益，谁要替它付代价。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": 2,
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -1
+          },
+          "personWeights": {
+            "marx": 2
+          },
+          "explanationKeys": [
+            "move.structure-backside"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-004",
+            "claim-marx-005",
+            "claim-marx-006"
+          ]
+        },
+        {
+          "id": "D",
+          "label": "先搭一个判断框架，再看它到底放不放得进去。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": -2,
+            "D1_CONCEPT_VS_SITUATION": 1
+          },
+          "personWeights": {
+            "plato": 2
+          },
+          "explanationKeys": [
+            "move.ideal-model"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-004",
+            "claim-plato-006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q2_REPEATED_FAILURE",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": [
+        "D1_CONCEPT_VS_SITUATION",
+        "D2_STRUCTURE_VS_MODEL",
+        "D3_VALUE_REVALUATION",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION",
+        "D5_PRINCIPLE_VS_DETOUR",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+      ],
+      "differentiatesPersonIds": [
+        "marx",
+        "nietzsche",
+        "socrates",
+        "laozi"
+      ],
+      "sourceDossierIds": [
+        "marx",
+        "nietzsche",
+        "socrates",
+        "laozi"
+      ],
+      "riskLevel": "low",
+      "prompt": "同一个坑，团队第三次掉进去。群里开始熟练地甩锅：“还是那几个人不靠谱。”你会先想：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "看是什么结构，让不同的人在这里做出同样选择。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": 2,
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": 1
+          },
+          "personWeights": {
+            "marx": 2
+          },
+          "explanationKeys": [
+            "move.structure-backside"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-001",
+            "claim-marx-004",
+            "claim-marx-006"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "问“靠谱”这套标准是谁写的，还值不值得服从。",
+          "dimensionWeights": {
+            "D3_VALUE_REVALUATION": 2,
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
+          },
+          "personWeights": {
+            "nietzsche": 2
+          },
+          "explanationKeys": [
+            "move.value-genealogy"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-004",
+            "claim-nietzsche-006"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "先把“不靠谱”说清楚：到底是哪种行为？",
+          "dimensionWeights": {
+            "D1_CONCEPT_VS_SITUATION": 2
+          },
+          "personWeights": {
+            "socrates": 2
+          },
+          "explanationKeys": [
+            "move.definition-check"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-003",
+            "claim-socrates-004"
+          ]
+        },
+        {
+          "id": "D",
+          "label": "看是不是控制加太多，事情才越修越乱。",
+          "dimensionWeights": {
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": -2,
+            "D5_PRINCIPLE_VS_DETOUR": -1
+          },
+          "personWeights": {
+            "laozi": 2
+          },
+          "explanationKeys": [
+            "move.reduce-intervention"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-laozi-004",
+            "claim-laozi-006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q3_OVERPACKED_PLAN",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": [
+        "D1_CONCEPT_VS_SITUATION",
+        "D2_STRUCTURE_VS_MODEL",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION",
+        "D5_PRINCIPLE_VS_DETOUR"
+      ],
+      "differentiatesPersonIds": [
+        "laozi",
+        "plato",
+        "socrates"
+      ],
+      "sourceDossierIds": [
+        "laozi",
+        "plato",
+        "socrates"
+      ],
+      "caseSeedIds": [
+        "case-laozi-003"
+      ],
+      "riskLevel": "low",
+      "prompt": "一个产品计划被塞满了功能、目标和时间表，连喘气的位置都没有。你第一反应是：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "先删一部分，把空位和缓冲留回来。",
+          "dimensionWeights": {
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": -2,
+            "D5_PRINCIPLE_VS_DETOUR": -1
+          },
+          "personWeights": {
+            "laozi": 2
+          },
+          "explanationKeys": [
+            "move.empty-space"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-005",
+            "claim-laozi-006"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "画出骨架，看哪些是核心，哪些只是装饰。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": -2,
+            "D1_CONCEPT_VS_SITUATION": 1
+          },
+          "personWeights": {
+            "plato": 2
+          },
+          "explanationKeys": [
+            "move.ideal-model"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-004",
+            "claim-plato-006"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "把功能分门别类，找出重复和混杂的部分。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": 1
+          },
+          "personWeights": {
+            "marx": 1,
+            "plato": 1
+          },
+          "explanationKeys": [
+            "move.classify"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-004"
+          ],
+          "qaNotes": [
+            "Future Aristotle placeholder: replace or reweight after Aristotle dossier exists."
+          ]
+        },
+        {
+          "id": "D",
+          "label": "追问：这个计划真正要解决的问题是什么？",
+          "dimensionWeights": {
+            "D1_CONCEPT_VS_SITUATION": 2
+          },
+          "personWeights": {
+            "socrates": 2
+          },
+          "explanationKeys": [
+            "move.definition-check"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-003",
+            "claim-socrates-004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q4_LIFE_VALUE",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": [
+        "D1_CONCEPT_VS_SITUATION",
+        "D2_STRUCTURE_VS_MODEL",
+        "D3_VALUE_REVALUATION",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION",
+        "D5_PRINCIPLE_VS_DETOUR",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+      ],
+      "differentiatesPersonIds": [
+        "nietzsche",
+        "socrates",
+        "marx",
+        "laozi"
+      ],
+      "sourceDossierIds": [
+        "nietzsche",
+        "socrates",
+        "marx",
+        "laozi"
+      ],
+      "riskLevel": "medium",
+      "prompt": "身边很多人都说“这样选择才算有出息”，语气熟练得像系统默认设置。你听着有点不舒服，会先：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "问这套标准从哪里来，它让我更有生命力还是更听话。",
+          "dimensionWeights": {
+            "D3_VALUE_REVALUATION": 2,
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 1
+          },
+          "personWeights": {
+            "nietzsche": 2
+          },
+          "explanationKeys": [
+            "move.value-genealogy"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-003",
+            "claim-nietzsche-004"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "问“有出息”到底指什么，这个标准能不能说清。",
+          "dimensionWeights": {
+            "D1_CONCEPT_VS_SITUATION": 2
+          },
+          "personWeights": {
+            "socrates": 2
+          },
+          "explanationKeys": [
+            "move.definition-check"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-003",
+            "claim-socrates-004"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "看这个标准服务了什么结构，谁因此受益。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": 2,
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -1
+          },
+          "personWeights": {
+            "marx": 2
+          },
+          "explanationKeys": [
+            "move.structure-backside"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-004",
+            "claim-marx-005",
+            "claim-marx-006"
+          ]
+        },
+        {
+          "id": "D",
+          "label": "先退半步，不急着被这套评价推着走。",
+          "dimensionWeights": {
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": -1,
+            "D5_PRINCIPLE_VS_DETOUR": -1
+          },
+          "personWeights": {
+            "laozi": 2
+          },
+          "explanationKeys": [
+            "move.flexible-detour"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-laozi-003",
+            "claim-laozi-006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q5_PRINCIPLE_COST",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": [
+        "D1_CONCEPT_VS_SITUATION",
+        "D2_STRUCTURE_VS_MODEL",
+        "D3_VALUE_REVALUATION",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION",
+        "D5_PRINCIPLE_VS_DETOUR",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+      ],
+      "differentiatesPersonIds": [
+        "socrates",
+        "laozi",
+        "nietzsche",
+        "marx"
+      ],
+      "sourceDossierIds": [
+        "socrates",
+        "laozi",
+        "nietzsche",
+        "marx"
+      ],
+      "riskLevel": "medium",
+      "prompt": "一个机会很诱人，但接下它需要你越过某条重要边界；拒绝又会损失不少现实利益。你会先看：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "这是不是在用不正当方式，换一个看起来好的结果。",
+          "dimensionWeights": {
+            "D5_PRINCIPLE_VS_DETOUR": 2,
+            "D1_CONCEPT_VS_SITUATION": 1
+          },
+          "personWeights": {
+            "socrates": 2
+          },
+          "explanationKeys": [
+            "move.principle-cost"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-006",
+            "claim-socrates-007"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "有没有第三条路，不硬接，也不硬撞。",
+          "dimensionWeights": {
+            "D5_PRINCIPLE_VS_DETOUR": -2,
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": -1
+          },
+          "personWeights": {
+            "laozi": 2
+          },
+          "explanationKeys": [
+            "move.flexible-detour"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-003",
+            "claim-laozi-004",
+            "claim-laozi-006"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "它是否逼我成为一个更真实、更有力量的自己。",
+          "dimensionWeights": {
+            "D3_VALUE_REVALUATION": 1,
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
+          },
+          "personWeights": {
+            "nietzsche": 2
+          },
+          "explanationKeys": [
+            "move.self-overcome"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-002",
+            "claim-nietzsche-005"
+          ]
+        },
+        {
+          "id": "D",
+          "label": "背后是不是有一套结构，在逼人不断妥协。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": 1,
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -2
+          },
+          "personWeights": {
+            "marx": 2
+          },
+          "explanationKeys": [
+            "move.structure-pressure"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-001",
+            "claim-marx-004",
+            "claim-marx-006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q6_SURFACE_PATCH",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": [
+        "D1_CONCEPT_VS_SITUATION",
+        "D2_STRUCTURE_VS_MODEL",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION"
+      ],
+      "differentiatesPersonIds": [
+        "plato",
+        "marx",
+        "laozi",
+        "socrates"
+      ],
+      "sourceDossierIds": [
+        "plato",
+        "marx",
+        "laozi",
+        "socrates"
+      ],
+      "caseSeedIds": [
+        "case-plato-001"
+      ],
+      "riskLevel": "low",
+      "prompt": "项目开始冒烟，大家忙着给表面症状贴创可贴。你会先：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "问背后有没有更清楚的模型，眼前这些是不是影子。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": -2
+          },
+          "personWeights": {
+            "plato": 2
+          },
+          "explanationKeys": [
+            "move.ideal-model"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-002",
+            "claim-plato-004"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "追到流程、分工和关系里，看症状是怎么被生产出来的。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": 2,
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": 1
+          },
+          "personWeights": {
+            "marx": 2
+          },
+          "explanationKeys": [
+            "move.structure-backside"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-001",
+            "claim-marx-004",
+            "claim-marx-005"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "先停掉多余动作，看真实问题会不会自己露出来。",
+          "dimensionWeights": {
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": -2
+          },
+          "personWeights": {
+            "laozi": 2
+          },
+          "explanationKeys": [
+            "move.reduce-intervention"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-laozi-004",
+            "claim-laozi-006"
+          ]
+        },
+        {
+          "id": "D",
+          "label": "先定义“问题”是什么，避免大家各修各的。",
+          "dimensionWeights": {
+            "D1_CONCEPT_VS_SITUATION": 2
+          },
+          "personWeights": {
+            "socrates": 2
+          },
+          "explanationKeys": [
+            "move.definition-check"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-003",
+            "claim-socrates-004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q7_STRONG_OPPONENT",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": [
+        "D1_CONCEPT_VS_SITUATION",
+        "D2_STRUCTURE_VS_MODEL",
+        "D3_VALUE_REVALUATION",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION",
+        "D5_PRINCIPLE_VS_DETOUR",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+      ],
+      "differentiatesPersonIds": [
+        "laozi",
+        "nietzsche",
+        "socrates",
+        "marx"
+      ],
+      "sourceDossierIds": [
+        "laozi",
+        "nietzsche",
+        "socrates",
+        "marx"
+      ],
+      "caseSeedIds": [
+        "case-laozi-003"
+      ],
+      "riskLevel": "medium",
+      "prompt": "你遇到一个强势对手，对方很想把局面推成正面对抗，最好还带观众席。你更可能：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "退到低处绕开阻力，不把胜负押在硬撞上。",
+          "dimensionWeights": {
+            "D5_PRINCIPLE_VS_DETOUR": -2,
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": -1
+          },
+          "personWeights": {
+            "laozi": 2
+          },
+          "explanationKeys": [
+            "move.flexible-detour"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-003",
+            "claim-laozi-004",
+            "claim-laozi-006"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "把它当成一次重估：我到底想成为什么样的人？",
+          "dimensionWeights": {
+            "D3_VALUE_REVALUATION": 1,
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
+          },
+          "personWeights": {
+            "nietzsche": 2
+          },
+          "explanationKeys": [
+            "move.self-overcome"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-002",
+            "claim-nietzsche-005"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "先确认自己的立场是否正当，再决定要不要让步。",
+          "dimensionWeights": {
+            "D5_PRINCIPLE_VS_DETOUR": 2,
+            "D1_CONCEPT_VS_SITUATION": 1
+          },
+          "personWeights": {
+            "socrates": 2
+          },
+          "explanationKeys": [
+            "move.principle-cost"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-006",
+            "claim-socrates-007"
+          ]
+        },
+        {
+          "id": "D",
+          "label": "看这场冲突是不是更大结构矛盾的出口。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": 1,
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": 2
+          },
+          "personWeights": {
+            "marx": 2
+          },
+          "explanationKeys": [
+            "move.structure-conflict"
+          ],
+          "sourceClaimIds": [
+            "claim-marx-001",
+            "claim-marx-004",
+            "claim-marx-006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q8_BEAUTIFUL_ADVICE",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": [
+        "D1_CONCEPT_VS_SITUATION",
+        "D2_STRUCTURE_VS_MODEL",
+        "D3_VALUE_REVALUATION",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION",
+        "D5_PRINCIPLE_VS_DETOUR",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+      ],
+      "differentiatesPersonIds": [
+        "socrates",
+        "nietzsche",
+        "plato",
+        "laozi"
+      ],
+      "sourceDossierIds": [
+        "socrates",
+        "nietzsche",
+        "plato",
+        "laozi"
+      ],
+      "riskLevel": "low",
+      "prompt": "朋友抛来一句很漂亮的人生建议，听起来顺得像能直接印在杯子上。但你还没完全买账。你会：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "问它的前提是什么，能不能经得住反例。",
+          "dimensionWeights": {
+            "D1_CONCEPT_VS_SITUATION": 2
+          },
+          "personWeights": {
+            "socrates": 2
+          },
+          "explanationKeys": [
+            "move.definition-check"
+          ],
+          "sourceClaimIds": [
+            "claim-socrates-003",
+            "claim-socrates-004",
+            "claim-socrates-006"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "问它背后的价值是谁写的，是否真的增强生命。",
+          "dimensionWeights": {
+            "D3_VALUE_REVALUATION": 2,
+            "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 1
+          },
+          "personWeights": {
+            "nietzsche": 2
+          },
+          "explanationKeys": [
+            "move.value-genealogy"
+          ],
+          "sourceClaimIds": [
+            "claim-nietzsche-001",
+            "claim-nietzsche-003",
+            "claim-nietzsche-004"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "放进更大的生活模型里，看它能不能自洽。",
+          "dimensionWeights": {
+            "D2_STRUCTURE_VS_MODEL": -1,
+            "D1_CONCEPT_VS_SITUATION": 1
+          },
+          "personWeights": {
+            "plato": 2
+          },
+          "explanationKeys": [
+            "move.ideal-model"
+          ],
+          "sourceClaimIds": [
+            "claim-plato-001",
+            "claim-plato-004",
+            "claim-plato-006"
+          ]
+        },
+        {
+          "id": "D",
+          "label": "先不急着采纳，看看是不是又在给自己加压。",
+          "dimensionWeights": {
+            "D4_INTERVENTION_VS_MINIMAL_ACTION": -1,
+            "D5_PRINCIPLE_VS_DETOUR": -1
+          },
+          "personWeights": {
+            "laozi": 2
+          },
+          "explanationKeys": [
+            "move.reduce-intervention"
+          ],
+          "sourceClaimIds": [
+            "claim-laozi-002",
+            "claim-laozi-004",
+            "claim-laozi-006"
+          ]
+        }
+      ]
+    }
+  ],
+  "hiddenTriggerRules": [],
+  "scoring": {
+    "scoringVersion": "scoring-v0",
+    "directWeight": 0.6,
+    "dimensionWeight": 0.4,
+    "lowConfidenceMarginThreshold": 8,
+    "strongTieMarginThreshold": 4,
+    "hiddenStrongRegularMargin": 12,
+    "hiddenStrongRuleConfidence": 0.85,
+    "hiddenThresholdTolerance": 3
+  },
+  "replayPersonas": [
+    {
+      "id": "RP-SOCRATES-01",
+      "kind": "stable",
+      "intendedResultPersonId": "socrates",
+      "answers": {
+        "Q1_REASONABLE": "A",
+        "Q2_REPEATED_FAILURE": "C",
+        "Q3_OVERPACKED_PLAN": "D",
+        "Q4_LIFE_VALUE": "B",
+        "Q5_PRINCIPLE_COST": "A",
+        "Q6_SURFACE_PATCH": "D",
+        "Q7_STRONG_OPPONENT": "C",
+        "Q8_BEAUTIFUL_ADVICE": "A"
+      },
+      "expectedTop3": [
+        "socrates",
+        "plato",
+        "nietzsche"
+      ]
+    },
+    {
+      "id": "RP-LAOZI-01",
+      "kind": "stable",
+      "intendedResultPersonId": "laozi",
+      "answers": {
+        "Q1_REASONABLE": "B",
+        "Q2_REPEATED_FAILURE": "D",
+        "Q3_OVERPACKED_PLAN": "A",
+        "Q4_LIFE_VALUE": "D",
+        "Q5_PRINCIPLE_COST": "B",
+        "Q6_SURFACE_PATCH": "C",
+        "Q7_STRONG_OPPONENT": "A",
+        "Q8_BEAUTIFUL_ADVICE": "D"
+      },
+      "expectedTop3": [
+        "laozi",
+        "socrates",
+        "plato"
+      ]
+    },
+    {
+      "id": "RP-PLATO-01",
+      "kind": "stable",
+      "intendedResultPersonId": "plato",
+      "answers": {
+        "Q1_REASONABLE": "D",
+        "Q2_REPEATED_FAILURE": "C",
+        "Q3_OVERPACKED_PLAN": "B",
+        "Q4_LIFE_VALUE": "B",
+        "Q5_PRINCIPLE_COST": "A",
+        "Q6_SURFACE_PATCH": "A",
+        "Q7_STRONG_OPPONENT": "C",
+        "Q8_BEAUTIFUL_ADVICE": "C"
+      },
+      "expectedTop3": [
+        "plato",
+        "socrates",
+        "marx"
+      ]
+    },
+    {
+      "id": "RP-MARX-01",
+      "kind": "stable",
+      "intendedResultPersonId": "marx",
+      "answers": {
+        "Q1_REASONABLE": "C",
+        "Q2_REPEATED_FAILURE": "A",
+        "Q3_OVERPACKED_PLAN": "C",
+        "Q4_LIFE_VALUE": "C",
+        "Q5_PRINCIPLE_COST": "D",
+        "Q6_SURFACE_PATCH": "B",
+        "Q7_STRONG_OPPONENT": "D",
+        "Q8_BEAUTIFUL_ADVICE": "C"
+      },
+      "expectedTop3": [
+        "marx",
+        "plato",
+        "socrates"
+      ]
+    },
+    {
+      "id": "RP-NIETZSCHE-01",
+      "kind": "stable",
+      "intendedResultPersonId": "nietzsche",
+      "answers": {
+        "Q1_REASONABLE": "A",
+        "Q2_REPEATED_FAILURE": "B",
+        "Q3_OVERPACKED_PLAN": "B",
+        "Q4_LIFE_VALUE": "A",
+        "Q5_PRINCIPLE_COST": "C",
+        "Q6_SURFACE_PATCH": "A",
+        "Q7_STRONG_OPPONENT": "B",
+        "Q8_BEAUTIFUL_ADVICE": "B"
+      },
+      "expectedTop3": [
+        "nietzsche",
+        "plato",
+        "socrates"
+      ]
+    },
+    {
+      "id": "RP-MIXED-SOCRATES-PLATO",
+      "kind": "boundary",
+      "expectedTieBreakerGroupId": "socrates__plato",
+      "answers": {
+        "Q1_REASONABLE": "A",
+        "Q2_REPEATED_FAILURE": "C",
+        "Q3_OVERPACKED_PLAN": "B",
+        "Q4_LIFE_VALUE": "B",
+        "Q5_PRINCIPLE_COST": "A",
+        "Q6_SURFACE_PATCH": "A",
+        "Q7_STRONG_OPPONENT": "C",
+        "Q8_BEAUTIFUL_ADVICE": "C"
+      }
+    },
+    {
+      "id": "RP-MIXED-MARX-NIETZSCHE",
+      "kind": "boundary",
+      "expectedTieBreakerGroupId": "marx__nietzsche",
+      "answers": {
+        "Q1_REASONABLE": "C",
+        "Q2_REPEATED_FAILURE": "B",
+        "Q3_OVERPACKED_PLAN": "C",
+        "Q4_LIFE_VALUE": "A",
+        "Q5_PRINCIPLE_COST": "D",
+        "Q6_SURFACE_PATCH": "B",
+        "Q7_STRONG_OPPONENT": "D",
+        "Q8_BEAUTIFUL_ADVICE": "B"
+      }
+    }
+  ],
+  "personCards": [
+    {
+      "id": "person-card-socrates-v0",
+      "personId": "socrates",
+      "seriesId": "thinkers-poc",
+      "status": "READY",
+      "updatedAt": "2026-05-18",
+      "display": {
+        "displayName": "苏格拉底",
+        "resultName": "追问型清醒者",
+        "tagline": "你不是爱抬杠，你只是不能让一个概念糊着过关。",
+        "oneSentenceModel": "你不是急着证明自己知道，而是先把问题问到没有人能轻易糊弄过去。",
+        "thinkingTags": [
+          "反诘",
+          "自知无知",
+          "定义追问",
+          "原则行动"
+        ]
+      },
+      "copy": {
+        "hitText": "你很难被一句漂亮话立刻说服。别人觉得“差不多就行”，你会默默举手：差不多是哪一部分，行又是怎么行？",
+        "strengths": [
+          "把模糊共识拆成可讨论的问题。",
+          "发现漂亮话背后的前提漏洞。",
+          "在压力下仍然优先检查正当性。"
+        ],
+        "funnyRisks": [
+          "别人只是想聊天，你已经把问题开成小型审判。"
+        ],
+        "signatureScene": {
+          "title": "审判中的自辩",
+          "copy": "当公开文本中的苏格拉底形象站在审判现场，他没有把重点放在讨好式求饶，而是继续解释自己的追问使命。",
+          "caseSeedIds": [
+            "case-socrates-001"
+          ],
+          "caseType": "verified-history",
+          "historicityRisk": "medium"
+        },
+        "learnableMove": "遇到所有人都默认成立的判断时，先问：“这里最关键的那个词，具体是什么意思？”",
+        "shareLine": "我的脑回路：先把问题问清楚，再决定要不要加入世界。",
+        "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表苏格拉底本人授权或真实内心。"
+      },
+      "traceability": {
+        "sourceDossierId": "socrates",
+        "sourceClaimIds": [
+          "claim-socrates-001",
+          "claim-socrates-002"
+        ],
+        "caseSeedIds": [
+          "case-socrates-001"
+        ],
+        "riskNoteIds": [
+          "risk-socrates-001"
+        ],
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "person-card-laozi-v0",
+      "personId": "laozi",
+      "seriesId": "thinkers-poc",
+      "status": "READY",
+      "updatedAt": "2026-05-18",
+      "display": {
+        "displayName": "老子",
+        "resultName": "反向松弛大师",
+        "tagline": "你不是没行动力，你只是看得出哪里已经用力过度。",
+        "oneSentenceModel": "你不急着用力解决问题，而是先看哪里用力过度，哪里应该留白，哪里可以顺势而动。",
+        "thinkingTags": [
+          "无为",
+          "柔弱胜刚强",
+          "知止",
+          "留白",
+          "顺势"
+        ]
+      },
+      "copy": {
+        "hitText": "你对“越解决越糟”的场面有天然警觉。别人忙着加规则，你会先看哪里可以少做一点。",
+        "strengths": [
+          "给过度紧绷的系统降噪。",
+          "在冲突里找到低位、柔软、绕行的路径。"
+        ],
+        "funnyRisks": [
+          "该出手时，你还在观察水流方向。"
+        ],
+        "signatureScene": {
+          "title": "水处下而不争",
+          "copy": "《道德经》用水来说明一种不争高位的力量：水利万物，却总往低处去。",
+          "caseSeedIds": [
+            "case-laozi-003"
+          ],
+          "caseType": "metaphor",
+          "historicityRisk": "low"
+        },
+        "learnableMove": "遇到越管越乱的问题时，问：“有没有哪一部分，是因为我太用力了才卡住？”",
+        "shareLine": "我的脑回路：少一点强行，多一点顺势。",
+        "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表老子本人授权或真实内心。"
+      },
+      "traceability": {
+        "sourceDossierId": "laozi",
+        "sourceClaimIds": [
+          "claim-laozi-001",
+          "claim-laozi-002"
+        ],
+        "caseSeedIds": [
+          "case-laozi-003"
+        ],
+        "riskNoteIds": [
+          "risk-laozi-001"
+        ],
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "person-card-plato-v0",
+      "personId": "plato",
+      "seriesId": "thinkers-poc",
+      "status": "READY",
+      "updatedAt": "2026-05-18",
+      "display": {
+        "displayName": "柏拉图",
+        "resultName": "理想结构师",
+        "tagline": "你不是脱离现实，你只是先想看清现实应该长什么骨架。",
+        "oneSentenceModel": "你不满足于修补眼前的影子，而是想先找到背后那套真正成形的结构。",
+        "thinkingTags": [
+          "理念",
+          "模型建构",
+          "洞穴转身",
+          "秩序感"
+        ]
+      },
+      "copy": {
+        "hitText": "你很难只盯着眼前的碎片修修补补。别人忙着处理现象，你会先退一步看结构。",
+        "strengths": [
+          "从混乱现象中抽出上层结构。",
+          "用理想模型校准现实判断。"
+        ],
+        "funnyRisks": [
+          "别人想修个椅子，你可能先设计一套椅子共和国。"
+        ],
+        "signatureScene": {
+          "title": "洞穴寓言",
+          "copy": "《理想国》用洞穴寓言说明一种认知转向：人可能把墙上的影子当成现实。",
+          "caseSeedIds": [
+            "case-plato-001"
+          ],
+          "caseType": "metaphor",
+          "historicityRisk": "low"
+        },
+        "learnableMove": "遇到混乱问题时，先画出它背后的结构：哪些只是影子，哪些才是让影子出现的东西？",
+        "shareLine": "我的脑回路：别急着修影子，先看看洞外有没有太阳。",
+        "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表柏拉图本人授权或真实内心。"
+      },
+      "traceability": {
+        "sourceDossierId": "plato",
+        "sourceClaimIds": [
+          "claim-plato-001",
+          "claim-plato-002"
+        ],
+        "caseSeedIds": [
+          "case-plato-001"
+        ],
+        "riskNoteIds": [
+          "risk-plato-001"
+        ],
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "person-card-marx-v0",
+      "personId": "marx",
+      "seriesId": "thinkers-poc",
+      "status": "READY",
+      "updatedAt": "2026-05-18",
+      "display": {
+        "displayName": "马克思",
+        "resultName": "系统拆墙人",
+        "tagline": "你不是想把事情复杂化，你只是看见了背后的那堵墙。",
+        "oneSentenceModel": "你不太相信问题只是个人没做好，你会先看是哪堵看不见的墙把大家推成这样。",
+        "thinkingTags": [
+          "结构分析",
+          "异化",
+          "阶级视角",
+          "表象背面"
+        ]
+      },
+      "copy": {
+        "hitText": "你很少满足于“这个人不够努力”这种解释。只要同一个问题反复出现，你就会开始看结构。",
+        "strengths": [
+          "把重复出现的问题还原到结构。",
+          "看见表面物品背后的劳动和关系。"
+        ],
+        "funnyRisks": [
+          "别人吐槽老板，你已经开始画生产关系图。"
+        ],
+        "signatureScene": {
+          "title": "商品拜物教",
+          "copy": "《资本论》分析商品时，不只看价格和物品本身，而是追问它背后被遮蔽的劳动和社会关系。",
+          "caseSeedIds": [
+            "case-marx-001"
+          ],
+          "caseType": "textual-example",
+          "historicityRisk": "low"
+        },
+        "learnableMove": "遇到反复出现的问题时，问：“是什么结构，让不同的人都在这里做出差不多的选择？”",
+        "shareLine": "我的脑回路：别只看现象，墙后面通常还有一套施工图。",
+        "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表马克思本人授权或真实内心。"
+      },
+      "traceability": {
+        "sourceDossierId": "marx",
+        "sourceClaimIds": [
+          "claim-marx-001",
+          "claim-marx-003"
+        ],
+        "caseSeedIds": [
+          "case-marx-001"
+        ],
+        "riskNoteIds": [
+          "risk-marx-001"
+        ],
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "person-card-nietzsche-v0",
+      "personId": "nietzsche",
+      "seriesId": "thinkers-poc",
+      "status": "READY",
+      "updatedAt": "2026-05-18",
+      "display": {
+        "displayName": "尼采",
+        "resultName": "价值爆破手",
+        "tagline": "你不是叛逆，你只是想知道这套价值是谁写的。",
+        "oneSentenceModel": "你不太满足于继承一套价值表，你会先问它是谁写的、为什么写、还配不配支配我。",
+        "thinkingTags": [
+          "价值重估",
+          "自我超越",
+          "道德谱系",
+          "生命强度"
+        ]
+      },
+      "copy": {
+        "hitText": "你对“大家都说这是好的”这种话有天然警觉。你不是为了反对而反对，而是会追问价值来源。",
+        "strengths": [
+          "追问价值来源，而不是只接受价值标签。",
+          "把危机看成重新定义自己的机会。"
+        ],
+        "funnyRisks": [
+          "别人只是想随大流，你已经在重估整条河。"
+        ],
+        "signatureScene": {
+          "title": "道德谱系追问",
+          "copy": "《道德谱系》追问善恶判断从哪里来，背后藏着怎样的历史、心理和生命状态。",
+          "caseSeedIds": [
+            "case-nietzsche-002"
+          ],
+          "caseType": "textual-example",
+          "historicityRisk": "low"
+        },
+        "learnableMove": "当你被一个价值判断压住时，先问：“它从哪里来？它让我更有生命力，还是只让我更听话？”",
+        "shareLine": "我的脑回路：先重估价值，再决定要不要服从。",
+        "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表尼采本人授权或真实内心。"
+      },
+      "traceability": {
+        "sourceDossierId": "nietzsche",
+        "sourceClaimIds": [
+          "claim-nietzsche-001",
+          "claim-nietzsche-002"
+        ],
+        "caseSeedIds": [
+          "case-nietzsche-002"
+        ],
+        "riskNoteIds": [
+          "risk-nietzsche-001"
+        ],
+        "sourceIds": []
+      }
+    }
+  ],
+  "reportCopyMap": {
+    "explanationFragments": {
+      "move.definition-check": {
+        "title": "先定义，再站队",
+        "copy": "你会先确认关键概念有没有被说清楚，而不是急着接受一个漂亮结论。",
+        "sourceClaimIds": [
+          "claim-socrates-001"
+        ]
+      },
+      "move.principle-cost": {
+        "title": "原则需要承担成本",
+        "copy": "当代价出现时，你仍倾向于检查这件事是否正当，而不是只看短期损益。",
+        "sourceClaimIds": [
+          "claim-socrates-004"
+        ]
+      },
+      "move.reduce-intervention": {
+        "title": "减少不必要的用力",
+        "copy": "你会注意到有些问题越处理越乱，真正有效的动作可能是松开一点。",
+        "sourceClaimIds": [
+          "claim-laozi-002"
+        ]
+      },
+      "move.empty-space": {
+        "title": "给系统留呼吸口",
+        "copy": "你能看见空白、缓冲和不做的价值，不急着把每个缝隙都填满。",
+        "sourceClaimIds": [
+          "claim-laozi-004"
+        ]
+      },
+      "move.flexible-detour": {
+        "title": "不把胜负押在硬碰硬上",
+        "copy": "你会寻找更低、更软、更顺势的路径，绕开最硬的阻力，而不是把局面推成正面对抗。",
+        "sourceClaimIds": [
+          "claim-laozi-003",
+          "claim-laozi-006"
+        ]
+      },
+      "move.ideal-model": {
+        "title": "先看结构骨架",
+        "copy": "你不满足于修表面现象，会尝试找出背后更稳定的模型。",
+        "sourceClaimIds": [
+          "claim-plato-001"
+        ]
+      },
+      "move.classify": {
+        "title": "把混乱放回框架里",
+        "copy": "你会先区分核心、重复和装饰性的部分，让问题变成可以被讨论的结构。",
+        "sourceClaimIds": [
+          "claim-plato-004"
+        ]
+      },
+      "move.structure-backside": {
+        "title": "看见表象背面",
+        "copy": "你会追问重复问题背后的关系、流程和代价，而不是只归因到某个人。",
+        "sourceClaimIds": [
+          "claim-marx-001"
+        ]
+      },
+      "move.structure-pressure": {
+        "title": "看见结构正在推人妥协",
+        "copy": "你会注意到某些选择不是单个人突然软弱，而是更大的流程、激励和关系在持续施压。",
+        "sourceClaimIds": [
+          "claim-marx-004",
+          "claim-marx-006"
+        ]
+      },
+      "move.structure-conflict": {
+        "title": "把冲突看成结构出口",
+        "copy": "你会把眼前冲突放回更大的结构矛盾里看，寻找它为什么会在这里爆出来。",
+        "sourceClaimIds": [
+          "claim-marx-001",
+          "claim-marx-004"
+        ]
+      },
+      "move.value-genealogy": {
+        "title": "追问价值是谁写的",
+        "copy": "你会检查某个价值判断的来源：它是在创造生命，还是只是包装好的服从。",
+        "sourceClaimIds": [
+          "claim-nietzsche-001"
+        ]
+      },
+      "move.self-overcome": {
+        "title": "把危机当成重写机会",
+        "copy": "你不太愿意只恢复原状，更想借这个节点重新定义自己要成为什么。",
+        "sourceClaimIds": [
+          "claim-nietzsche-003"
+        ]
+      },
+      "move.contrast-pattern": {
+        "title": "在对立里看见运动",
+        "copy": "你的回答同时保留了强追问和低干预，这更像是在变化与张力中找路径。",
+        "sourceClaimIds": [
+          "claim-heraclitus-001"
+        ]
+      }
+    },
+    "dimensionFragments": {
+      "D1_CONCEPT_VS_SITUATION": {
+        "label": "概念追问",
+        "highCopy": "你更倾向先把概念问清楚。",
+        "lowCopy": "你更倾向先看具体局势如何流动。",
+        "midCopy": "你会在概念和局势之间来回校准。"
+      },
+      "D2_STRUCTURE_VS_MODEL": {
+        "label": "结构归因",
+        "highCopy": "你更容易看见现象背后的系统结构。",
+        "lowCopy": "你更容易先建立理想模型或上层秩序。",
+        "midCopy": "你会同时参考结构和模型。"
+      },
+      "D3_VALUE_REVALUATION": {
+        "label": "价值重估",
+        "highCopy": "你更倾向追问价值来源。",
+        "lowCopy": "你更倾向先承接既有规范。",
+        "midCopy": "你会在继承和重估之间切换。"
+      },
+      "D4_INTERVENTION_VS_MINIMAL_ACTION": {
+        "label": "行动力度",
+        "highCopy": "你更倾向主动介入，把问题推到结构变化。",
+        "lowCopy": "你更倾向减少干预，让局面恢复弹性。",
+        "midCopy": "你会根据局势调节出手力度。"
+      },
+      "D5_PRINCIPLE_VS_DETOUR": {
+        "label": "原则与绕行",
+        "highCopy": "你更倾向先守住原则边界。",
+        "lowCopy": "你更倾向寻找柔软绕行的路径。",
+        "midCopy": "你会在原则和绕行之间权衡。"
+      },
+      "D6_SELF_CREATION_VS_COMMON_STRUCTURE": {
+        "label": "自我创造",
+        "highCopy": "你更倾向把选择看成自我创造。",
+        "lowCopy": "你更倾向先看共同结构如何塑造选择。",
+        "midCopy": "你会同时考虑自我和结构。"
+      }
+    },
+    "hiddenRuleFragments": {
+      "H-HERACLITUS-CONTRAST": {
+        "title": "强追问 + 低干预",
+        "copy": "你一方面会追问概念，另一方面又不急着强行介入。这种组合更像是在变化和张力里找路径。",
+        "sourceClaimIds": [
+          "claim-heraclitus-001"
+        ]
+      }
+    }
+  },
+  "imageAssetBriefs": [
+    {
+      "id": "image-brief-laozi-result-share-card-poc-v0",
+      "seriesId": "thinkers-poc",
+      "seriesVersion": "2026-05-20-series-pack-draft",
+      "assetType": "result-share-card",
+      "usageSurface": "share-card",
+      "status": "DRAFT",
+      "subject": {
+        "personId": "laozi",
+        "displayName": "老子",
+        "resultName": "反向松弛大师",
+        "tagline": "你不是没行动力，你只是看得出哪里已经用力过度。",
+        "thinkingTags": [
+          "无为",
+          "柔弱胜刚强",
+          "知止",
+          "留白",
+          "顺势"
+        ],
+        "thinkingMove": "你能看见有些问题是被过度处理出来的。",
+        "isHiddenResult": false
+      },
+      "layout": {
+        "size": "4:5",
+        "composition": "hero-card",
+        "textDensity": "low",
+        "requiredText": [
+          "反向松弛大师",
+          "老子"
+        ],
+        "forbiddenText": [
+          "心理诊断",
+          "授权",
+          "真实内心",
+          "你就是"
+        ]
+      },
+      "styleProfile": {
+        "visualFamily": "sbti-inspired-internet-card",
+        "colorMode": "light",
+        "accentPalette": [
+          "ink-black",
+          "warm-white",
+          "violet",
+          "amber"
+        ],
+        "texture": "clean-digital",
+        "illustrationMode": "mixed",
+        "humorLevel": 3
+      },
+      "prompt": {
+        "positive": "Create a 4:5 NBti result share card for 反向松弛大师. 表现水、留白、绕开硬石的思维动作，而不是仙风道骨肖像。 Use symbols: flowing water, empty space, soft curve around stone, breathing margin. Composition hints: calm movement, low-position flow, minimal but intentional layout. Keep title readable and screenshot-friendly.",
+        "negative": [
+          "realistic Laozi portrait",
+          "mystical deity look",
+          "overly religious symbols"
+        ],
+        "modelNotes": [
+          "Do not create a realistic portrait.",
+          "Do not imply endorsement, diagnosis, or access to true inner life.",
+          "Visualize a thinking pattern, not a literal historical scene."
+        ]
+      },
+      "safety": {
+        "publicDomainMode": true,
+        "noModernPortrait": true,
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "riskLevel": "medium",
+        "qaNotes": [
+          "强调减少不必要干预和系统弹性，不写成消极退缩。"
+        ]
+      },
+      "traceability": {
+        "sourceDossierId": "laozi",
+        "sourceClaimIds": [
+          "claim-laozi-003",
+          "claim-laozi-005"
+        ],
+        "caseSeedIds": [
+          "case-laozi-003"
+        ],
+        "riskNoteIds": [
+          "risk-laozi-001",
+          "risk-laozi-002"
+        ]
+      }
+    },
+    {
+      "id": "image-brief-marx-result-share-card-poc-v0",
+      "seriesId": "thinkers-poc",
+      "seriesVersion": "2026-05-20-series-pack-draft",
+      "assetType": "result-share-card",
+      "usageSurface": "share-card",
+      "status": "DRAFT",
+      "subject": {
+        "personId": "marx",
+        "displayName": "马克思",
+        "resultName": "系统拆墙人",
+        "tagline": "你不是想把事情复杂化，你只是看见了背后的那堵墙。",
+        "thinkingTags": [
+          "结构分析",
+          "异化",
+          "阶级视角",
+          "表象背面"
+        ],
+        "thinkingMove": "你会把重复问题还原到结构和关系里。",
+        "isHiddenResult": false
+      },
+      "layout": {
+        "size": "4:5",
+        "composition": "hero-card",
+        "textDensity": "low",
+        "requiredText": [
+          "系统拆墙人",
+          "马克思"
+        ],
+        "forbiddenText": [
+          "心理诊断",
+          "授权",
+          "真实内心",
+          "你就是"
+        ]
+      },
+      "styleProfile": {
+        "visualFamily": "sbti-inspired-internet-card",
+        "colorMode": "light",
+        "accentPalette": [
+          "ink-black",
+          "warm-white",
+          "violet",
+          "amber"
+        ],
+        "texture": "clean-digital",
+        "illustrationMode": "mixed",
+        "humorLevel": 3
+      },
+      "prompt": {
+        "positive": "Create a 4:5 NBti result share card for 系统拆墙人. 表现墙后结构、关系图、隐藏流程，而不是政治宣传图像。 Use symbols: wall cutaway, relation map, production flow, hidden layer diagram. Composition hints: surface card peeled back, visible system diagram, strong but neutral contrast. Keep title readable and screenshot-friendly.",
+        "negative": [
+          "propaganda poster style",
+          "realistic Marx portrait",
+          "party symbols",
+          "conflict violence"
+        ],
+        "modelNotes": [
+          "Do not create a realistic portrait.",
+          "Do not imply endorsement, diagnosis, or access to true inner life.",
+          "Visualize a thinking pattern, not a literal historical scene."
+        ]
+      },
+      "safety": {
+        "publicDomainMode": true,
+        "noModernPortrait": true,
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "riskLevel": "high",
+        "qaNotes": [
+          "只表达结构分析这一思维动作，不使用政治动员、阵营化或仇恨表达。"
+        ]
+      },
+      "traceability": {
+        "sourceDossierId": "marx",
+        "sourceClaimIds": [
+          "claim-marx-001",
+          "claim-marx-004",
+          "claim-marx-005"
+        ],
+        "caseSeedIds": [
+          "case-marx-001"
+        ],
+        "riskNoteIds": [
+          "risk-marx-001",
+          "risk-marx-002"
+        ]
+      }
+    },
+    {
+      "id": "image-brief-nietzsche-result-share-card-poc-v0",
+      "seriesId": "thinkers-poc",
+      "seriesVersion": "2026-05-20-series-pack-draft",
+      "assetType": "result-share-card",
+      "usageSurface": "share-card",
+      "status": "DRAFT",
+      "subject": {
+        "personId": "nietzsche",
+        "displayName": "尼采",
+        "resultName": "价值爆破手",
+        "tagline": "你不是叛逆，你只是想知道这套价值是谁写的。",
+        "thinkingTags": [
+          "价值重估",
+          "自我超越",
+          "道德谱系",
+          "生命强度"
+        ],
+        "thinkingMove": "你会先问这套价值是谁写的，以及它让人更有生命力还是更听话。",
+        "isHiddenResult": false
+      },
+      "layout": {
+        "size": "4:5",
+        "composition": "hero-card",
+        "textDensity": "low",
+        "requiredText": [
+          "价值爆破手",
+          "尼采"
+        ],
+        "forbiddenText": [
+          "心理诊断",
+          "授权",
+          "真实内心",
+          "你就是"
+        ]
+      },
+      "styleProfile": {
+        "visualFamily": "sbti-inspired-internet-card",
+        "colorMode": "light",
+        "accentPalette": [
+          "ink-black",
+          "warm-white",
+          "violet",
+          "amber"
+        ],
+        "texture": "clean-digital",
+        "illustrationMode": "mixed",
+        "humorLevel": 3
+      },
+      "prompt": {
+        "positive": "Create a 4:5 NBti result share card for 价值爆破手. 表现价值裂纹、重估和自我重写，而不是阴暗危险或强者崇拜。 Use symbols: cracked value tablet, rewriting line, bright rupture, mirror transformation. Composition hints: energetic but controlled, value layer breaking open, clear card hierarchy. Keep title readable and screenshot-friendly.",
+        "negative": [
+          "violent explosion",
+          "superman imagery",
+          "realistic Nietzsche portrait",
+          "dark cult tone"
+        ],
+        "modelNotes": [
+          "Do not create a realistic portrait.",
+          "Do not imply endorsement, diagnosis, or access to true inner life.",
+          "Visualize a thinking pattern, not a literal historical scene."
+        ]
+      },
+      "safety": {
+        "publicDomainMode": true,
+        "noModernPortrait": true,
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "riskLevel": "high",
+        "qaNotes": [
+          "强调价值来源追问和自我超越，不使用伤害、优越、支配他人的表达。"
+        ]
+      },
+      "traceability": {
+        "sourceDossierId": "nietzsche",
+        "sourceClaimIds": [
+          "claim-nietzsche-001",
+          "claim-nietzsche-002"
+        ],
+        "caseSeedIds": [
+          "case-nietzsche-001",
+          "case-nietzsche-002",
+          "case-nietzsche-003"
+        ],
+        "riskNoteIds": [
+          "risk-nietzsche-001",
+          "risk-nietzsche-002"
+        ]
+      }
+    },
+    {
+      "id": "image-brief-plato-result-share-card-poc-v0",
+      "seriesId": "thinkers-poc",
+      "seriesVersion": "2026-05-20-series-pack-draft",
+      "assetType": "result-share-card",
+      "usageSurface": "share-card",
+      "status": "DRAFT",
+      "subject": {
+        "personId": "plato",
+        "displayName": "柏拉图",
+        "resultName": "理想结构师",
+        "tagline": "你不是脱离现实，你只是先想看清现实应该长什么骨架。",
+        "thinkingTags": [
+          "理念",
+          "模型建构",
+          "洞穴转身",
+          "秩序感"
+        ],
+        "thinkingMove": "你会先看这个问题背后有没有一套更清楚的结构。",
+        "isHiddenResult": false
+      },
+      "layout": {
+        "size": "4:5",
+        "composition": "hero-card",
+        "textDensity": "low",
+        "requiredText": [
+          "理想结构师",
+          "柏拉图"
+        ],
+        "forbiddenText": [
+          "心理诊断",
+          "授权",
+          "真实内心",
+          "你就是"
+        ]
+      },
+      "styleProfile": {
+        "visualFamily": "sbti-inspired-internet-card",
+        "colorMode": "light",
+        "accentPalette": [
+          "ink-black",
+          "warm-white",
+          "violet",
+          "amber"
+        ],
+        "texture": "clean-digital",
+        "illustrationMode": "mixed",
+        "humorLevel": 3
+      },
+      "prompt": {
+        "positive": "Create a 4:5 NBti result share card for 理想结构师. 表现影子、模型和转身，不做写实柏拉图肖像。 Use symbols: cave shadow, sun outside frame, geometric model, structured grid. Composition hints: surface layer versus model layer, clean diagrammatic depth, abstract light transition. Keep title readable and screenshot-friendly.",
+        "negative": [
+          "realistic Plato portrait",
+          "political utopia imagery",
+          "religious revelation"
+        ],
+        "modelNotes": [
+          "Do not create a realistic portrait.",
+          "Do not imply endorsement, diagnosis, or access to true inner life.",
+          "Visualize a thinking pattern, not a literal historical scene."
+        ]
+      },
+      "safety": {
+        "publicDomainMode": true,
+        "noModernPortrait": true,
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "riskLevel": "medium",
+        "qaNotes": [
+          "只使用模型、结构和认知转向，不做现代政治类比。"
+        ]
+      },
+      "traceability": {
+        "sourceDossierId": "plato",
+        "sourceClaimIds": [
+          "claim-plato-001",
+          "claim-plato-002"
+        ],
+        "caseSeedIds": [
+          "case-plato-001"
+        ],
+        "riskNoteIds": [
+          "risk-plato-001",
+          "risk-plato-002"
+        ]
+      }
+    },
+    {
+      "id": "image-brief-socrates-result-share-card-poc-v0",
+      "seriesId": "thinkers-poc",
+      "seriesVersion": "2026-05-20-series-pack-draft",
+      "assetType": "result-share-card",
+      "usageSurface": "share-card",
+      "status": "DRAFT",
+      "subject": {
+        "personId": "socrates",
+        "displayName": "苏格拉底",
+        "resultName": "追问型清醒者",
+        "tagline": "你不是爱抬杠，你只是不能让一个概念糊着过关。",
+        "thinkingTags": [
+          "反诘",
+          "自知无知",
+          "定义追问",
+          "原则行动"
+        ],
+        "thinkingMove": "你的回答反复出现先把概念问清楚的动作。",
+        "isHiddenResult": false
+      },
+      "layout": {
+        "size": "4:5",
+        "composition": "hero-card",
+        "textDensity": "low",
+        "requiredText": [
+          "追问型清醒者",
+          "苏格拉底"
+        ],
+        "forbiddenText": [
+          "心理诊断",
+          "授权",
+          "真实内心",
+          "你就是"
+        ]
+      },
+      "styleProfile": {
+        "visualFamily": "sbti-inspired-internet-card",
+        "colorMode": "light",
+        "accentPalette": [
+          "ink-black",
+          "warm-white",
+          "violet",
+          "amber"
+        ],
+        "texture": "clean-digital",
+        "illustrationMode": "mixed",
+        "humorLevel": 3
+      },
+      "prompt": {
+        "positive": "Create a 4:5 NBti result share card for 追问型清醒者. 表现追问、对话、概念澄清，而不是写实古希腊肖像。 Use symbols: question mark, dialogue bubbles, chalk line, simple column silhouette. Composition hints: structured question flow, clean debate card, bright focal question. Keep title readable and screenshot-friendly.",
+        "negative": [
+          "realistic Socrates portrait",
+          "trial scene as factual reenactment",
+          "religious halo"
+        ],
+        "modelNotes": [
+          "Do not create a realistic portrait.",
+          "Do not imply endorsement, diagnosis, or access to true inner life.",
+          "Visualize a thinking pattern, not a literal historical scene."
+        ]
+      },
+      "safety": {
+        "publicDomainMode": true,
+        "noModernPortrait": true,
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "riskLevel": "medium",
+        "qaNotes": [
+          "报告和视觉只说公开文本中的思维模型，不推断真实内心。"
+        ]
+      },
+      "traceability": {
+        "sourceDossierId": "socrates",
+        "sourceClaimIds": [
+          "claim-socrates-002",
+          "claim-socrates-003"
+        ],
+        "caseSeedIds": [
+          "case-socrates-001"
+        ],
+        "riskNoteIds": [
+          "risk-socrates-001",
+          "risk-socrates-002"
+        ]
+      }
+    }
+  ],
+  "safety": {
+    "disclaimers": [
+      "本测试是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断。",
+      "结果不代表任何人物本人授权、认可或真实内心。",
+      "人物名称只用于描述公开可讨论的思维模型，不用于人格判断或能力优劣判断。"
+    ],
+    "forbiddenClaims": [
+      "你就是某位思想家",
+      "这是心理诊断",
+      "人物本人授权或认可了本测试",
+      "本结果揭示人物真实内心",
+      "本结果证明用户人格优劣"
+    ],
+    "requiredCopyRules": [
+      "用户可见表达必须使用“更接近某种思维模型”口径。",
+      "报告解释必须回到 ThinkingProfile.coreMoves 或 reportSeeds。",
+      "视觉素材必须表现思维动作，不暗示写实肖像授权。"
+    ],
+    "allowSyntheticPocClaims": false,
+    "qaRequiredBeforeLive": true
+  },
+  "analyticsEvents": [
+    {
+      "eventName": "nbti_quiz_started",
+      "triggerSurface": "quiz-page",
+      "requiredFields": [
+        "seriesId",
+        "seriesVersion",
+        "seriesContentHash"
+      ],
+      "forbiddenFields": [
+        "name",
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "eventName": "nbti_answer_selected",
+      "triggerSurface": "quiz-page",
+      "requiredFields": [
+        "seriesId",
+        "seriesVersion",
+        "questionId",
+        "optionId"
+      ],
+      "forbiddenFields": [
+        "freeText"
+      ]
+    },
+    {
+      "eventName": "nbti_quiz_completed",
+      "triggerSurface": "quiz-page",
+      "requiredFields": [
+        "seriesId",
+        "seriesVersion",
+        "primaryPersonId",
+        "confidenceLevel"
+      ],
+      "forbiddenFields": [
+        "name",
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "eventName": "nbti_report_viewed",
+      "triggerSurface": "report-page",
+      "requiredFields": [
+        "seriesId",
+        "seriesVersion",
+        "primaryPersonId"
+      ],
+      "forbiddenFields": [
+        "name",
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "eventName": "nbti_share_clicked",
+      "triggerSurface": "report-page",
+      "requiredFields": [
+        "seriesId",
+        "seriesVersion",
+        "primaryPersonId"
+      ],
+      "forbiddenFields": [
+        "name",
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "eventName": "nbti_visiontree_clicked",
+      "triggerSurface": "report-page",
+      "requiredFields": [
+        "seriesId",
+        "seriesVersion",
+        "primaryPersonId"
+      ],
+      "forbiddenFields": [
+        "name",
+        "phone",
+        "email"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "thinking-profile-socrates-poc-v0",
+  "personId": "socrates",
+  "seriesId": "thinkers-poc",
+  "status": "DRAFT",
+  "updatedAt": "2026-05-19",
+  "display": {
+    "displayName": "苏格拉底",
+    "resultName": "追问型清醒者",
+    "oneLineProfile": "把确信变成可检验的问题，先澄清概念，再承担原则成本。"
+  },
+  "measurement": {
+    "dimensionTargets": {
+      "D1_CONCEPT_VS_SITUATION": 2,
+      "D2_STRUCTURE_VS_MODEL": 0,
+      "D3_VALUE_REVALUATION": 0,
+      "D4_INTERVENTION_VS_MINIMAL_ACTION": 0,
+      "D5_PRINCIPLE_VS_DETOUR": 2,
+      "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+    },
+    "primaryDimensionIds": ["D1_CONCEPT_VS_SITUATION", "D5_PRINCIPLE_VS_DETOUR"],
+    "secondaryDimensionIds": ["D2_STRUCTURE_VS_MODEL"],
+    "expectedExplanationKeys": ["move.definition-check", "move.principle-cost"],
+    "confusableWithPersonIds": ["plato", "nietzsche"]
+  },
+  "coreMoves": [
+    {
+      "id": "definition-check",
+      "label": "定义追问",
+      "description": "遇到共识或价值词时，先追问关键概念到底指什么。",
+      "measurementSignal": "用户选择先澄清词义、前提和判断标准，而不是立刻站队或执行。",
+      "reportLanguage": "你的回答反复出现先把概念问清楚的动作。",
+      "sourceClaimIds": ["claim-socrates-002", "claim-socrates-003", "claim-socrates-004"]
+    },
+    {
+      "id": "principle-cost",
+      "label": "原则成本检查",
+      "description": "在现实利益或压力出现时，先检查行为是否仍然正当。",
+      "measurementSignal": "用户愿意为了正当性放慢、拒绝或重新审查一个有诱惑力的选择。",
+      "reportLanguage": "你会先看这件事是否值得用越界方式换来。",
+      "sourceClaimIds": ["claim-socrates-006", "claim-socrates-007"]
+    }
+  ],
+  "distinguishingMoves": [
+    {
+      "id": "socrates-vs-plato",
+      "label": "先问定义，而不是先搭模型",
+      "differentiatesFromPersonIds": ["plato"],
+      "description": "苏格拉底型更常把问题拆成可追问的定义；柏拉图型更常先寻找上层结构或理想模型。",
+      "scoringSignal": "D1 高且 D2 不明显偏向上层建模时，优先支持苏格拉底。",
+      "sourceClaimIds": ["claim-socrates-003", "claim-plato-001"]
+    },
+    {
+      "id": "socrates-vs-laozi",
+      "label": "守住正当性，而不是绕开阻力",
+      "differentiatesFromPersonIds": ["laozi"],
+      "description": "苏格拉底型会把原则边界说清楚；老子型更倾向降低干预、顺势绕行。",
+      "scoringSignal": "D5 高支持苏格拉底，D5 低且 D4 低支持老子。",
+      "sourceClaimIds": ["claim-socrates-006", "claim-laozi-003"]
+    }
+  ],
+  "antiPatterns": [
+    {
+      "id": "socrates-antipattern-flow-first",
+      "label": "先顺势，不追问",
+      "description": "用户优先观察局势、绕开冲突或减少动作，而不是追问概念与正当性。",
+      "shouldReduceMatchForPersonIds": ["socrates"],
+      "expectedDimensionDirection": {
+        "D1_CONCEPT_VS_SITUATION": "low",
+        "D5_PRINCIPLE_VS_DETOUR": "low"
+      },
+      "sourceClaimIds": ["claim-laozi-002", "claim-laozi-003"]
+    },
+    {
+      "id": "socrates-antipattern-structure-blame",
+      "label": "只看结构归因",
+      "description": "用户跳过定义追问，直接把问题归因到关系、流程或利益结构。",
+      "shouldReduceMatchForPersonIds": ["socrates"],
+      "expectedDimensionDirection": {
+        "D2_STRUCTURE_VS_MODEL": "high"
+      },
+      "sourceClaimIds": ["claim-marx-004"]
+    }
+  ],
+  "quizSeeds": [
+    {
+      "id": "quiz-seed-socrates-definition",
+      "conflict": "所有人都同意一个判断，但关键概念没有被定义。",
+      "expectedChoicePattern": "先问清这个词具体意味着什么，以及判断标准是什么。",
+      "avoidChoicePattern": "直接接受共识、顺势推进或先找系统结构。",
+      "targetDimensionIds": ["D1_CONCEPT_VS_SITUATION"],
+      "differentiatesFromPersonIds": ["laozi", "marx", "plato"],
+      "sourceClaimIds": ["claim-socrates-003", "claim-socrates-004"],
+      "caseSeedIds": []
+    },
+    {
+      "id": "quiz-seed-socrates-principle-cost",
+      "conflict": "一个机会很有利，但需要越过重要边界。",
+      "expectedChoicePattern": "先检查是否用不正当方式换取结果。",
+      "avoidChoicePattern": "只看收益、绕行技巧或自我创造感。",
+      "targetDimensionIds": ["D5_PRINCIPLE_VS_DETOUR"],
+      "differentiatesFromPersonIds": ["laozi", "nietzsche", "marx"],
+      "sourceClaimIds": ["claim-socrates-006", "claim-socrates-007"],
+      "caseSeedIds": ["case-socrates-001"]
+    }
+  ],
+  "reportSeeds": [
+    {
+      "id": "report-seed-socrates-definition-check",
+      "explanationKey": "move.definition-check",
+      "userFacingClaim": "你会把漂亮结论拆回关键概念和前提。",
+      "allowedLanguage": ["更接近苏格拉底式追问", "先澄清概念", "检查前提"],
+      "forbiddenLanguage": ["你就是苏格拉底", "你天生爱抬杠", "你的人格是审判型"],
+      "sourceClaimIds": ["claim-socrates-002", "claim-socrates-003"]
+    },
+    {
+      "id": "report-seed-socrates-principle-cost",
+      "explanationKey": "move.principle-cost",
+      "userFacingClaim": "当代价出现时，你仍会检查正当性。",
+      "allowedLanguage": ["原则边界", "正当性检查", "承担成本"],
+      "forbiddenLanguage": ["道德优越", "一定正确", "真实内心"],
+      "sourceClaimIds": ["claim-socrates-006", "claim-socrates-007"]
+    }
+  ],
+  "visualSeeds": [
+    {
+      "id": "visual-seed-socrates-dialogue",
+      "visualIntent": "表现追问、对话、概念澄清，而不是写实古希腊肖像。",
+      "symbols": ["question mark", "dialogue bubbles", "chalk line", "simple column silhouette"],
+      "compositionHints": ["structured question flow", "clean debate card", "bright focal question"],
+      "avoidVisuals": ["realistic Socrates portrait", "trial scene as factual reenactment", "religious halo"],
+      "sourceClaimIds": ["claim-socrates-002", "claim-socrates-003"],
+      "riskNoteIds": ["risk-socrates-001", "risk-socrates-002"]
+    }
+  ],
+  "riskNotes": [
+    {
+      "id": "thinking-risk-socrates-001",
+      "riskLevel": "medium",
+      "risk": "苏格拉底没有存世自著，公开形象经由文本中介。",
+      "mitigation": "报告和视觉只说公开文本中的思维模型，不推断真实内心。",
+      "appliesTo": ["report", "image", "share"]
+    }
+  ],
+  "traceability": {
+    "sourceDossierId": "socrates",
+    "sourcePersonCardId": "person-card-socrates-v0",
+    "sourceClaimIds": ["claim-socrates-001", "claim-socrates-002", "claim-socrates-003", "claim-socrates-004", "claim-socrates-006", "claim-socrates-007"],
+    "caseSeedIds": ["case-socrates-001"],
+    "riskNoteIds": ["risk-socrates-001", "risk-socrates-002", "risk-socrates-003"],
+    "sourceIds": ["S1", "S2", "S3", "S5", "S6", "S7", "S9"]
+  },
+  "quality": {
+    "coverageNotes": ["当前画像已覆盖定义追问和原则成本两个主要测量方向。"],
+    "openQuestions": ["正式 READY 前需确认 Q1 中给尼采的弱加分是否会稀释苏格拉底的定义追问信号。"]
+  }
+}

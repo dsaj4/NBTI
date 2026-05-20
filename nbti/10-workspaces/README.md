@@ -13,6 +13,7 @@
 - `quiz-design`
 - `scoring-system`
 - `report-system`
+- `image-asset-system`
 - `frontend`
 - `backend-data`
 - `qa-safety`

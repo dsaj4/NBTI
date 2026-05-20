@@ -7,6 +7,7 @@
 
 本阶段交付给 `scoring-system` 的不是评分代码，而是可实现的评分素材：
 
+- 机器可读 POC 包：`machine-readable/thinkers-poc-weighted-pack.json`
 - 维度列表：`dimension-candidates.md`
 - 5 人初始 `PersonQuizProfile`
 - POC 题库：`question-bank-poc.md`
@@ -70,6 +71,7 @@ dimensionScores: Record<string, number>;
 
 ## Acceptance For POC
 
+- scoring-system 的 `fixtures/thinkers-poc.js` 应与 `machine-readable/thinkers-poc-weighted-pack.json` 对齐，避免继续依赖 `poc.synthetic-weight`。
 - 5 条典型 replay path 均命中预期人物。
 - 2 条 mixed path 能触发低置信或 tie-breaker。
 - 每个 POC 问题至少产生 1 个 explanation key。

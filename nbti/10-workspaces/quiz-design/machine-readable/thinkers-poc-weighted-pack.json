@@ -1,0 +1,619 @@
+{
+  "id": "thinkers-poc",
+  "version": "2026-05-18-quiz-design-weighted-draft",
+  "status": "DRAFT",
+  "authority": "quiz-design",
+  "notes": [
+    "This is the quiz-design authoritative machine-readable weighted draft for the 5-person POC.",
+    "It aligns with scoring-system fixtures/thinkers-poc.js but replaces synthetic source anchors with quiz-design traceability.",
+    "It is not a READY series pack and must be reviewed by scoring-system and qa-safety before user-visible use."
+  ],
+  "dimensions": [
+    {
+      "id": "D1_CONCEPT_VS_SITUATION",
+      "label": "概念澄清 vs 情势顺应",
+      "lowPole": "情势顺应",
+      "highPole": "概念澄清"
+    },
+    {
+      "id": "D2_STRUCTURE_VS_MODEL",
+      "label": "表象拆解 vs 上层建模",
+      "lowPole": "上层建模",
+      "highPole": "表象拆解"
+    },
+    {
+      "id": "D3_VALUE_REVALUATION",
+      "label": "价值重估",
+      "lowPole": "规范承接",
+      "highPole": "价值重估"
+    },
+    {
+      "id": "D4_INTERVENTION_VS_MINIMAL_ACTION",
+      "label": "直接介入 vs 最少动作",
+      "lowPole": "最少动作",
+      "highPole": "直接介入"
+    },
+    {
+      "id": "D5_PRINCIPLE_VS_DETOUR",
+      "label": "原则承担 vs 弹性绕行",
+      "lowPole": "弹性绕行",
+      "highPole": "原则承担"
+    },
+    {
+      "id": "D6_SELF_CREATION_VS_COMMON_STRUCTURE",
+      "label": "自我创造 vs 共同结构",
+      "lowPole": "共同结构",
+      "highPole": "自我创造"
+    }
+  ],
+  "people": [
+    {
+      "personId": "socrates",
+      "seriesId": "thinkers-poc",
+      "resultName": "追问型清醒者",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": 2,
+        "D2_STRUCTURE_VS_MODEL": 0,
+        "D3_VALUE_REVALUATION": 0,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": 0,
+        "D5_PRINCIPLE_VS_DETOUR": 2,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+      },
+      "signatureMoves": ["definition-check", "elenchus", "principle-cost"],
+      "sourceDossierId": "socrates",
+      "sourceClaimIds": ["claim-socrates-001", "claim-socrates-002", "claim-socrates-003", "claim-socrates-004", "claim-socrates-006", "claim-socrates-007"]
+    },
+    {
+      "personId": "laozi",
+      "seriesId": "thinkers-poc",
+      "resultName": "反向松弛大师",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": -2,
+        "D2_STRUCTURE_VS_MODEL": 0,
+        "D3_VALUE_REVALUATION": -1,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": -2,
+        "D5_PRINCIPLE_VS_DETOUR": -2,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+      },
+      "signatureMoves": ["reduce-intervention", "empty-space", "flexible-detour"],
+      "sourceDossierId": "laozi",
+      "sourceClaimIds": ["claim-laozi-001", "claim-laozi-002", "claim-laozi-003", "claim-laozi-004", "claim-laozi-005", "claim-laozi-006"]
+    },
+    {
+      "personId": "plato",
+      "seriesId": "thinkers-poc",
+      "resultName": "理想结构师",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": 1,
+        "D2_STRUCTURE_VS_MODEL": -2,
+        "D3_VALUE_REVALUATION": -1,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": 0,
+        "D5_PRINCIPLE_VS_DETOUR": 1,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
+      },
+      "signatureMoves": ["ideal-model", "forms", "cave-turn"],
+      "sourceDossierId": "plato",
+      "sourceClaimIds": ["claim-plato-001", "claim-plato-002", "claim-plato-003", "claim-plato-004", "claim-plato-006"]
+    },
+    {
+      "personId": "marx",
+      "seriesId": "thinkers-poc",
+      "resultName": "系统拆墙人",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": 0,
+        "D2_STRUCTURE_VS_MODEL": 2,
+        "D3_VALUE_REVALUATION": 0,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": 2,
+        "D5_PRINCIPLE_VS_DETOUR": 0,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -2
+      },
+      "signatureMoves": ["structure-backside", "production-relations", "structure-pressure"],
+      "sourceDossierId": "marx",
+      "sourceClaimIds": ["claim-marx-001", "claim-marx-003", "claim-marx-004", "claim-marx-005", "claim-marx-006"]
+    },
+    {
+      "personId": "nietzsche",
+      "seriesId": "thinkers-poc",
+      "resultName": "价值爆破手",
+      "coreDimensions": {
+        "D1_CONCEPT_VS_SITUATION": 0,
+        "D2_STRUCTURE_VS_MODEL": 0,
+        "D3_VALUE_REVALUATION": 2,
+        "D4_INTERVENTION_VS_MINIMAL_ACTION": 2,
+        "D5_PRINCIPLE_VS_DETOUR": 0,
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
+      },
+      "signatureMoves": ["value-genealogy", "self-overcome", "life-intensity"],
+      "sourceDossierId": "nietzsche",
+      "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-002", "claim-nietzsche-003", "claim-nietzsche-004", "claim-nietzsche-006"]
+    }
+  ],
+  "hiddenPeople": [],
+  "hiddenTriggerRules": [],
+  "questions": [
+    {
+      "id": "Q1_REASONABLE",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": ["D1_CONCEPT_VS_SITUATION", "D2_STRUCTURE_VS_MODEL", "D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
+      "differentiatesPersonIds": ["socrates", "laozi", "marx", "plato"],
+      "sourceDossierIds": ["socrates", "laozi", "marx", "plato"],
+      "riskLevel": "low",
+      "prompt": "会议开到最后，大家都说“这个方案挺合理”。你看着白板，突然发现没人说清它到底合理在哪里。你会先：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "问清楚：“合理”是省钱、低风险，还是长期值得？",
+          "dimensionWeights": { "D1_CONCEPT_VS_SITUATION": 2, "D5_PRINCIPLE_VS_DETOUR": 1 },
+          "personWeights": { "socrates": 2, "nietzsche": 1 },
+          "explanationKeys": ["move.definition-check"],
+          "sourceClaimIds": ["claim-socrates-003", "claim-socrates-004", "claim-socrates-006"]
+        },
+        {
+          "id": "B",
+          "label": "退一步，看是不是管得太细，方案才越来越僵。",
+          "dimensionWeights": { "D1_CONCEPT_VS_SITUATION": -2, "D4_INTERVENTION_VS_MINIMAL_ACTION": -2 },
+          "personWeights": { "laozi": 2 },
+          "explanationKeys": ["move.reduce-intervention"],
+          "sourceClaimIds": ["claim-laozi-002", "claim-laozi-004", "claim-laozi-006"]
+        },
+        {
+          "id": "C",
+          "label": "看谁会从这个方案里受益，谁要替它付代价。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": 2, "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -1 },
+          "personWeights": { "marx": 2 },
+          "explanationKeys": ["move.structure-backside"],
+          "sourceClaimIds": ["claim-marx-004", "claim-marx-005", "claim-marx-006"]
+        },
+        {
+          "id": "D",
+          "label": "先搭一个判断框架，再看它到底放不放得进去。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": -2, "D1_CONCEPT_VS_SITUATION": 1 },
+          "personWeights": { "plato": 2 },
+          "explanationKeys": ["move.ideal-model"],
+          "sourceClaimIds": ["claim-plato-001", "claim-plato-004", "claim-plato-006"]
+        }
+      ]
+    },
+    {
+      "id": "Q2_REPEATED_FAILURE",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": ["D1_CONCEPT_VS_SITUATION", "D2_STRUCTURE_VS_MODEL", "D3_VALUE_REVALUATION", "D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
+      "differentiatesPersonIds": ["marx", "nietzsche", "socrates", "laozi"],
+      "sourceDossierIds": ["marx", "nietzsche", "socrates", "laozi"],
+      "riskLevel": "low",
+      "prompt": "同一个坑，团队第三次掉进去。群里开始熟练地甩锅：“还是那几个人不靠谱。”你会先想：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "看是什么结构，让不同的人在这里做出同样选择。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": 2, "D4_INTERVENTION_VS_MINIMAL_ACTION": 1 },
+          "personWeights": { "marx": 2 },
+          "explanationKeys": ["move.structure-backside"],
+          "sourceClaimIds": ["claim-marx-001", "claim-marx-004", "claim-marx-006"]
+        },
+        {
+          "id": "B",
+          "label": "问“靠谱”这套标准是谁写的，还值不值得服从。",
+          "dimensionWeights": { "D3_VALUE_REVALUATION": 2, "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2 },
+          "personWeights": { "nietzsche": 2 },
+          "explanationKeys": ["move.value-genealogy"],
+          "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-004", "claim-nietzsche-006"]
+        },
+        {
+          "id": "C",
+          "label": "先把“不靠谱”说清楚：到底是哪种行为？",
+          "dimensionWeights": { "D1_CONCEPT_VS_SITUATION": 2 },
+          "personWeights": { "socrates": 2 },
+          "explanationKeys": ["move.definition-check"],
+          "sourceClaimIds": ["claim-socrates-003", "claim-socrates-004"]
+        },
+        {
+          "id": "D",
+          "label": "看是不是控制加太多，事情才越修越乱。",
+          "dimensionWeights": { "D4_INTERVENTION_VS_MINIMAL_ACTION": -2, "D5_PRINCIPLE_VS_DETOUR": -1 },
+          "personWeights": { "laozi": 2 },
+          "explanationKeys": ["move.reduce-intervention"],
+          "sourceClaimIds": ["claim-laozi-002", "claim-laozi-004", "claim-laozi-006"]
+        }
+      ]
+    },
+    {
+      "id": "Q3_OVERPACKED_PLAN",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": ["D1_CONCEPT_VS_SITUATION", "D2_STRUCTURE_VS_MODEL", "D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR"],
+      "differentiatesPersonIds": ["laozi", "plato", "socrates"],
+      "sourceDossierIds": ["laozi", "plato", "socrates"],
+      "caseSeedIds": ["case-laozi-003"],
+      "riskLevel": "low",
+      "prompt": "一个产品计划被塞满了功能、目标和时间表，连喘气的位置都没有。你第一反应是：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "先删一部分，把空位和缓冲留回来。",
+          "dimensionWeights": { "D4_INTERVENTION_VS_MINIMAL_ACTION": -2, "D5_PRINCIPLE_VS_DETOUR": -1 },
+          "personWeights": { "laozi": 2 },
+          "explanationKeys": ["move.empty-space"],
+          "sourceClaimIds": ["claim-laozi-005", "claim-laozi-006"]
+        },
+        {
+          "id": "B",
+          "label": "画出骨架，看哪些是核心，哪些只是装饰。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": -2, "D1_CONCEPT_VS_SITUATION": 1 },
+          "personWeights": { "plato": 2 },
+          "explanationKeys": ["move.ideal-model"],
+          "sourceClaimIds": ["claim-plato-001", "claim-plato-004", "claim-plato-006"]
+        },
+        {
+          "id": "C",
+          "label": "把功能分门别类，找出重复和混杂的部分。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": 1 },
+          "personWeights": { "marx": 1, "plato": 1 },
+          "explanationKeys": ["move.classify"],
+          "sourceClaimIds": ["claim-plato-004"],
+          "qaNotes": ["Future Aristotle placeholder: replace or reweight after Aristotle dossier exists."]
+        },
+        {
+          "id": "D",
+          "label": "追问：这个计划真正要解决的问题是什么？",
+          "dimensionWeights": { "D1_CONCEPT_VS_SITUATION": 2 },
+          "personWeights": { "socrates": 2 },
+          "explanationKeys": ["move.definition-check"],
+          "sourceClaimIds": ["claim-socrates-003", "claim-socrates-004"]
+        }
+      ]
+    },
+    {
+      "id": "Q4_LIFE_VALUE",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": ["D1_CONCEPT_VS_SITUATION", "D2_STRUCTURE_VS_MODEL", "D3_VALUE_REVALUATION", "D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
+      "differentiatesPersonIds": ["nietzsche", "socrates", "marx", "laozi"],
+      "sourceDossierIds": ["nietzsche", "socrates", "marx", "laozi"],
+      "riskLevel": "medium",
+      "prompt": "身边很多人都说“这样选择才算有出息”，语气熟练得像系统默认设置。你听着有点不舒服，会先：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "问这套标准从哪里来，它让我更有生命力还是更听话。",
+          "dimensionWeights": { "D3_VALUE_REVALUATION": 2, "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 1 },
+          "personWeights": { "nietzsche": 2 },
+          "explanationKeys": ["move.value-genealogy"],
+          "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-003", "claim-nietzsche-004"]
+        },
+        {
+          "id": "B",
+          "label": "问“有出息”到底指什么，这个标准能不能说清。",
+          "dimensionWeights": { "D1_CONCEPT_VS_SITUATION": 2 },
+          "personWeights": { "socrates": 2 },
+          "explanationKeys": ["move.definition-check"],
+          "sourceClaimIds": ["claim-socrates-003", "claim-socrates-004"]
+        },
+        {
+          "id": "C",
+          "label": "看这个标准服务了什么结构，谁因此受益。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": 2, "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -1 },
+          "personWeights": { "marx": 2 },
+          "explanationKeys": ["move.structure-backside"],
+          "sourceClaimIds": ["claim-marx-004", "claim-marx-005", "claim-marx-006"]
+        },
+        {
+          "id": "D",
+          "label": "先退半步，不急着被这套评价推着走。",
+          "dimensionWeights": { "D4_INTERVENTION_VS_MINIMAL_ACTION": -1, "D5_PRINCIPLE_VS_DETOUR": -1 },
+          "personWeights": { "laozi": 2 },
+          "explanationKeys": ["move.flexible-detour"],
+          "sourceClaimIds": ["claim-laozi-002", "claim-laozi-003", "claim-laozi-006"]
+        }
+      ]
+    },
+    {
+      "id": "Q5_PRINCIPLE_COST",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": ["D1_CONCEPT_VS_SITUATION", "D2_STRUCTURE_VS_MODEL", "D3_VALUE_REVALUATION", "D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
+      "differentiatesPersonIds": ["socrates", "laozi", "nietzsche", "marx"],
+      "sourceDossierIds": ["socrates", "laozi", "nietzsche", "marx"],
+      "riskLevel": "medium",
+      "prompt": "一个机会很诱人，但接下它需要你越过某条重要边界；拒绝又会损失不少现实利益。你会先看：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "这是不是在用不正当方式，换一个看起来好的结果。",
+          "dimensionWeights": { "D5_PRINCIPLE_VS_DETOUR": 2, "D1_CONCEPT_VS_SITUATION": 1 },
+          "personWeights": { "socrates": 2 },
+          "explanationKeys": ["move.principle-cost"],
+          "sourceClaimIds": ["claim-socrates-006", "claim-socrates-007"]
+        },
+        {
+          "id": "B",
+          "label": "有没有第三条路，不硬接，也不硬撞。",
+          "dimensionWeights": { "D5_PRINCIPLE_VS_DETOUR": -2, "D4_INTERVENTION_VS_MINIMAL_ACTION": -1 },
+          "personWeights": { "laozi": 2 },
+          "explanationKeys": ["move.flexible-detour"],
+          "sourceClaimIds": ["claim-laozi-003", "claim-laozi-004", "claim-laozi-006"]
+        },
+        {
+          "id": "C",
+          "label": "它是否逼我成为一个更真实、更有力量的自己。",
+          "dimensionWeights": { "D3_VALUE_REVALUATION": 1, "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2 },
+          "personWeights": { "nietzsche": 2 },
+          "explanationKeys": ["move.self-overcome"],
+          "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-002", "claim-nietzsche-005"]
+        },
+        {
+          "id": "D",
+          "label": "背后是不是有一套结构，在逼人不断妥协。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": 1, "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -2 },
+          "personWeights": { "marx": 2 },
+          "explanationKeys": ["move.structure-pressure"],
+          "sourceClaimIds": ["claim-marx-001", "claim-marx-004", "claim-marx-006"]
+        }
+      ]
+    },
+    {
+      "id": "Q6_SURFACE_PATCH",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": ["D1_CONCEPT_VS_SITUATION", "D2_STRUCTURE_VS_MODEL", "D4_INTERVENTION_VS_MINIMAL_ACTION"],
+      "differentiatesPersonIds": ["plato", "marx", "laozi", "socrates"],
+      "sourceDossierIds": ["plato", "marx", "laozi", "socrates"],
+      "caseSeedIds": ["case-plato-001"],
+      "riskLevel": "low",
+      "prompt": "项目开始冒烟，大家忙着给表面症状贴创可贴。你会先：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "问背后有没有更清楚的模型，眼前这些是不是影子。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": -2 },
+          "personWeights": { "plato": 2 },
+          "explanationKeys": ["move.ideal-model"],
+          "sourceClaimIds": ["claim-plato-001", "claim-plato-002", "claim-plato-004"]
+        },
+        {
+          "id": "B",
+          "label": "追到流程、分工和关系里，看症状是怎么被生产出来的。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": 2, "D4_INTERVENTION_VS_MINIMAL_ACTION": 1 },
+          "personWeights": { "marx": 2 },
+          "explanationKeys": ["move.structure-backside"],
+          "sourceClaimIds": ["claim-marx-001", "claim-marx-004", "claim-marx-005"]
+        },
+        {
+          "id": "C",
+          "label": "先停掉多余动作，看真实问题会不会自己露出来。",
+          "dimensionWeights": { "D4_INTERVENTION_VS_MINIMAL_ACTION": -2 },
+          "personWeights": { "laozi": 2 },
+          "explanationKeys": ["move.reduce-intervention"],
+          "sourceClaimIds": ["claim-laozi-002", "claim-laozi-004", "claim-laozi-006"]
+        },
+        {
+          "id": "D",
+          "label": "先定义“问题”是什么，避免大家各修各的。",
+          "dimensionWeights": { "D1_CONCEPT_VS_SITUATION": 2 },
+          "personWeights": { "socrates": 2 },
+          "explanationKeys": ["move.definition-check"],
+          "sourceClaimIds": ["claim-socrates-003", "claim-socrates-004"]
+        }
+      ]
+    },
+    {
+      "id": "Q7_STRONG_OPPONENT",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": ["D1_CONCEPT_VS_SITUATION", "D2_STRUCTURE_VS_MODEL", "D3_VALUE_REVALUATION", "D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
+      "differentiatesPersonIds": ["laozi", "nietzsche", "socrates", "marx"],
+      "sourceDossierIds": ["laozi", "nietzsche", "socrates", "marx"],
+      "caseSeedIds": ["case-laozi-003"],
+      "riskLevel": "medium",
+      "prompt": "你遇到一个强势对手，对方很想把局面推成正面对抗，最好还带观众席。你更可能：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "退到低处绕开阻力，不把胜负押在硬撞上。",
+          "dimensionWeights": { "D5_PRINCIPLE_VS_DETOUR": -2, "D4_INTERVENTION_VS_MINIMAL_ACTION": -1 },
+          "personWeights": { "laozi": 2 },
+          "explanationKeys": ["move.flexible-detour"],
+          "sourceClaimIds": ["claim-laozi-003", "claim-laozi-004", "claim-laozi-006"]
+        },
+        {
+          "id": "B",
+          "label": "把它当成一次重估：我到底想成为什么样的人？",
+          "dimensionWeights": { "D3_VALUE_REVALUATION": 1, "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2 },
+          "personWeights": { "nietzsche": 2 },
+          "explanationKeys": ["move.self-overcome"],
+          "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-002", "claim-nietzsche-005"]
+        },
+        {
+          "id": "C",
+          "label": "先确认自己的立场是否正当，再决定要不要让步。",
+          "dimensionWeights": { "D5_PRINCIPLE_VS_DETOUR": 2, "D1_CONCEPT_VS_SITUATION": 1 },
+          "personWeights": { "socrates": 2 },
+          "explanationKeys": ["move.principle-cost"],
+          "sourceClaimIds": ["claim-socrates-006", "claim-socrates-007"]
+        },
+        {
+          "id": "D",
+          "label": "看这场冲突是不是更大结构矛盾的出口。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": 1, "D4_INTERVENTION_VS_MINIMAL_ACTION": 2 },
+          "personWeights": { "marx": 2 },
+          "explanationKeys": ["move.structure-conflict"],
+          "sourceClaimIds": ["claim-marx-001", "claim-marx-004", "claim-marx-006"]
+        }
+      ]
+    },
+    {
+      "id": "Q8_BEAUTIFUL_ADVICE",
+      "seriesId": "thinkers-poc",
+      "status": "DRAFT",
+      "purpose": "person-differentiation",
+      "targetDimensions": ["D1_CONCEPT_VS_SITUATION", "D2_STRUCTURE_VS_MODEL", "D3_VALUE_REVALUATION", "D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
+      "differentiatesPersonIds": ["socrates", "nietzsche", "plato", "laozi"],
+      "sourceDossierIds": ["socrates", "nietzsche", "plato", "laozi"],
+      "riskLevel": "low",
+      "prompt": "朋友抛来一句很漂亮的人生建议，听起来顺得像能直接印在杯子上。但你还没完全买账。你会：",
+      "promptMode": "modern-scenario",
+      "options": [
+        {
+          "id": "A",
+          "label": "问它的前提是什么，能不能经得住反例。",
+          "dimensionWeights": { "D1_CONCEPT_VS_SITUATION": 2 },
+          "personWeights": { "socrates": 2 },
+          "explanationKeys": ["move.definition-check"],
+          "sourceClaimIds": ["claim-socrates-003", "claim-socrates-004", "claim-socrates-006"]
+        },
+        {
+          "id": "B",
+          "label": "问它背后的价值是谁写的，是否真的增强生命。",
+          "dimensionWeights": { "D3_VALUE_REVALUATION": 2, "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 1 },
+          "personWeights": { "nietzsche": 2 },
+          "explanationKeys": ["move.value-genealogy"],
+          "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-003", "claim-nietzsche-004"]
+        },
+        {
+          "id": "C",
+          "label": "放进更大的生活模型里，看它能不能自洽。",
+          "dimensionWeights": { "D2_STRUCTURE_VS_MODEL": -1, "D1_CONCEPT_VS_SITUATION": 1 },
+          "personWeights": { "plato": 2 },
+          "explanationKeys": ["move.ideal-model"],
+          "sourceClaimIds": ["claim-plato-001", "claim-plato-004", "claim-plato-006"]
+        },
+        {
+          "id": "D",
+          "label": "先不急着采纳，看看是不是又在给自己加压。",
+          "dimensionWeights": { "D4_INTERVENTION_VS_MINIMAL_ACTION": -1, "D5_PRINCIPLE_VS_DETOUR": -1 },
+          "personWeights": { "laozi": 2 },
+          "explanationKeys": ["move.reduce-intervention"],
+          "sourceClaimIds": ["claim-laozi-002", "claim-laozi-004", "claim-laozi-006"]
+        }
+      ]
+    }
+  ],
+  "replayPersonas": [
+    {
+      "id": "RP-SOCRATES-01",
+      "kind": "stable",
+      "intendedResultPersonId": "socrates",
+      "answers": {
+        "Q1_REASONABLE": "A",
+        "Q2_REPEATED_FAILURE": "C",
+        "Q3_OVERPACKED_PLAN": "D",
+        "Q4_LIFE_VALUE": "B",
+        "Q5_PRINCIPLE_COST": "A",
+        "Q6_SURFACE_PATCH": "D",
+        "Q7_STRONG_OPPONENT": "C",
+        "Q8_BEAUTIFUL_ADVICE": "A"
+      },
+      "expectedTop3": ["socrates", "plato", "nietzsche"]
+    },
+    {
+      "id": "RP-LAOZI-01",
+      "kind": "stable",
+      "intendedResultPersonId": "laozi",
+      "answers": {
+        "Q1_REASONABLE": "B",
+        "Q2_REPEATED_FAILURE": "D",
+        "Q3_OVERPACKED_PLAN": "A",
+        "Q4_LIFE_VALUE": "D",
+        "Q5_PRINCIPLE_COST": "B",
+        "Q6_SURFACE_PATCH": "C",
+        "Q7_STRONG_OPPONENT": "A",
+        "Q8_BEAUTIFUL_ADVICE": "D"
+      },
+      "expectedTop3": ["laozi", "socrates", "plato"]
+    },
+    {
+      "id": "RP-PLATO-01",
+      "kind": "stable",
+      "intendedResultPersonId": "plato",
+      "answers": {
+        "Q1_REASONABLE": "D",
+        "Q2_REPEATED_FAILURE": "C",
+        "Q3_OVERPACKED_PLAN": "B",
+        "Q4_LIFE_VALUE": "B",
+        "Q5_PRINCIPLE_COST": "A",
+        "Q6_SURFACE_PATCH": "A",
+        "Q7_STRONG_OPPONENT": "C",
+        "Q8_BEAUTIFUL_ADVICE": "C"
+      },
+      "expectedTop3": ["plato", "socrates", "marx"]
+    },
+    {
+      "id": "RP-MARX-01",
+      "kind": "stable",
+      "intendedResultPersonId": "marx",
+      "answers": {
+        "Q1_REASONABLE": "C",
+        "Q2_REPEATED_FAILURE": "A",
+        "Q3_OVERPACKED_PLAN": "C",
+        "Q4_LIFE_VALUE": "C",
+        "Q5_PRINCIPLE_COST": "D",
+        "Q6_SURFACE_PATCH": "B",
+        "Q7_STRONG_OPPONENT": "D",
+        "Q8_BEAUTIFUL_ADVICE": "C"
+      },
+      "expectedTop3": ["marx", "plato", "socrates"]
+    },
+    {
+      "id": "RP-NIETZSCHE-01",
+      "kind": "stable",
+      "intendedResultPersonId": "nietzsche",
+      "answers": {
+        "Q1_REASONABLE": "A",
+        "Q2_REPEATED_FAILURE": "B",
+        "Q3_OVERPACKED_PLAN": "B",
+        "Q4_LIFE_VALUE": "A",
+        "Q5_PRINCIPLE_COST": "C",
+        "Q6_SURFACE_PATCH": "A",
+        "Q7_STRONG_OPPONENT": "B",
+        "Q8_BEAUTIFUL_ADVICE": "B"
+      },
+      "expectedTop3": ["nietzsche", "plato", "socrates"]
+    },
+    {
+      "id": "RP-MIXED-SOCRATES-PLATO",
+      "kind": "boundary",
+      "expectedTieBreakerGroupId": "socrates__plato",
+      "answers": {
+        "Q1_REASONABLE": "A",
+        "Q2_REPEATED_FAILURE": "C",
+        "Q3_OVERPACKED_PLAN": "B",
+        "Q4_LIFE_VALUE": "B",
+        "Q5_PRINCIPLE_COST": "A",
+        "Q6_SURFACE_PATCH": "A",
+        "Q7_STRONG_OPPONENT": "C",
+        "Q8_BEAUTIFUL_ADVICE": "C"
+      }
+    },
+    {
+      "id": "RP-MIXED-MARX-NIETZSCHE",
+      "kind": "boundary",
+      "expectedTieBreakerGroupId": "marx__nietzsche",
+      "answers": {
+        "Q1_REASONABLE": "C",
+        "Q2_REPEATED_FAILURE": "B",
+        "Q3_OVERPACKED_PLAN": "C",
+        "Q4_LIFE_VALUE": "A",
+        "Q5_PRINCIPLE_COST": "D",
+        "Q6_SURFACE_PATCH": "B",
+        "Q7_STRONG_OPPONENT": "D",
+        "Q8_BEAUTIFUL_ADVICE": "B"
+      }
+    }
+  ]
+}
