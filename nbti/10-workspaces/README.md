@@ -18,6 +18,7 @@
 - `backend-data`
 - `qa-safety`
 - `growth-ops`
+- `writing-style-lab`
 
 ## 通用交付要求
 

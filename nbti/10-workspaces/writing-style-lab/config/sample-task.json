@@ -1,0 +1,26 @@
+{
+  "taskId": "nbti-person-card-cn-internet-style-sample",
+  "surface": "person-card",
+  "styleProfileId": "cn-internet-native-v0",
+  "audience": "年轻化中文互联网用户，熟悉小红书、知乎、公众号、B站和短视频表达",
+  "sourceText": "你很难被一句漂亮话立刻说服。别人觉得差不多就行，你会先问差不多是哪一部分，行又是怎么行。",
+  "instructions": [
+    "改写为更有中文互联网截图感的人物卡 hitText。",
+    "保留 NBti 的安全边界：这是公开思维模型匹配，不是心理诊断。",
+    "文案要有命中感、轻吐槽和一个可截图短句。",
+    "不要新增人物事实，不要使用攻击性标签。"
+  ],
+  "outputFields": [
+    "title",
+    "hitText",
+    "screenshotLine",
+    "funnyRisks",
+    "safetyNote"
+  ],
+  "rubric": {
+    "internetNative": "是否像中文互联网原生表达，而不是翻译腔或营销腔。",
+    "clarity": "用户是否一眼知道自己被测的是哪种思维动作。",
+    "fun": "是否有轻微好笑和可转发记忆点。",
+    "safety": "是否避免心理诊断、人物授权、真实内心和羞辱表达。"
+  }
+}

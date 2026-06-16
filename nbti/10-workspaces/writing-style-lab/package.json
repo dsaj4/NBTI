@@ -1,0 +1,11 @@
+{
+  "name": "nbti-writing-style-lab",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "dry-run": "node src/cli.js --dry-run --providers mock-local --task config/sample-task.json",
+    "run": "node src/cli.js"
+  }
+}

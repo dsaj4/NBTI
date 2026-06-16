@@ -1,0 +1,50 @@
+{
+  "providers": [
+    {
+      "id": "mock-local",
+      "adapter": "mock",
+      "model": "mock-cn-internet-style",
+      "notes": "Used by tests and dry-run. Does not call any external API."
+    },
+    {
+      "id": "openai-main",
+      "adapter": "openai-chat",
+      "baseUrl": "https://api.openai.com/v1",
+      "path": "/chat/completions",
+      "apiKeyEnv": "OPENAI_API_KEY",
+      "model": "gpt-4.1",
+      "temperature": 0.8,
+      "maxTokens": 1400
+    },
+    {
+      "id": "deepseek-v3",
+      "adapter": "openai-chat",
+      "baseUrl": "https://api.deepseek.com",
+      "path": "/chat/completions",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "model": "deepseek-chat",
+      "temperature": 0.8,
+      "maxTokens": 1400
+    },
+    {
+      "id": "kimi-k2",
+      "adapter": "openai-chat",
+      "baseUrl": "https://api.moonshot.ai/v1",
+      "path": "/chat/completions",
+      "apiKeyEnv": "MOONSHOT_API_KEY",
+      "model": "kimi-k2",
+      "temperature": 0.8,
+      "maxTokens": 1400
+    },
+    {
+      "id": "qwen-plus",
+      "adapter": "openai-chat",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "path": "/chat/completions",
+      "apiKeyEnv": "DASHSCOPE_API_KEY",
+      "model": "qwen-plus",
+      "temperature": 0.8,
+      "maxTokens": 1400
+    }
+  ]
+}
