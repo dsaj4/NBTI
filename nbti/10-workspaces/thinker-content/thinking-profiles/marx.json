@@ -6,8 +6,8 @@
   "updatedAt": "2026-05-19",
   "display": {
     "displayName": "马克思",
-    "resultName": "系统拆墙人",
-    "oneLineProfile": "把反复出现的问题还原到结构、关系、生产和代价。"
+    "resultName": "墙后施工图读者",
+    "oneLineProfile": "把反复出现的问题翻到墙后，看结构、关系、生产和代价。"
   },
   "measurement": {
     "dimensionTargets": {
@@ -18,10 +18,23 @@
       "D5_PRINCIPLE_VS_DETOUR": 0,
       "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -2
     },
-    "primaryDimensionIds": ["D2_STRUCTURE_VS_MODEL", "D4_INTERVENTION_VS_MINIMAL_ACTION", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
-    "secondaryDimensionIds": ["D1_CONCEPT_VS_SITUATION"],
-    "expectedExplanationKeys": ["move.structure-backside", "move.structure-pressure", "move.structure-conflict"],
-    "confusableWithPersonIds": ["plato", "nietzsche"]
+    "primaryDimensionIds": [
+      "D2_STRUCTURE_VS_MODEL",
+      "D4_INTERVENTION_VS_MINIMAL_ACTION",
+      "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+    ],
+    "secondaryDimensionIds": [
+      "D1_CONCEPT_VS_SITUATION"
+    ],
+    "expectedExplanationKeys": [
+      "move.structure-backside",
+      "move.structure-pressure",
+      "move.structure-conflict"
+    ],
+    "confusableWithPersonIds": [
+      "plato",
+      "nietzsche"
+    ]
   },
   "coreMoves": [
     {
@@ -30,7 +43,11 @@
       "description": "不把问题停在个人表现或物品表面，而是追问背后的关系、流程和代价。",
       "measurementSignal": "用户选择看谁受益、谁付代价、什么结构让问题反复出现。",
       "reportLanguage": "你会把重复问题还原到结构和关系里。",
-      "sourceClaimIds": ["claim-marx-001", "claim-marx-004", "claim-marx-005"]
+      "sourceClaimIds": [
+        "claim-marx-001",
+        "claim-marx-004",
+        "claim-marx-005"
+      ]
     },
     {
       "id": "structure-pressure",
@@ -38,25 +55,38 @@
       "description": "识别个体选择如何被更大的制度、分工和激励塑造。",
       "measurementSignal": "用户不急着责怪个人，而是找共同结构如何塑造选择。",
       "reportLanguage": "你会先看是哪堵看不见的墙把大家推成这样。",
-      "sourceClaimIds": ["claim-marx-004", "claim-marx-006"]
+      "sourceClaimIds": [
+        "claim-marx-004",
+        "claim-marx-006"
+      ]
     }
   ],
   "distinguishingMoves": [
     {
       "id": "marx-vs-plato",
       "label": "拆表象背后的关系，而不是建理想模型",
-      "differentiatesFromPersonIds": ["plato"],
+      "differentiatesFromPersonIds": [
+        "plato"
+      ],
       "description": "马克思型追问生产关系和代价；柏拉图型寻找上层模型和理想结构。",
       "scoringSignal": "D2 高支持马克思，D2 低支持柏拉图。",
-      "sourceClaimIds": ["claim-marx-004", "claim-plato-001"]
+      "sourceClaimIds": [
+        "claim-marx-004",
+        "claim-plato-001"
+      ]
     },
     {
       "id": "marx-vs-nietzsche",
       "label": "看共同结构，而不是自我重估",
-      "differentiatesFromPersonIds": ["nietzsche"],
+      "differentiatesFromPersonIds": [
+        "nietzsche"
+      ],
       "description": "马克思型追问共同结构如何塑造选择；尼采型追问价值来源与自我超越。",
       "scoringSignal": "D6 低支持马克思，D6 高支持尼采。",
-      "sourceClaimIds": ["claim-marx-004", "claim-nietzsche-002"]
+      "sourceClaimIds": [
+        "claim-marx-004",
+        "claim-nietzsche-002"
+      ]
     }
   ],
   "antiPatterns": [
@@ -64,22 +94,31 @@
       "id": "marx-antipattern-individual-moral-blame",
       "label": "个人道德归因",
       "description": "用户把反复问题主要解释为某个人不够努力或不可靠。",
-      "shouldReduceMatchForPersonIds": ["marx"],
+      "shouldReduceMatchForPersonIds": [
+        "marx"
+      ],
       "expectedDimensionDirection": {
         "D2_STRUCTURE_VS_MODEL": "mid"
       },
-      "sourceClaimIds": ["claim-marx-004"]
+      "sourceClaimIds": [
+        "claim-marx-004"
+      ]
     },
     {
       "id": "marx-antipattern-self-creation",
       "label": "把问题改写为自我创造",
       "description": "用户把冲突主要理解为重新定义自己，而不是结构分析。",
-      "shouldReduceMatchForPersonIds": ["marx"],
+      "shouldReduceMatchForPersonIds": [
+        "marx"
+      ],
       "expectedDimensionDirection": {
         "D6_SELF_CREATION_VS_COMMON_STRUCTURE": "high",
         "D3_VALUE_REVALUATION": "high"
       },
-      "sourceClaimIds": ["claim-nietzsche-002", "claim-nietzsche-004"]
+      "sourceClaimIds": [
+        "claim-nietzsche-002",
+        "claim-nietzsche-004"
+      ]
     }
   ],
   "quizSeeds": [
@@ -88,20 +127,44 @@
       "conflict": "同一个团队第三次掉进同一个坑，大家开始责怪个人。",
       "expectedChoicePattern": "看是什么结构让不同的人做出相似选择。",
       "avoidChoicePattern": "只定义不可靠、只重估价值或减少干预。",
-      "targetDimensionIds": ["D2_STRUCTURE_VS_MODEL", "D4_INTERVENTION_VS_MINIMAL_ACTION"],
-      "differentiatesFromPersonIds": ["socrates", "nietzsche", "laozi"],
-      "sourceClaimIds": ["claim-marx-001", "claim-marx-004", "claim-marx-006"],
-      "caseSeedIds": ["case-marx-001"]
+      "targetDimensionIds": [
+        "D2_STRUCTURE_VS_MODEL",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION"
+      ],
+      "differentiatesFromPersonIds": [
+        "socrates",
+        "nietzsche",
+        "laozi"
+      ],
+      "sourceClaimIds": [
+        "claim-marx-001",
+        "claim-marx-004",
+        "claim-marx-006"
+      ],
+      "caseSeedIds": [
+        "case-marx-001"
+      ]
     },
     {
       "id": "quiz-seed-marx-hidden-relations",
       "conflict": "一个漂亮产品或方案遮住了背后的劳动、关系和激励。",
       "expectedChoicePattern": "追问谁生产、谁受益、谁承担代价。",
       "avoidChoicePattern": "只看模型美感或个人生命强度。",
-      "targetDimensionIds": ["D2_STRUCTURE_VS_MODEL", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
-      "differentiatesFromPersonIds": ["plato", "nietzsche"],
-      "sourceClaimIds": ["claim-marx-003", "claim-marx-005"],
-      "caseSeedIds": ["case-marx-001"]
+      "targetDimensionIds": [
+        "D2_STRUCTURE_VS_MODEL",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+      ],
+      "differentiatesFromPersonIds": [
+        "plato",
+        "nietzsche"
+      ],
+      "sourceClaimIds": [
+        "claim-marx-003",
+        "claim-marx-005"
+      ],
+      "caseSeedIds": [
+        "case-marx-001"
+      ]
     }
   ],
   "reportSeeds": [
@@ -109,28 +172,71 @@
       "id": "report-seed-marx-structure-backside",
       "explanationKey": "move.structure-backside",
       "userFacingClaim": "你会追问现象背后的流程、关系和代价。",
-      "allowedLanguage": ["结构背面", "重复问题", "关系和代价"],
-      "forbiddenLanguage": ["现实政治立场", "阶级标签化用户", "你真实想法是"],
-      "sourceClaimIds": ["claim-marx-001", "claim-marx-004"]
+      "allowedLanguage": [
+        "结构背面",
+        "重复问题",
+        "关系和代价"
+      ],
+      "forbiddenLanguage": [
+        "现实政治立场",
+        "阶级标签化用户",
+        "你真实想法是"
+      ],
+      "sourceClaimIds": [
+        "claim-marx-001",
+        "claim-marx-004"
+      ]
     },
     {
       "id": "report-seed-marx-structure-pressure",
       "explanationKey": "move.structure-pressure",
       "userFacingClaim": "你会识别共同结构如何塑造个体选择。",
-      "allowedLanguage": ["结构压力", "共同条件", "系统性反复"],
-      "forbiddenLanguage": ["政治动员", "仇恨表达", "授权背书"],
-      "sourceClaimIds": ["claim-marx-004", "claim-marx-006"]
+      "allowedLanguage": [
+        "结构压力",
+        "共同条件",
+        "系统性反复"
+      ],
+      "forbiddenLanguage": [
+        "政治动员",
+        "仇恨表达",
+        "授权背书"
+      ],
+      "sourceClaimIds": [
+        "claim-marx-004",
+        "claim-marx-006"
+      ]
     }
   ],
   "visualSeeds": [
     {
       "id": "visual-seed-marx-structure-map",
       "visualIntent": "表现墙后结构、关系图、隐藏流程，而不是政治宣传图像。",
-      "symbols": ["wall cutaway", "relation map", "production flow", "hidden layer diagram"],
-      "compositionHints": ["surface card peeled back", "visible system diagram", "strong but neutral contrast"],
-      "avoidVisuals": ["propaganda poster style", "realistic Marx portrait", "party symbols", "conflict violence"],
-      "sourceClaimIds": ["claim-marx-001", "claim-marx-004", "claim-marx-005"],
-      "riskNoteIds": ["risk-marx-001", "risk-marx-002"]
+      "symbols": [
+        "wall cutaway",
+        "relation map",
+        "production flow",
+        "hidden layer diagram"
+      ],
+      "compositionHints": [
+        "surface card peeled back",
+        "visible system diagram",
+        "strong but neutral contrast"
+      ],
+      "avoidVisuals": [
+        "propaganda poster style",
+        "realistic Marx portrait",
+        "party symbols",
+        "conflict violence"
+      ],
+      "sourceClaimIds": [
+        "claim-marx-001",
+        "claim-marx-004",
+        "claim-marx-005"
+      ],
+      "riskNoteIds": [
+        "risk-marx-001",
+        "risk-marx-002"
+      ]
     }
   ],
   "riskNotes": [
@@ -139,19 +245,44 @@
       "riskLevel": "high",
       "risk": "马克思相关内容容易被理解为现实政治立场或宣传。",
       "mitigation": "只表达结构分析这一思维动作，不使用政治动员、阵营化或仇恨表达。",
-      "appliesTo": ["quiz", "report", "image", "share"]
+      "appliesTo": [
+        "quiz",
+        "report",
+        "image",
+        "share"
+      ]
     }
   ],
   "traceability": {
     "sourceDossierId": "marx",
     "sourcePersonCardId": "person-card-marx-v0",
-    "sourceClaimIds": ["claim-marx-001", "claim-marx-003", "claim-marx-004", "claim-marx-005", "claim-marx-006"],
-    "caseSeedIds": ["case-marx-001"],
-    "riskNoteIds": ["risk-marx-001", "risk-marx-002"],
-    "sourceIds": ["M1", "M2", "M3", "M4"]
+    "sourceClaimIds": [
+      "claim-marx-001",
+      "claim-marx-003",
+      "claim-marx-004",
+      "claim-marx-005",
+      "claim-marx-006"
+    ],
+    "caseSeedIds": [
+      "case-marx-001"
+    ],
+    "riskNoteIds": [
+      "risk-marx-001",
+      "risk-marx-002"
+    ],
+    "sourceIds": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ]
   },
   "quality": {
-    "coverageNotes": ["当前画像覆盖结构归因、表象背面和共同结构三个主要评分信号。"],
-    "openQuestions": ["正式 READY 前需 QA/Safety 审核所有分享卡和视觉素材，避免政治化。"]
+    "coverageNotes": [
+      "当前画像覆盖结构归因、表象背面和共同结构三个主要评分信号。"
+    ],
+    "openQuestions": [
+      "正式 READY 前需 QA/Safety 审核所有分享卡和视觉素材，避免政治化。"
+    ]
   }
 }

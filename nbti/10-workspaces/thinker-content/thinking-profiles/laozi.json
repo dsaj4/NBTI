@@ -6,8 +6,8 @@
   "updatedAt": "2026-05-19",
   "display": {
     "displayName": "老子",
-    "resultName": "反向松弛大师",
-    "oneLineProfile": "先识别过度用力，再用留白、低位和顺势让系统恢复弹性。"
+    "resultName": "低耗系统管理员",
+    "oneLineProfile": "先识别过度用力，再用留白、低位和顺势给系统降噪。"
   },
   "measurement": {
     "dimensionTargets": {
@@ -18,10 +18,22 @@
       "D5_PRINCIPLE_VS_DETOUR": -2,
       "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 0
     },
-    "primaryDimensionIds": ["D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR"],
-    "secondaryDimensionIds": ["D1_CONCEPT_VS_SITUATION"],
-    "expectedExplanationKeys": ["move.reduce-intervention", "move.empty-space", "move.flexible-detour"],
-    "confusableWithPersonIds": ["socrates", "plato"]
+    "primaryDimensionIds": [
+      "D4_INTERVENTION_VS_MINIMAL_ACTION",
+      "D5_PRINCIPLE_VS_DETOUR"
+    ],
+    "secondaryDimensionIds": [
+      "D1_CONCEPT_VS_SITUATION"
+    ],
+    "expectedExplanationKeys": [
+      "move.reduce-intervention",
+      "move.empty-space",
+      "move.flexible-detour"
+    ],
+    "confusableWithPersonIds": [
+      "socrates",
+      "plato"
+    ]
   },
   "coreMoves": [
     {
@@ -30,7 +42,10 @@
       "description": "先识别问题是否因为过度控制而变得更僵。",
       "measurementSignal": "用户选择少做、放松控制或等待系统露出出口。",
       "reportLanguage": "你能看见有些问题是被过度处理出来的。",
-      "sourceClaimIds": ["claim-laozi-002", "claim-laozi-004"]
+      "sourceClaimIds": [
+        "claim-laozi-002",
+        "claim-laozi-004"
+      ]
     },
     {
       "id": "flexible-detour",
@@ -38,7 +53,10 @@
       "description": "不把胜负押在硬碰硬上，而是寻找低位、柔软、顺势的路径。",
       "measurementSignal": "用户在冲突或边界问题里选择绕开阻力，而不是正面硬扛。",
       "reportLanguage": "你倾向用更低、更软的路径处理阻力。",
-      "sourceClaimIds": ["claim-laozi-003", "claim-laozi-006"]
+      "sourceClaimIds": [
+        "claim-laozi-003",
+        "claim-laozi-006"
+      ]
     },
     {
       "id": "empty-space",
@@ -46,25 +64,38 @@
       "description": "把空白、缓冲和不做视为实际功能，而不是缺失。",
       "measurementSignal": "用户在过满计划中选择删减、留白、降噪。",
       "reportLanguage": "你会给系统留呼吸口。",
-      "sourceClaimIds": ["claim-laozi-005", "claim-laozi-006"]
+      "sourceClaimIds": [
+        "claim-laozi-005",
+        "claim-laozi-006"
+      ]
     }
   ],
   "distinguishingMoves": [
     {
       "id": "laozi-vs-socrates",
       "label": "先松开，而不是先追问",
-      "differentiatesFromPersonIds": ["socrates"],
+      "differentiatesFromPersonIds": [
+        "socrates"
+      ],
       "description": "老子型面对混乱更倾向减少动作；苏格拉底型更倾向追问定义和正当性。",
       "scoringSignal": "D4 低、D5 低支持老子；D1 高、D5 高支持苏格拉底。",
-      "sourceClaimIds": ["claim-laozi-002", "claim-socrates-003"]
+      "sourceClaimIds": [
+        "claim-laozi-002",
+        "claim-socrates-003"
+      ]
     },
     {
       "id": "laozi-vs-marx",
       "label": "给系统降噪，而不是拆出结构矛盾",
-      "differentiatesFromPersonIds": ["marx"],
+      "differentiatesFromPersonIds": [
+        "marx"
+      ],
       "description": "老子型会减少干预和控制；马克思型会追问背后的制度、关系和代价。",
       "scoringSignal": "D4 低支持老子，D2 高且 D4 高支持马克思。",
-      "sourceClaimIds": ["claim-laozi-004", "claim-marx-004"]
+      "sourceClaimIds": [
+        "claim-laozi-004",
+        "claim-marx-004"
+      ]
     }
   ],
   "antiPatterns": [
@@ -72,21 +103,29 @@
       "id": "laozi-antipattern-principle-hardline",
       "label": "原则硬扛",
       "description": "用户优先坚持边界并正面承担成本，不寻找柔性路径。",
-      "shouldReduceMatchForPersonIds": ["laozi"],
+      "shouldReduceMatchForPersonIds": [
+        "laozi"
+      ],
       "expectedDimensionDirection": {
         "D5_PRINCIPLE_VS_DETOUR": "high"
       },
-      "sourceClaimIds": ["claim-socrates-006"]
+      "sourceClaimIds": [
+        "claim-socrates-006"
+      ]
     },
     {
       "id": "laozi-antipattern-direct-intervention",
       "label": "主动强介入",
       "description": "用户选择加规则、加强控制、推动结构变化，而不是降噪。",
-      "shouldReduceMatchForPersonIds": ["laozi"],
+      "shouldReduceMatchForPersonIds": [
+        "laozi"
+      ],
       "expectedDimensionDirection": {
         "D4_INTERVENTION_VS_MINIMAL_ACTION": "high"
       },
-      "sourceClaimIds": ["claim-marx-004"]
+      "sourceClaimIds": [
+        "claim-marx-004"
+      ]
     }
   ],
   "quizSeeds": [
@@ -95,20 +134,44 @@
       "conflict": "计划被功能、目标和时间表塞满，越调越紧。",
       "expectedChoicePattern": "先删减、留白、降低干预，让系统恢复弹性。",
       "avoidChoicePattern": "继续加结构、加原则、加控制。",
-      "targetDimensionIds": ["D4_INTERVENTION_VS_MINIMAL_ACTION", "D5_PRINCIPLE_VS_DETOUR"],
-      "differentiatesFromPersonIds": ["plato", "socrates", "marx"],
-      "sourceClaimIds": ["claim-laozi-005", "claim-laozi-006"],
-      "caseSeedIds": ["case-laozi-003"]
+      "targetDimensionIds": [
+        "D4_INTERVENTION_VS_MINIMAL_ACTION",
+        "D5_PRINCIPLE_VS_DETOUR"
+      ],
+      "differentiatesFromPersonIds": [
+        "plato",
+        "socrates",
+        "marx"
+      ],
+      "sourceClaimIds": [
+        "claim-laozi-005",
+        "claim-laozi-006"
+      ],
+      "caseSeedIds": [
+        "case-laozi-003"
+      ]
     },
     {
       "id": "quiz-seed-laozi-strong-opponent",
       "conflict": "对方想把局面推成正面对抗。",
       "expectedChoicePattern": "退到低处绕开阻力，不把胜负押在硬碰硬上。",
       "avoidChoicePattern": "正面原则硬扛或把冲突升级为结构斗争。",
-      "targetDimensionIds": ["D5_PRINCIPLE_VS_DETOUR", "D4_INTERVENTION_VS_MINIMAL_ACTION"],
-      "differentiatesFromPersonIds": ["socrates", "marx", "nietzsche"],
-      "sourceClaimIds": ["claim-laozi-003", "claim-laozi-004"],
-      "caseSeedIds": ["case-laozi-003"]
+      "targetDimensionIds": [
+        "D5_PRINCIPLE_VS_DETOUR",
+        "D4_INTERVENTION_VS_MINIMAL_ACTION"
+      ],
+      "differentiatesFromPersonIds": [
+        "socrates",
+        "marx",
+        "nietzsche"
+      ],
+      "sourceClaimIds": [
+        "claim-laozi-003",
+        "claim-laozi-004"
+      ],
+      "caseSeedIds": [
+        "case-laozi-003"
+      ]
     }
   ],
   "reportSeeds": [
@@ -116,28 +179,69 @@
       "id": "report-seed-laozi-reduce-intervention",
       "explanationKey": "move.reduce-intervention",
       "userFacingClaim": "你会注意到有些问题越处理越乱。",
-      "allowedLanguage": ["减少干预", "留出弹性", "给局面降噪"],
-      "forbiddenLanguage": ["摆烂", "无能", "逃避责任"],
-      "sourceClaimIds": ["claim-laozi-002", "claim-laozi-004"]
+      "allowedLanguage": [
+        "减少干预",
+        "留出弹性",
+        "给局面降噪"
+      ],
+      "forbiddenLanguage": [
+        "摆烂",
+        "无能",
+        "逃避责任"
+      ],
+      "sourceClaimIds": [
+        "claim-laozi-002",
+        "claim-laozi-004"
+      ]
     },
     {
       "id": "report-seed-laozi-flexible-detour",
       "explanationKey": "move.flexible-detour",
       "userFacingClaim": "你会寻找绕开硬阻力的路径。",
-      "allowedLanguage": ["柔性绕行", "顺势", "低位处理"],
-      "forbiddenLanguage": ["没有原则", "消极", "真实内心"],
-      "sourceClaimIds": ["claim-laozi-003", "claim-laozi-006"]
+      "allowedLanguage": [
+        "柔性绕行",
+        "顺势",
+        "低位处理"
+      ],
+      "forbiddenLanguage": [
+        "没有原则",
+        "消极",
+        "真实内心"
+      ],
+      "sourceClaimIds": [
+        "claim-laozi-003",
+        "claim-laozi-006"
+      ]
     }
   ],
   "visualSeeds": [
     {
       "id": "visual-seed-laozi-water",
       "visualIntent": "表现水、留白、绕开硬石的思维动作，而不是仙风道骨肖像。",
-      "symbols": ["flowing water", "empty space", "soft curve around stone", "breathing margin"],
-      "compositionHints": ["calm movement", "low-position flow", "minimal but intentional layout"],
-      "avoidVisuals": ["realistic Laozi portrait", "mystical deity look", "overly religious symbols"],
-      "sourceClaimIds": ["claim-laozi-003", "claim-laozi-005"],
-      "riskNoteIds": ["risk-laozi-001", "risk-laozi-002"]
+      "symbols": [
+        "flowing water",
+        "empty space",
+        "soft curve around stone",
+        "breathing margin"
+      ],
+      "compositionHints": [
+        "calm movement",
+        "low-position flow",
+        "minimal but intentional layout"
+      ],
+      "avoidVisuals": [
+        "realistic Laozi portrait",
+        "mystical deity look",
+        "overly religious symbols"
+      ],
+      "sourceClaimIds": [
+        "claim-laozi-003",
+        "claim-laozi-005"
+      ],
+      "riskNoteIds": [
+        "risk-laozi-001",
+        "risk-laozi-002"
+      ]
     }
   ],
   "riskNotes": [
@@ -146,19 +250,46 @@
       "riskLevel": "medium",
       "risk": "容易把无为误写成不行动、摆烂或逃避。",
       "mitigation": "强调减少不必要干预和系统弹性，不写成消极退缩。",
-      "appliesTo": ["quiz", "report", "share"]
+      "appliesTo": [
+        "quiz",
+        "report",
+        "share"
+      ]
     }
   ],
   "traceability": {
     "sourceDossierId": "laozi",
     "sourcePersonCardId": "person-card-laozi-v0",
-    "sourceClaimIds": ["claim-laozi-001", "claim-laozi-002", "claim-laozi-003", "claim-laozi-004", "claim-laozi-005", "claim-laozi-006"],
-    "caseSeedIds": ["case-laozi-003"],
-    "riskNoteIds": ["risk-laozi-001", "risk-laozi-002", "risk-laozi-003"],
-    "sourceIds": ["L1", "L2", "L3", "L4", "L5"]
+    "sourceClaimIds": [
+      "claim-laozi-001",
+      "claim-laozi-002",
+      "claim-laozi-003",
+      "claim-laozi-004",
+      "claim-laozi-005",
+      "claim-laozi-006"
+    ],
+    "caseSeedIds": [
+      "case-laozi-003"
+    ],
+    "riskNoteIds": [
+      "risk-laozi-001",
+      "risk-laozi-002",
+      "risk-laozi-003"
+    ],
+    "sourceIds": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5"
+    ]
   },
   "quality": {
-    "coverageNotes": ["当前画像覆盖低干预、绕行、留白三组主要信号。"],
-    "openQuestions": ["正式 READY 前需确认老子与柏拉图在 Q3 的过满计划题中是否有足够区分。"]
+    "coverageNotes": [
+      "当前画像覆盖低干预、绕行、留白三组主要信号。"
+    ],
+    "openQuestions": [
+      "正式 READY 前需确认老子与柏拉图在 Q3 的过满计划题中是否有足够区分。"
+    ]
   }
 }

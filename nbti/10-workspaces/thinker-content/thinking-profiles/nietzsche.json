@@ -6,8 +6,8 @@
   "updatedAt": "2026-05-19",
   "display": {
     "displayName": "尼采",
-    "resultName": "价值爆破手",
-    "oneLineProfile": "追问价值从哪里来，并把危机当成重新定义自己的机会。"
+    "resultName": "人生规则卸载器",
+    "oneLineProfile": "先检查价值规则是谁写的，再决定要不要让它继续支配自己。"
   },
   "measurement": {
     "dimensionTargets": {
@@ -18,10 +18,22 @@
       "D5_PRINCIPLE_VS_DETOUR": 0,
       "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
     },
-    "primaryDimensionIds": ["D3_VALUE_REVALUATION", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
-    "secondaryDimensionIds": ["D4_INTERVENTION_VS_MINIMAL_ACTION"],
-    "expectedExplanationKeys": ["move.value-genealogy", "move.self-overcome"],
-    "confusableWithPersonIds": ["socrates", "marx", "plato"]
+    "primaryDimensionIds": [
+      "D3_VALUE_REVALUATION",
+      "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+    ],
+    "secondaryDimensionIds": [
+      "D4_INTERVENTION_VS_MINIMAL_ACTION"
+    ],
+    "expectedExplanationKeys": [
+      "move.value-genealogy",
+      "move.self-overcome"
+    ],
+    "confusableWithPersonIds": [
+      "socrates",
+      "marx",
+      "plato"
+    ]
   },
   "coreMoves": [
     {
@@ -30,7 +42,11 @@
       "description": "不直接接受某套价值判断，而是追问它从哪里来、服务什么生命状态。",
       "measurementSignal": "用户选择追溯价值来源，而不是只服从规范或分析结构。",
       "reportLanguage": "你会先问这套价值是谁写的，以及它让人更有生命力还是更听话。",
-      "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-003", "claim-nietzsche-004"]
+      "sourceClaimIds": [
+        "claim-nietzsche-001",
+        "claim-nietzsche-003",
+        "claim-nietzsche-004"
+      ]
     },
     {
       "id": "self-overcome",
@@ -38,25 +54,38 @@
       "description": "把冲突或危机理解为重写自我和价值坐标的机会。",
       "measurementSignal": "用户选择以自我创造和生命强度为判断标准。",
       "reportLanguage": "你更愿意借这个节点重新定义自己要成为什么。",
-      "sourceClaimIds": ["claim-nietzsche-002", "claim-nietzsche-005"]
+      "sourceClaimIds": [
+        "claim-nietzsche-002",
+        "claim-nietzsche-005"
+      ]
     }
   ],
   "distinguishingMoves": [
     {
       "id": "nietzsche-vs-socrates",
       "label": "追问价值来源，而不是概念定义",
-      "differentiatesFromPersonIds": ["socrates"],
+      "differentiatesFromPersonIds": [
+        "socrates"
+      ],
       "description": "尼采型追问价值谱系和生命状态；苏格拉底型追问定义和正当性。",
       "scoringSignal": "D3 高、D6 高支持尼采；D1 高、D5 高支持苏格拉底。",
-      "sourceClaimIds": ["claim-nietzsche-001", "claim-socrates-003"]
+      "sourceClaimIds": [
+        "claim-nietzsche-001",
+        "claim-socrates-003"
+      ]
     },
     {
       "id": "nietzsche-vs-marx",
       "label": "自我重估，而不是共同结构归因",
-      "differentiatesFromPersonIds": ["marx"],
+      "differentiatesFromPersonIds": [
+        "marx"
+      ],
       "description": "尼采型把危机看成价值与自我创造问题；马克思型把问题放回共同结构。",
       "scoringSignal": "D6 高支持尼采，D6 低支持马克思。",
-      "sourceClaimIds": ["claim-nietzsche-002", "claim-marx-004"]
+      "sourceClaimIds": [
+        "claim-nietzsche-002",
+        "claim-marx-004"
+      ]
     }
   ],
   "antiPatterns": [
@@ -64,22 +93,30 @@
       "id": "nietzsche-antipattern-norm-obedience",
       "label": "规范承接",
       "description": "用户接受既有价值判断，不追问来源和生命状态。",
-      "shouldReduceMatchForPersonIds": ["nietzsche"],
+      "shouldReduceMatchForPersonIds": [
+        "nietzsche"
+      ],
       "expectedDimensionDirection": {
         "D3_VALUE_REVALUATION": "low"
       },
-      "sourceClaimIds": ["claim-nietzsche-001"]
+      "sourceClaimIds": [
+        "claim-nietzsche-001"
+      ]
     },
     {
       "id": "nietzsche-antipattern-common-structure-first",
       "label": "共同结构优先",
       "description": "用户把问题主要归因于制度、流程和共同结构，而不是价值重估。",
-      "shouldReduceMatchForPersonIds": ["nietzsche"],
+      "shouldReduceMatchForPersonIds": [
+        "nietzsche"
+      ],
       "expectedDimensionDirection": {
         "D6_SELF_CREATION_VS_COMMON_STRUCTURE": "low",
         "D2_STRUCTURE_VS_MODEL": "high"
       },
-      "sourceClaimIds": ["claim-marx-004"]
+      "sourceClaimIds": [
+        "claim-marx-004"
+      ]
     }
   ],
   "quizSeeds": [
@@ -88,20 +125,45 @@
       "conflict": "一个流行价值看起来高尚，但也让人不舒服。",
       "expectedChoicePattern": "追问这套价值从哪里来，服务什么生命状态。",
       "avoidChoicePattern": "只定义词义、只看结构受益者或先顺势退让。",
-      "targetDimensionIds": ["D3_VALUE_REVALUATION", "D6_SELF_CREATION_VS_COMMON_STRUCTURE"],
-      "differentiatesFromPersonIds": ["socrates", "marx", "laozi"],
-      "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-004"],
-      "caseSeedIds": ["case-nietzsche-002"]
+      "targetDimensionIds": [
+        "D3_VALUE_REVALUATION",
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE"
+      ],
+      "differentiatesFromPersonIds": [
+        "socrates",
+        "marx",
+        "laozi"
+      ],
+      "sourceClaimIds": [
+        "claim-nietzsche-001",
+        "claim-nietzsche-004"
+      ],
+      "caseSeedIds": [
+        "case-nietzsche-002"
+      ]
     },
     {
       "id": "quiz-seed-nietzsche-transformation",
       "conflict": "你可以保持安全，也可以付出代价重写自己。",
       "expectedChoicePattern": "选择那个能让自己更真实、更有力量的方向。",
       "avoidChoicePattern": "只守原则、只绕行或只看共同结构。",
-      "targetDimensionIds": ["D6_SELF_CREATION_VS_COMMON_STRUCTURE", "D3_VALUE_REVALUATION"],
-      "differentiatesFromPersonIds": ["socrates", "laozi", "marx"],
-      "sourceClaimIds": ["claim-nietzsche-002", "claim-nietzsche-005"],
-      "caseSeedIds": ["case-nietzsche-001", "case-nietzsche-003"]
+      "targetDimensionIds": [
+        "D6_SELF_CREATION_VS_COMMON_STRUCTURE",
+        "D3_VALUE_REVALUATION"
+      ],
+      "differentiatesFromPersonIds": [
+        "socrates",
+        "laozi",
+        "marx"
+      ],
+      "sourceClaimIds": [
+        "claim-nietzsche-002",
+        "claim-nietzsche-005"
+      ],
+      "caseSeedIds": [
+        "case-nietzsche-001",
+        "case-nietzsche-003"
+      ]
     }
   ],
   "reportSeeds": [
@@ -109,28 +171,70 @@
       "id": "report-seed-nietzsche-value-genealogy",
       "explanationKey": "move.value-genealogy",
       "userFacingClaim": "你会追问价值判断的来源，而不是只接受标签。",
-      "allowedLanguage": ["价值来源", "重估", "生命力"],
-      "forbiddenLanguage": ["强者崇拜", "蔑视他人", "危险冲动"],
-      "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-004"]
+      "allowedLanguage": [
+        "价值来源",
+        "重估",
+        "生命力"
+      ],
+      "forbiddenLanguage": [
+        "强者崇拜",
+        "蔑视他人",
+        "危险冲动"
+      ],
+      "sourceClaimIds": [
+        "claim-nietzsche-001",
+        "claim-nietzsche-004"
+      ]
     },
     {
       "id": "report-seed-nietzsche-self-overcome",
       "explanationKey": "move.self-overcome",
       "userFacingClaim": "你会把危机看成重新定义自己的机会。",
-      "allowedLanguage": ["自我超越", "重写自己", "生命强度"],
-      "forbiddenLanguage": ["伤害他人", "反社会", "授权背书"],
-      "sourceClaimIds": ["claim-nietzsche-002", "claim-nietzsche-005"]
+      "allowedLanguage": [
+        "自我超越",
+        "重写自己",
+        "生命强度"
+      ],
+      "forbiddenLanguage": [
+        "伤害他人",
+        "反社会",
+        "授权背书"
+      ],
+      "sourceClaimIds": [
+        "claim-nietzsche-002",
+        "claim-nietzsche-005"
+      ]
     }
   ],
   "visualSeeds": [
     {
       "id": "visual-seed-nietzsche-value-fracture",
       "visualIntent": "表现价值裂纹、重估和自我重写，而不是阴暗危险或强者崇拜。",
-      "symbols": ["cracked value tablet", "rewriting line", "bright rupture", "mirror transformation"],
-      "compositionHints": ["energetic but controlled", "value layer breaking open", "clear card hierarchy"],
-      "avoidVisuals": ["violent explosion", "superman imagery", "realistic Nietzsche portrait", "dark cult tone"],
-      "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-002"],
-      "riskNoteIds": ["risk-nietzsche-001", "risk-nietzsche-002"]
+      "symbols": [
+        "cracked value tablet",
+        "rewriting line",
+        "bright rupture",
+        "mirror transformation"
+      ],
+      "compositionHints": [
+        "energetic but controlled",
+        "value layer breaking open",
+        "clear card hierarchy"
+      ],
+      "avoidVisuals": [
+        "violent explosion",
+        "superman imagery",
+        "realistic Nietzsche portrait",
+        "dark cult tone"
+      ],
+      "sourceClaimIds": [
+        "claim-nietzsche-001",
+        "claim-nietzsche-002"
+      ],
+      "riskNoteIds": [
+        "risk-nietzsche-001",
+        "risk-nietzsche-002"
+      ]
     }
   ],
   "riskNotes": [
@@ -139,19 +243,47 @@
       "riskLevel": "high",
       "risk": "尼采相关内容容易被误写成强者崇拜、蔑视或危险叛逆。",
       "mitigation": "强调价值来源追问和自我超越，不使用伤害、优越、支配他人的表达。",
-      "appliesTo": ["quiz", "report", "image", "share"]
+      "appliesTo": [
+        "quiz",
+        "report",
+        "image",
+        "share"
+      ]
     }
   ],
   "traceability": {
     "sourceDossierId": "nietzsche",
     "sourcePersonCardId": "person-card-nietzsche-v0",
-    "sourceClaimIds": ["claim-nietzsche-001", "claim-nietzsche-002", "claim-nietzsche-003", "claim-nietzsche-004", "claim-nietzsche-006"],
-    "caseSeedIds": ["case-nietzsche-001", "case-nietzsche-002", "case-nietzsche-003"],
-    "riskNoteIds": ["risk-nietzsche-001", "risk-nietzsche-002"],
-    "sourceIds": ["N1", "N2", "N3", "N4", "N5"]
+    "sourceClaimIds": [
+      "claim-nietzsche-001",
+      "claim-nietzsche-002",
+      "claim-nietzsche-003",
+      "claim-nietzsche-004",
+      "claim-nietzsche-006"
+    ],
+    "caseSeedIds": [
+      "case-nietzsche-001",
+      "case-nietzsche-002",
+      "case-nietzsche-003"
+    ],
+    "riskNoteIds": [
+      "risk-nietzsche-001",
+      "risk-nietzsche-002"
+    ],
+    "sourceIds": [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+    ]
   },
   "quality": {
-    "coverageNotes": ["当前画像覆盖价值谱系、自我超越和自我创造方向。"],
-    "openQuestions": ["正式 READY 前需确认所有视觉 prompt 避免强者崇拜和危险叛逆氛围。"]
+    "coverageNotes": [
+      "当前画像覆盖价值谱系、自我超越和自我创造方向。"
+    ],
+    "openQuestions": [
+      "正式 READY 前需确认所有视觉 prompt 避免强者崇拜和危险叛逆氛围。"
+    ]
   }
 }

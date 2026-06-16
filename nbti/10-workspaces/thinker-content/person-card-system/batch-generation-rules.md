@@ -22,6 +22,17 @@
 - 1 条 shareLine。
 - 1 条 safetyNote。
 
+## Fun Quality Requirements
+
+批量生成不允许只做到“准确但像资料卡”。每张卡还必须满足：
+
+- `resultName` 像可分享称号，不像学术分类。
+- `tagline` 必须能独立出现在分享卡上，并且读起来像一句“被说中”的话。
+- `hitText` 第一段先命中用户日常脑回路，第二段再承接思想家思维动作。
+- `funnyRisks` 至少 2 条带现代场景或现代物件，但都必须是“思维动作过量”，不是人格羞辱。
+- `shareLine` 必须短、口语、可截图，不能像报告摘要。
+- 若文案删除人物名后完全不好玩，说明它依赖名人光环，必须重写。
+
 ## Case Selection Rules
 
 - 优先选择 `historicityRisk: low` 或 `medium` 的 `caseSeeds`。
@@ -48,6 +59,7 @@
 - 不要所有 tagline 都使用“你不是 X，你只是 Y”。
 - 不要所有 funnyRisks 都写成“别人只是想 X，你已经 Y”。
 - 每 3-4 张卡至少更换一次句式主模板。
+- 每 3-4 张卡至少更换一次现代场景锚点，避免所有人都在“群聊/会议/PPT”里打转。
 
 ## Traceability Rules
 

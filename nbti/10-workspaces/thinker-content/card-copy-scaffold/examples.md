@@ -4,7 +4,7 @@
 
 ## Socrates
 
-结果名：追问型清醒者
+结果名：概念验票员
 
 Tagline：
 
@@ -30,7 +30,7 @@ Share Line：
 
 ## Laozi
 
-结果名：反向松弛大师
+结果名：低耗系统管理员
 
 Tagline：
 

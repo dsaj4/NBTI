@@ -6,37 +6,82 @@
   "updatedAt": "2026-05-18",
   "display": {
     "displayName": "马克思",
-    "resultName": "系统拆墙人",
-    "tagline": "你不是想把事情复杂化，你只是看见了背后的那堵墙。",
-    "oneSentenceModel": "你不太相信问题只是个人没做好，你会先看是哪堵看不见的墙把大家推成这样。",
-    "thinkingTags": ["结构分析", "异化", "阶级视角", "表象背面"]
+    "resultName": "墙后施工图读者",
+    "tagline": "你不是想把事情复杂化，你只是看见墙后还有施工图。",
+    "oneSentenceModel": "你不太相信问题只是个人没做好，你会先看是哪套结构把大家推成这样。",
+    "thinkingTags": [
+      "结构分析",
+      "异化",
+      "阶级视角",
+      "表象背面"
+    ]
   },
   "copy": {
-    "hitText": "你很少满足于“这个人不够努力”“那个团队不够自律”这种解释。只要同一个问题反复出现，你就会开始看结构：谁在生产，谁在受益，谁承担代价，谁被迫把自己活成一个流程零件。\\n\\n这让你很擅长发现看不见的墙，也容易在别人只想聊个现象时，把整套系统搬上桌。",
-    "strengths": ["把重复出现的问题还原到结构。", "看见表面物品背后的劳动和关系。", "对“个人锅”保持警惕。"],
-    "funnyRisks": ["别人吐槽老板，你已经开始画生产关系图。", "容易把一杯咖啡看成全球供应链现场。", "对“这只是市场选择”这种话天然不太买账。"],
+    "hitText": "你很少满足于“这个人不够努力”这种解释。只要同一个问题反复出现，你就会开始翻墙背面：谁设计了流程，谁吃到收益，谁承担代价，谁被迫把自己活成一个待办事项。\n\n这让你很擅长发现看不见的墙，也容易在别人只想吐槽老板时，已经开始画系统关系图。",
+    "strengths": [
+      "把重复出现的问题还原到结构。",
+      "看见表面物品背后的劳动和关系。",
+      "对“个人锅”保持警惕。"
+    ],
+    "funnyRisks": [
+      "别人只是吐槽老板，你已经开始画系统关系图。",
+      "一句“大家都不容易”，会让你立刻想问谁最不容易。",
+      "很容易把现象聊成后台架构排查。"
+    ],
     "signatureScene": {
       "title": "商品拜物教",
       "copy": "《资本论》分析商品时，不只看价格和物品本身，而是追问它背后被遮蔽的劳动和社会关系。放在你的脑回路里，很多东西都不会只是“一个东西”：它后面有流程、分工、利益和代价。\\n\\n你会先问：这个看起来很自然的结果，是谁把它生产成这样的？",
-      "caseSeedIds": ["case-marx-001"],
+      "caseSeedIds": [
+        "case-marx-001"
+      ],
       "caseType": "textual-example",
       "historicityRisk": "low"
     },
     "learnableMove": "遇到反复出现的问题时，先不要急着骂某个人。问一句：“是什么结构，让不同的人都在这里做出差不多的选择？”",
-    "shareLine": "我的脑回路：别只看现象，墙后面通常还有一套施工图。",
+    "shareLine": "我的脑回路：别只看墙，墙后通常还有施工图。",
     "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表马克思本人授权或真实内心；本卡不表达现实政治立场。"
   },
   "traceability": {
     "sourceDossierId": "marx",
-    "sourceClaimIds": ["claim-marx-001", "claim-marx-003", "claim-marx-004", "claim-marx-005", "claim-marx-006", "claim-marx-007"],
-    "caseSeedIds": ["case-marx-001"],
-    "riskNoteIds": ["risk-marx-001", "risk-marx-002"],
-    "sourceIds": ["M1", "M2", "M3", "M4"]
+    "sourceClaimIds": [
+      "claim-marx-001",
+      "claim-marx-003",
+      "claim-marx-004",
+      "claim-marx-005",
+      "claim-marx-006",
+      "claim-marx-007"
+    ],
+    "caseSeedIds": [
+      "case-marx-001"
+    ],
+    "riskNoteIds": [
+      "risk-marx-001",
+      "risk-marx-002"
+    ],
+    "sourceIds": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ]
   },
   "generationMeta": {
     "voiceProfileId": "nbti-person-card-default-v0",
-    "copyPatternIds": ["tagline-you-are-not-x-you-are-y", "signature-scene-case-to-user-model", "share-line-my-brain-loop"],
-    "rubricScores": {"resonance": 5, "memorability": 4, "faithfulness": 4, "fun": 4, "safety": 4},
-    "reviewerNotes": ["政治敏感度高，进入 REVIEW 前需 QA/Safety。", "适合作为题目设计中“结构归因”分支 demo。"]
+    "copyPatternIds": [
+      "tagline-you-are-not-x-you-are-y",
+      "signature-scene-case-to-user-model",
+      "share-line-my-brain-loop"
+    ],
+    "rubricScores": {
+      "resonance": 5,
+      "memorability": 4,
+      "faithfulness": 4,
+      "fun": 4,
+      "safety": 4
+    },
+    "reviewerNotes": [
+      "政治敏感度高，进入 REVIEW 前需 QA/Safety。",
+      "适合作为题目设计中“结构归因”分支 demo。"
+    ]
   }
 }
