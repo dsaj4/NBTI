@@ -1,0 +1,200 @@
+{
+  "caseId": "dlah-cyber-judge",
+  "assetPolicyVersion": "report-page-asset-spec@2026-06-16",
+  "updatedAt": "2026-06-16",
+  "runtimeCopyPolicy": {
+    "legacyStaticCaseKeepsRuntimeCopies": true,
+    "runtimeAssetPath": "00-current-case/dlah-cyber-judge/assets",
+    "futureMigration": "Move selected files into selected/ and update the page when the case becomes manifest-driven."
+  },
+  "assets": [
+    {
+      "assetId": "dlah-cyber-judge-main-character-standard-20260616-01",
+      "status": "selected",
+      "assetType": "person-card-portrait",
+      "usageSurfaces": ["report-page", "share-stage", "case-runtime"],
+      "file": "00-current-case/dlah-cyber-judge/assets/dlah-cyber-judge.png",
+      "generator": {
+        "tool": "unknown-pre-reset",
+        "skill": "unknown",
+        "model": "unknown",
+        "generatedAt": "pre-2026-06-16"
+      },
+      "brief": {
+        "subject": "DLAH / 赛博判官主视觉",
+        "composition": "low-poly character inside share-stage actor area",
+        "requiredText": [],
+        "forbiddenText": ["心理诊断", "授权", "真实内心"]
+      },
+      "prompt": {
+        "positive": "",
+        "negative": []
+      },
+      "review": {
+        "selectedBy": "human-pre-reset",
+        "selectedAt": "pre-2026-06-16",
+        "rationale": "Current canonical case runtime main character image.",
+        "rejectionReason": "",
+        "scores": {}
+      },
+      "safety": {
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "riskLevel": "low",
+        "notes": ["Stylized original character, not a modern public figure portrait."]
+      },
+      "traceability": {
+        "sourceCase": "dlah-cyber-judge",
+        "sourceDocs": []
+      }
+    },
+    {
+      "assetId": "dlah-cyber-judge-cameo-luoyonghao-stage-20260616-01",
+      "status": "selected",
+      "assetType": "cameo-scene",
+      "usageSurfaces": ["report-page", "share-stage", "case-runtime"],
+      "file": "00-current-case/dlah-cyber-judge/assets/celebrity-cameos/dlah-cyber-judge-luo-yonghao-cameo-white-bg-v2.png",
+      "generator": {
+        "tool": "unknown-pre-reset",
+        "skill": "image-asset-system-inspired",
+        "model": "unknown",
+        "generatedAt": "pre-2026-06-16"
+      },
+      "brief": {
+        "subject": "罗永浩型赛博判官名场面样本",
+        "composition": "stylized low-poly cameo stage image",
+        "sceneBehavior": "public figure as type sample, not endorsement",
+        "requiredText": [],
+        "forbiddenText": ["罗永浩授权", "罗永浩认可", "真实照片"]
+      },
+      "prompt": {
+        "positive": "",
+        "negative": ["photorealistic portrait", "endorsement implication", "brand logos"]
+      },
+      "review": {
+        "selectedBy": "human-pre-reset",
+        "selectedAt": "pre-2026-06-16",
+        "rationale": "Current runtime image for the Luo Yonghao cameo state.",
+        "rejectionReason": "",
+        "scores": {}
+      },
+      "safety": {
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "noPhotorealisticModernPortrait": true,
+        "riskLevel": "medium",
+        "notes": ["Must remain framed as a stylized public type sample."]
+      },
+      "traceability": {
+        "sourceCase": "dlah-cyber-judge",
+        "sourceDocs": ["celebrity-cameo-image-brief.md"]
+      }
+    },
+    {
+      "assetId": "dlah-cyber-judge-cameo-socrates-stage-20260616-01",
+      "status": "selected",
+      "assetType": "cameo-scene",
+      "usageSurfaces": ["report-page", "share-stage", "case-runtime"],
+      "file": "00-current-case/dlah-cyber-judge/assets/celebrity-cameos/dlah-cyber-judge-socrates-cameo-white-bg-v2.png",
+      "generator": {
+        "tool": "unknown-pre-reset",
+        "skill": "image-asset-system-inspired",
+        "model": "unknown",
+        "generatedAt": "pre-2026-06-16"
+      },
+      "brief": {
+        "subject": "苏格拉底型赛博判官名场面样本",
+        "composition": "stylized low-poly classical trial scene",
+        "sceneBehavior": "public-domain thinker as type sample",
+        "requiredText": [],
+        "forbiddenText": ["真实内心", "授权", "心理诊断"]
+      },
+      "prompt": {
+        "positive": "",
+        "negative": ["photorealistic historical proof", "death tragedy focus", "endorsement implication"]
+      },
+      "review": {
+        "selectedBy": "human-pre-reset",
+        "selectedAt": "pre-2026-06-16",
+        "rationale": "Current runtime image for the Socrates cameo state.",
+        "rejectionReason": "",
+        "scores": {}
+      },
+      "safety": {
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "riskLevel": "low",
+        "notes": ["Classical thinker shown as stylized scene, not a factual portrait claim."]
+      },
+      "traceability": {
+        "sourceCase": "dlah-cyber-judge",
+        "sourceDocs": ["celebrity-cameo-image-brief.md"]
+      }
+    },
+    {
+      "assetId": "dlah-cyber-judge-cameo-luoyonghao-stage-20260616-candidate-01",
+      "status": "candidate",
+      "assetType": "cameo-scene",
+      "usageSurfaces": ["review-candidate"],
+      "file": "00-current-case/dlah-cyber-judge/assets/celebrity-cameos/dlah-cyber-judge-luo-yonghao-cameo-white-bg-v3.png",
+      "generator": {
+        "tool": "unknown-pre-reset",
+        "skill": "image-asset-system-inspired",
+        "model": "unknown",
+        "generatedAt": "pre-2026-06-16"
+      },
+      "brief": {},
+      "prompt": {
+        "positive": "",
+        "negative": []
+      },
+      "review": {
+        "selectedBy": "",
+        "selectedAt": "",
+        "rationale": "Kept as a small candidate set for later visual comparison.",
+        "rejectionReason": "",
+        "scores": {}
+      },
+      "safety": {
+        "riskLevel": "medium",
+        "notes": ["Review before use."]
+      },
+      "traceability": {
+        "sourceCase": "dlah-cyber-judge"
+      }
+    },
+    {
+      "assetId": "dlah-cyber-judge-cameo-socrates-stage-20260616-candidate-01",
+      "status": "candidate",
+      "assetType": "cameo-scene",
+      "usageSurfaces": ["review-candidate"],
+      "file": "00-current-case/dlah-cyber-judge/assets/celebrity-cameos/dlah-cyber-judge-socrates-cameo-white-bg-v3.png",
+      "generator": {
+        "tool": "unknown-pre-reset",
+        "skill": "image-asset-system-inspired",
+        "model": "unknown",
+        "generatedAt": "pre-2026-06-16"
+      },
+      "brief": {},
+      "prompt": {
+        "positive": "",
+        "negative": []
+      },
+      "review": {
+        "selectedBy": "",
+        "selectedAt": "",
+        "rationale": "Kept as a small candidate set for later visual comparison.",
+        "rejectionReason": "",
+        "scores": {}
+      },
+      "safety": {
+        "riskLevel": "low",
+        "notes": ["Review before use."]
+      },
+      "traceability": {
+        "sourceCase": "dlah-cyber-judge"
+      }
+    }
+  ],
+  "rejectedBatches": []
+}

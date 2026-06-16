@@ -7,4 +7,6 @@ build/
 .next/
 coverage/
 *.log
-
+runs/
+nbti/10-workspaces/writing-style-lab/runs/
+_push_Nbti_simple/

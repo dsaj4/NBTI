@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-06-16",
+  "displaySystemVersion": "report-display-system@0.2.0-spec-baseline",
+  "registryPolicyVersion": "report-page-agent-workflow-spec@2026-06-16",
+  "cases": [
+    {
+      "caseId": "dlah-cyber-judge",
+      "caseVersion": "case-2026-06-16-spec-baseline",
+      "status": "canonical",
+      "canonical": true,
+      "implementationMode": "legacy-static-case",
+      "path": "nbti/10-workspaces/report-display/00-current-case/dlah-cyber-judge",
+      "assetManifest": "nbti/10-workspaces/report-display/20-assets/image-assets/dlah-cyber-judge/manifest.json",
+      "copyManifest": "nbti/10-workspaces/report-display/30-copy/dlah-cyber-judge/copy-manifest.json",
+      "supportedVariants": [
+        "standard",
+        "meme",
+        "type",
+        "cameo-luoyonghao",
+        "cameo-socrates"
+      ],
+      "source": {
+        "previousPath": "nbti-report-share-demo",
+        "externalBackup": "https://github.com/dsaj4/Nbti_simple"
+      },
+      "lastReviewedAt": "2026-06-16",
+      "notes": "Canonical case for report-display specs. DLAH-specific metaphors are examples, not universal rules."
+    }
+  ]
+}

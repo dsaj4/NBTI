@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>赛博判官 · NBTI 嘴替报告</title>
+    <meta
+      name="description"
+      content="“差不多得了”过敏人群集合。逻辑不能乱，标准不能软。"
+    />
+    <link rel="stylesheet" href="./styles.css?v=7" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="share-stage" aria-labelledby="page-title">
+        <div class="topbar report-topbar">
+          <div>
+            <p class="kicker">NBTI Result Report</p>
+            <h1 id="page-title">赛博判官</h1>
+            <p class="page-subtitle">场面可以糊，逻辑不能糊。标准可以高，嘴不能软。</p>
+          </div>
+          <div class="report-actions">
+            <div class="demo-version-switcher" aria-label="切换报告展示版本">
+              <button class="demo-version-button active" data-demo-version="standard" type="button">
+                标准版
+              </button>
+              <button class="demo-version-button" data-demo-version="meme" type="button">
+                网感语录版
+              </button>
+            </div>
+            <button class="primary-action" id="copyResultButton" type="button">分享</button>
+          </div>
+        </div>
+
+        <div class="content-grid report-grid">
+          <div class="card-theater-shell" aria-label="赛博判官报告卡舞台">
+            <div class="theater-top" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="curtain curtain-left" aria-hidden="true"></div>
+            <div class="curtain curtain-right" aria-hidden="true"></div>
+            <button
+              class="guest-pull-cord"
+              id="guestPull"
+              type="button"
+              aria-pressed="false"
+              aria-label="拉动名人参剧拉绳"
+            >
+              <span class="cord-line" aria-hidden="true"></span>
+              <span class="cord-handle">请演员</span>
+            </button>
+
+            <article class="result-card" id="shareCard" aria-label="DLAH report share card">
+              <div class="result-header">
+                <div class="code-chip">DLAH</div>
+                <div class="share-mark">Cyber Judge · DLAH</div>
+              </div>
+
+              <div class="judge-flow" aria-label="场景云出题区">
+                <div class="stage-header">
+                  <div>
+                    <span class="stage-eyebrow" id="stageEyebrow">Cyber Court Theater</span>
+                    <strong id="sceneTitle">你的报告类型是：赛博判官</strong>
+                  </div>
+                  <span class="stage-count" id="sceneCount">DLAH</span>
+                </div>
+                <div class="stage-floor">
+                  <div class="question-cloud" id="questionCloud">
+                    <span class="cloud-tail"></span>
+                    <strong id="questionLabel">场景云</strong>
+                    <div class="scene-lines" id="sceneLines" aria-live="polite">
+                      <p>会议开了半小时，结论是“差不多得了”。</p>
+                      <p>方案 PPT 很热闹，标准还在 ICU。</p>
+                      <p>场面糊得亲妈都不认识。</p>
+                      <p class="scene-question">你，点不点头像开麦？</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-lockup actor-area" aria-label="演员演出区">
+                <div class="character-orbit">
+                  <div class="orbit-ring ring-one"></div>
+                  <div class="orbit-ring ring-two"></div>
+                  <img
+                    class="character-img"
+                    src="./assets/dlah-cyber-judge.png"
+                    alt="赛博判官低多边形人物形象"
+                  />
+                </div>
+                <div class="name-block">
+                  <p class="type-label">你的报告类型是</p>
+                  <h2>赛博判官</h2>
+                  <p class="english-name">Cyber Judge</p>
+                </div>
+              </div>
+
+              <section class="celebrity-scene actor-area" aria-label="名人演员名场面">
+                <div class="photo-placeholder photo-frame">
+                  <div class="photo-label" id="celebrityPhotoLabel" aria-hidden="true">罗永浩名场面</div>
+                  <img
+                    class="celebrity-image"
+                    id="celebrityImage"
+                    src="./assets/celebrity-cameos/dlah-cyber-judge-luo-yonghao-cameo-white-bg-v2.png"
+                    alt="赛博判官与罗永浩的低多边形名场面合影"
+                  />
+                </div>
+              </section>
+
+              <div class="scene-switcher" aria-label="切换赛博判官审题剧目">
+                <button class="scene-button active" data-scene="type" type="button">本尊</button>
+                <button class="scene-button" data-guest="0" type="button">老罗幕</button>
+                <button class="scene-button" data-guest="1" type="button">苏格拉底幕</button>
+                <button class="flow-button" id="judgeFlowButton" type="button">换一趴</button>
+              </div>
+
+              <div class="verdict-strip" aria-label="赛博判官口头禅">
+                <span>不吹不黑</span>
+                <span>纯路人</span>
+                <span>有一说一</span>
+                <span>拉完了</span>
+                <span>菜就多练</span>
+              </div>
+
+              <p class="result-summary">
+                你擅长把混乱讨论切成可判定的结构：先拆逻辑，再看价值，最后给出一句快准狠的现场评分。
+              </p>
+
+              <div class="dimension-stack" aria-label="DLAH dimensions">
+                <div class="dimension-row" style="--value: 88%; --bar: #21c7d9">
+                  <span>D 解构</span>
+                  <div class="track"><i></i></div>
+                  <strong>88</strong>
+                </div>
+                <div class="dimension-row" style="--value: 84%; --bar: #4f46e5">
+                  <span>L 逻辑</span>
+                  <div class="track"><i></i></div>
+                  <strong>84</strong>
+                </div>
+                <div class="dimension-row" style="--value: 91%; --bar: #f05263">
+                  <span>A 敏捷</span>
+                  <div class="track"><i></i></div>
+                  <strong>91</strong>
+                </div>
+                <div class="dimension-row" style="--value: 79%; --bar: #f4a62a">
+                  <span>H 人文</span>
+                  <div class="track"><i></i></div>
+                  <strong>79</strong>
+                </div>
+              </div>
+
+              <div class="share-footer">
+                <span>适合截图转发的轻报告卡</span>
+                <button class="ghost-button" id="stampButton" type="button">追加判词</button>
+              </div>
+            </article>
+            <div class="stage-base" aria-hidden="true"></div>
+          </div>
+
+          <aside class="report-panel" aria-label="赛博判官完整报告">
+            <section class="report-module result-intro">
+              <p class="section-label">类型描述</p>
+              <h2 id="typeIntroTitle">你是赛博判官</h2>
+              <p id="typeIntroText" aria-live="polite">
+                不吹不黑，纯路人视角。你不是爱杠，是对“差不多得了”生理性反胃。脑子里自动开庭：原告叫“这不对”，被告叫“那你说咋办”，你负责敲法槌。
+              </p>
+              <div class="result-pills" id="typeIntroPills">
+                <span>不吹不黑</span>
+                <span>纯路人</span>
+                <span>有一说一</span>
+                <span>菜就多练</span>
+              </div>
+            </section>
+
+            <section class="report-module stat-module" aria-label="赛博判官稀有度与测评值">
+              <div class="stat-head">
+                <div>
+                  <p class="section-label">维度测评面板</p>
+                  <h2>稀有度 S-</h2>
+                </div>
+                <strong>DLAH</strong>
+              </div>
+              <div class="radar-panel">
+                <div class="stat-list">
+                  <div
+                    class="dimension-stat"
+                    tabindex="0"
+                    style="--value: 88%; --bar: #21c7d9"
+                    data-tooltip="解构力：把一团乱麻拆成问题、证据、标准和行动项的能力。"
+                    aria-label="D 解构力，88 分。解构力：把一团乱麻拆成问题、证据、标准和行动项的能力。"
+                  >
+                    <span>D 解构力</span>
+                    <i><em></em></i>
+                    <strong>88</strong>
+                  </div>
+                  <div
+                    class="dimension-stat"
+                    tabindex="0"
+                    style="--value: 84%; --bar: #4f46e5"
+                    data-tooltip="逻辑度：判断论证是否站得住、前后是否打架、结论是否能落地。"
+                    aria-label="L 逻辑度，84 分。逻辑度：判断论证是否站得住、前后是否打架、结论是否能落地。"
+                  >
+                    <span>L 逻辑度</span>
+                    <i><em></em></i>
+                    <strong>84</strong>
+                  </div>
+                  <div
+                    class="dimension-stat"
+                    tabindex="0"
+                    style="--value: 91%; --bar: #f05263"
+                    data-tooltip="敏捷度：遇到新场面时，快速抓重点、换角度、给判断的反应速度。"
+                    aria-label="A 敏捷度，91 分。敏捷度：遇到新场面时，快速抓重点、换角度、给判断的反应速度。"
+                  >
+                    <span>A 敏捷度</span>
+                    <i><em></em></i>
+                    <strong>91</strong>
+                  </div>
+                  <div
+                    class="dimension-stat"
+                    tabindex="0"
+                    style="--value: 79%; --bar: #f4a62a"
+                    data-tooltip="人文值：锐评时仍能看见人的处境，不只判对错，也看代价。"
+                    aria-label="H 人文值，79 分。人文值：锐评时仍能看见人的处境，不只判对错，也看代价。"
+                  >
+                    <span>H 人文值</span>
+                    <i><em></em></i>
+                    <strong>79</strong>
+                  </div>
+                  <div
+                    class="dimension-stat"
+                    tabindex="0"
+                    style="--value: 96%; --bar: #8c5511"
+                    data-tooltip="稀有度：同类人群占比，越高越说明这种判断组合不太常见。"
+                    aria-label="R 稀有度，S-。稀有度：同类人群占比，越高越说明这种判断组合不太常见。"
+                  >
+                    <span>R 稀有度</span>
+                    <i><em></em></i>
+                    <strong>S-</strong>
+                  </div>
+                </div>
+              </div>
+              <p class="stat-note">同类人群占比约 3.7%。稀有点不在“会骂”，在于混乱场面里还能把标准拎出来。</p>
+            </section>
+
+            <section class="report-module celebrity-commentary" id="commentaryPanel">
+              <p class="section-label" id="commentaryKicker">赛博判官自评</p>
+              <h2 id="commentaryTitle">赛博判官说</h2>
+              <div class="commentary-lines" id="commentaryLines" aria-live="polite">
+                <p>“真不是爱吵架，是听到‘差不多得了’就血压拉满。场面糊了可以再搅，逻辑糊了那就全员陪跑。”</p>
+                <p>“所以我先审题，再审人。不是为了赢，是为了不让标准躺地上装死。”</p>
+              </div>
+              <blockquote id="commentaryQuote">赛博判官金句：逻辑不崩，场面随便糊。</blockquote>
+            </section>
+
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js?v=7"></script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+{
+  "caseId": "dlah-cyber-judge",
+  "copyPolicyVersion": "report-page-copy-spec@2026-06-16",
+  "updatedAt": "2026-06-16",
+  "legacyStaticCase": true,
+  "sourceFiles": [
+    "00-current-case/dlah-cyber-judge/index.html",
+    "00-current-case/dlah-cyber-judge/script.js"
+  ],
+  "supportedVariants": [
+    {
+      "variantId": "standard",
+      "status": "selected",
+      "purpose": "Default explanatory report copy."
+    },
+    {
+      "variantId": "meme",
+      "status": "selected",
+      "purpose": "More internet-native quote-style type intro."
+    },
+    {
+      "variantId": "type",
+      "status": "selected",
+      "purpose": "Default self-presentation stage state."
+    },
+    {
+      "variantId": "cameo-luoyonghao",
+      "status": "selected",
+      "purpose": "Luo Yonghao type-sample stage state."
+    },
+    {
+      "variantId": "cameo-socrates",
+      "status": "selected",
+      "purpose": "Socrates type-sample stage state."
+    }
+  ],
+  "copySurfaces": [
+    {
+      "surfaceId": "top-header",
+      "status": "legacy-inline",
+      "location": "index.html",
+      "module": "Top Result Header",
+      "specSection": "report-page-copy-spec.md#4-top-header-copy",
+      "notes": "Result title, subtitle, product kicker and share action."
+    },
+    {
+      "surfaceId": "share-stage-scene-prompt",
+      "status": "legacy-inline",
+      "location": "script.js",
+      "module": "Share Stage Copy",
+      "variants": ["type", "cameo-luoyonghao", "cameo-socrates"],
+      "specSection": "report-page-copy-spec.md#51-scene-prompt",
+      "notes": "Scene cloud lines and scene question."
+    },
+    {
+      "surfaceId": "type-intro",
+      "status": "legacy-inline",
+      "location": "script.js",
+      "module": "Type Intro Copy",
+      "variants": ["standard", "meme"],
+      "specSection": "report-page-copy-spec.md#6-type-intro-copy",
+      "notes": "Right panel type intro title, body and pills."
+    },
+    {
+      "surfaceId": "commentary-or-type-sample",
+      "status": "legacy-inline",
+      "location": "script.js",
+      "module": "Commentary / Sample Copy",
+      "variants": ["type", "cameo-luoyonghao", "cameo-socrates"],
+      "specSection": "report-page-copy-spec.md#8-commentary--sample-copy",
+      "notes": "Self commentary and type-sample commentary."
+    },
+    {
+      "surfaceId": "dimension-copy",
+      "status": "legacy-inline",
+      "location": "index.html",
+      "module": "Dimension Copy",
+      "specSection": "report-page-copy-spec.md#7-dimension-copy",
+      "notes": "D/L/A/H/R labels, aria labels and tooltips."
+    },
+    {
+      "surfaceId": "share-copy",
+      "status": "legacy-inline",
+      "location": "script.js",
+      "module": "Share Copy",
+      "specSection": "report-page-copy-spec.md#9-share-copy",
+      "notes": "Clipboard result text."
+    }
+  ],
+  "extractionPlan": {
+    "nextStep": "Move inline copy into a case manifest when the canonical case becomes data-driven.",
+    "doNotDo": [
+      "Do not create copy-v1/copy-v2 as primary version names.",
+      "Do not reintroduce old archive docs as copy sources."
+    ]
+  }
+}
