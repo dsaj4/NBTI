@@ -36,7 +36,7 @@
   - Q8 A
 - 预期 top3：`socrates`, `plato`, `nietzsche`
 - 预期维度：D1 high, D5 high
-- 备注：应稳定命中“追问型清醒者”。
+- 备注：应稳定命中“概念验票员”。
 
 ### RP-LAOZI-01
 

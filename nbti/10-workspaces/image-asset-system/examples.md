@@ -13,7 +13,7 @@ const brief = {
   subject: {
     personId: "socrates",
     displayName: "苏格拉底",
-    resultName: "追问型清醒者",
+    resultName: "概念验票员",
     tagline: "你不是爱抬杠，你只是不能让一个概念糊着过关。",
     thinkingTags: ["反诘", "定义追问", "原则行动"],
     thinkingMove: "先把关键概念问清楚，再决定要不要站队",
@@ -24,7 +24,7 @@ const brief = {
 Prompt direction:
 
 ```text
-Create a 4:5 shareable result card for NBti. Main title: "追问型清醒者".
+Create a 4:5 shareable result card for NBti. Main title: "概念验票员".
 Secondary line: "更接近苏格拉底式脑回路".
 Use a warm white card on ink-black background, with violet/fuchsia/amber gradient stripe.
 Add simple symbols: question mark, speech bubble, small marble column.
@@ -42,7 +42,7 @@ const brief = {
   subject: {
     personId: "laozi",
     displayName: "老子",
-    resultName: "反向松弛大师",
+    resultName: "低耗系统管理员",
     thinkingMove: "减少强行干预，让系统恢复弹性",
     thinkingTags: ["无为", "留白", "顺势"],
   },

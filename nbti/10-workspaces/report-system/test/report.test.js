@@ -82,7 +82,7 @@ test("adds boundary explanation and nearby result for a low-confidence report", 
 
   assert.equal(report.result.matchLabel, "边界匹配");
   assert.equal(report.modules.nearbyResults.title, "你也很靠近这些脑回路");
-  assert.equal(report.modules.nearbyResults.items[0].resultName, "理想结构师");
+  assert.equal(report.modules.nearbyResults.items[0].resultName, "洞外建模师");
   assert.match(report.modules.whyMatched.confidence.copy, /离另一个思想家很近/);
 });
 

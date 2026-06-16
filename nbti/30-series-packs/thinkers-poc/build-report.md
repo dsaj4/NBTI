@@ -29,7 +29,7 @@
 
 - seriesId: `thinkers-poc`
 - version: `2026-05-20-series-pack-draft`
-- contentHash: `f46da1f1965ee48760c6d34fce100c49bb1341a0caa8d446d201826040e36a55`
+- contentHash: `4f26596f0b69c1a8306278dd3cac614517f6332fbf10215dd398ebe65d982b33`
 - validationStatus: `WARN`
 
 ## Source Strategy

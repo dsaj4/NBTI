@@ -16,7 +16,7 @@
     "buildId": "thinkers-poc-2026-05-20-series-pack-draft",
     "builtAt": "2026-05-20T00:00:00.000+08:00",
     "builderVersion": "series-pack-builder-v0",
-    "contentHash": "f46da1f1965ee48760c6d34fce100c49bb1341a0caa8d446d201826040e36a55",
+    "contentHash": "4f26596f0b69c1a8306278dd3cac614517f6332fbf10215dd398ebe65d982b33",
     "validationStatus": "WARN",
     "warnings": [
       "series pack is DRAFT and cannot be published without QA/Safety review",
@@ -91,8 +91,8 @@
       "updatedAt": "2026-05-19",
       "display": {
         "displayName": "老子",
-        "resultName": "反向松弛大师",
-        "oneLineProfile": "先识别过度用力，再用留白、低位和顺势让系统恢复弹性。"
+        "resultName": "低耗系统管理员",
+        "oneLineProfile": "先识别过度用力，再用留白、低位和顺势给系统降噪。"
       },
       "measurement": {
         "dimensionTargets": {
@@ -386,8 +386,8 @@
       "updatedAt": "2026-05-19",
       "display": {
         "displayName": "马克思",
-        "resultName": "系统拆墙人",
-        "oneLineProfile": "把反复出现的问题还原到结构、关系、生产和代价。"
+        "resultName": "墙后施工图读者",
+        "oneLineProfile": "把反复出现的问题翻到墙后，看结构、关系、生产和代价。"
       },
       "measurement": {
         "dimensionTargets": {
@@ -674,8 +674,8 @@
       "updatedAt": "2026-05-19",
       "display": {
         "displayName": "尼采",
-        "resultName": "价值爆破手",
-        "oneLineProfile": "追问价值从哪里来，并把危机当成重新定义自己的机会。"
+        "resultName": "人生规则卸载器",
+        "oneLineProfile": "先检查价值规则是谁写的，再决定要不要让它继续支配自己。"
       },
       "measurement": {
         "dimensionTargets": {
@@ -963,8 +963,8 @@
       "updatedAt": "2026-05-19",
       "display": {
         "displayName": "柏拉图",
-        "resultName": "理想结构师",
-        "oneLineProfile": "从表面现象退后一步，先寻找更稳定的模型、结构和秩序。"
+        "resultName": "洞外建模师",
+        "oneLineProfile": "先找影子背后的原文件，再用模型校准现实判断。"
       },
       "measurement": {
         "dimensionTargets": {
@@ -1246,8 +1246,8 @@
       "updatedAt": "2026-05-19",
       "display": {
         "displayName": "苏格拉底",
-        "resultName": "追问型清醒者",
-        "oneLineProfile": "把确信变成可检验的问题，先澄清概念，再承担原则成本。"
+        "resultName": "概念验票员",
+        "oneLineProfile": "先给概念验票，没说清的共识不能直接上车。"
       },
       "measurement": {
         "dimensionTargets": {
@@ -1527,7 +1527,7 @@
     {
       "personId": "socrates",
       "seriesId": "thinkers-poc",
-      "resultName": "追问型清醒者",
+      "resultName": "概念验票员",
       "coreDimensions": {
         "D1_CONCEPT_VS_SITUATION": 2,
         "D2_STRUCTURE_VS_MODEL": 0,
@@ -1561,7 +1561,7 @@
     {
       "personId": "laozi",
       "seriesId": "thinkers-poc",
-      "resultName": "反向松弛大师",
+      "resultName": "低耗系统管理员",
       "coreDimensions": {
         "D1_CONCEPT_VS_SITUATION": -2,
         "D2_STRUCTURE_VS_MODEL": 0,
@@ -1595,7 +1595,7 @@
     {
       "personId": "plato",
       "seriesId": "thinkers-poc",
-      "resultName": "理想结构师",
+      "resultName": "洞外建模师",
       "coreDimensions": {
         "D1_CONCEPT_VS_SITUATION": 1,
         "D2_STRUCTURE_VS_MODEL": -2,
@@ -1627,7 +1627,7 @@
     {
       "personId": "marx",
       "seriesId": "thinkers-poc",
-      "resultName": "系统拆墙人",
+      "resultName": "墙后施工图读者",
       "coreDimensions": {
         "D1_CONCEPT_VS_SITUATION": 0,
         "D2_STRUCTURE_VS_MODEL": 2,
@@ -1659,7 +1659,7 @@
     {
       "personId": "nietzsche",
       "seriesId": "thinkers-poc",
-      "resultName": "价值爆破手",
+      "resultName": "人生规则卸载器",
       "coreDimensions": {
         "D1_CONCEPT_VS_SITUATION": 0,
         "D2_STRUCTURE_VS_MODEL": 0,
@@ -1754,12 +1754,12 @@
         "plato"
       ],
       "riskLevel": "low",
-      "prompt": "会议开到最后，大家都说“这个方案挺合理”。你看着白板，突然发现没人说清它到底合理在哪里。你会先：",
+      "prompt": "会议开到最后，PPT 停在“方案很合理”那页，像一张万能通行证。你看着白板，发现没人给“合理”验过票。你会先：",
       "promptMode": "modern-scenario",
       "options": [
         {
           "id": "A",
-          "label": "问清楚：“合理”是省钱、低风险，还是长期值得？",
+          "label": "请先给“合理”验明正身：省钱、低风险，还是长期值得？",
           "dimensionWeights": {
             "D1_CONCEPT_VS_SITUATION": 2,
             "D5_PRINCIPLE_VS_DETOUR": 1
@@ -1779,7 +1779,7 @@
         },
         {
           "id": "B",
-          "label": "退一步，看是不是管得太细，方案才越来越僵。",
+          "label": "把手从控制面板上拿开一点，看是不是管太满才卡住。",
           "dimensionWeights": {
             "D1_CONCEPT_VS_SITUATION": -2,
             "D4_INTERVENTION_VS_MINIMAL_ACTION": -2
@@ -1798,7 +1798,7 @@
         },
         {
           "id": "C",
-          "label": "看谁会从这个方案里受益，谁要替它付代价。",
+          "label": "翻到背面：谁拿收益，谁付账单，谁被写进小字条款。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": 2,
             "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -1
@@ -1817,7 +1817,7 @@
         },
         {
           "id": "D",
-          "label": "先搭一个判断框架，再看它到底放不放得进去。",
+          "label": "先搭一张判断地图，看看这个方案到底住在哪一格。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": -2,
             "D1_CONCEPT_VS_SITUATION": 1
@@ -1862,12 +1862,12 @@
         "laozi"
       ],
       "riskLevel": "low",
-      "prompt": "同一个坑，团队第三次掉进去。群里开始熟练地甩锅：“还是那几个人不靠谱。”你会先想：",
+      "prompt": "同一个坑，团队第三次精准复刻。群里开始甩锅，熟练得像快捷键。你脑内第一个弹窗是：",
       "promptMode": "modern-scenario",
       "options": [
         {
           "id": "A",
-          "label": "看是什么结构，让不同的人在这里做出同样选择。",
+          "label": "先别抓战犯，看看是什么结构让大家轮流掉坑。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": 2,
             "D4_INTERVENTION_VS_MINIMAL_ACTION": 1
@@ -1886,7 +1886,7 @@
         },
         {
           "id": "B",
-          "label": "问“靠谱”这套标准是谁写的，还值不值得服从。",
+          "label": "检查“靠谱”这套标准是谁写的，凭什么自动更新到我身上。",
           "dimensionWeights": {
             "D3_VALUE_REVALUATION": 2,
             "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
@@ -1905,7 +1905,7 @@
         },
         {
           "id": "C",
-          "label": "先把“不靠谱”说清楚：到底是哪种行为？",
+          "label": "把“不靠谱”拆开：到底是迟到、失约，还是定义太糊。",
           "dimensionWeights": {
             "D1_CONCEPT_VS_SITUATION": 2
           },
@@ -1922,7 +1922,7 @@
         },
         {
           "id": "D",
-          "label": "看是不是控制加太多，事情才越修越乱。",
+          "label": "先少按几个按钮，看看是不是越修越像事故现场。",
           "dimensionWeights": {
             "D4_INTERVENTION_VS_MINIMAL_ACTION": -2,
             "D5_PRINCIPLE_VS_DETOUR": -1
@@ -1966,12 +1966,12 @@
         "case-laozi-003"
       ],
       "riskLevel": "low",
-      "prompt": "一个产品计划被塞满了功能、目标和时间表，连喘气的位置都没有。你第一反应是：",
+      "prompt": "产品计划被塞到像行李箱最后三分钟：功能、目标、时间表全在喊“我也要进去”。你第一反应是：",
       "promptMode": "modern-scenario",
       "options": [
         {
           "id": "A",
-          "label": "先删一部分，把空位和缓冲留回来。",
+          "label": "先拿出几件，给计划留点呼吸空间。",
           "dimensionWeights": {
             "D4_INTERVENTION_VS_MINIMAL_ACTION": -2,
             "D5_PRINCIPLE_VS_DETOUR": -1
@@ -1989,7 +1989,7 @@
         },
         {
           "id": "B",
-          "label": "画出骨架，看哪些是核心，哪些只是装饰。",
+          "label": "画出骨架：哪些是主梁，哪些只是漂亮挂件。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": -2,
             "D1_CONCEPT_VS_SITUATION": 1
@@ -2008,7 +2008,7 @@
         },
         {
           "id": "C",
-          "label": "把功能分门别类，找出重复和混杂的部分。",
+          "label": "把功能分格收纳，找出重复、混装和假装必要的东西。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": 1
           },
@@ -2028,7 +2028,7 @@
         },
         {
           "id": "D",
-          "label": "追问：这个计划真正要解决的问题是什么？",
+          "label": "先问一句：这箱子到底要装去哪里？",
           "dimensionWeights": {
             "D1_CONCEPT_VS_SITUATION": 2
           },
@@ -2071,12 +2071,12 @@
         "laozi"
       ],
       "riskLevel": "medium",
-      "prompt": "身边很多人都说“这样选择才算有出息”，语气熟练得像系统默认设置。你听着有点不舒服，会先：",
+      "prompt": "身边很多人说“这样才算有出息”，语气像系统默认设置，还不让你点跳过。你会先：",
       "promptMode": "modern-scenario",
       "options": [
         {
           "id": "A",
-          "label": "问这套标准从哪里来，它让我更有生命力还是更听话。",
+          "label": "查这条人生规则从哪里下载的，它让我更有生命力还是更听话。",
           "dimensionWeights": {
             "D3_VALUE_REVALUATION": 2,
             "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 1
@@ -2095,7 +2095,7 @@
         },
         {
           "id": "B",
-          "label": "问“有出息”到底指什么，这个标准能不能说清。",
+          "label": "先问“有出息”到底指什么，别让热词空降成法律。",
           "dimensionWeights": {
             "D1_CONCEPT_VS_SITUATION": 2
           },
@@ -2112,7 +2112,7 @@
         },
         {
           "id": "C",
-          "label": "看这个标准服务了什么结构，谁因此受益。",
+          "label": "看这套标准服务了谁，又把谁推到隐形待办里。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": 2,
             "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -1
@@ -2131,7 +2131,7 @@
         },
         {
           "id": "D",
-          "label": "先退半步，不急着被这套评价推着走。",
+          "label": "先退半步，不让别人的进度条把我拖着跑。",
           "dimensionWeights": {
             "D4_INTERVENTION_VS_MINIMAL_ACTION": -1,
             "D5_PRINCIPLE_VS_DETOUR": -1
@@ -2176,12 +2176,12 @@
         "marx"
       ],
       "riskLevel": "medium",
-      "prompt": "一个机会很诱人，但接下它需要你越过某条重要边界；拒绝又会损失不少现实利益。你会先看：",
+      "prompt": "一个机会很香，但要你把重要边界折一下；拒绝又会损失不少现实利益。你的脑内风控先看：",
       "promptMode": "modern-scenario",
       "options": [
         {
           "id": "A",
-          "label": "这是不是在用不正当方式，换一个看起来好的结果。",
+          "label": "这是不是把边界偷偷改成优惠券，换一个看起来漂亮的结果。",
           "dimensionWeights": {
             "D5_PRINCIPLE_VS_DETOUR": 2,
             "D1_CONCEPT_VS_SITUATION": 1
@@ -2199,7 +2199,7 @@
         },
         {
           "id": "B",
-          "label": "有没有第三条路，不硬接，也不硬撞。",
+          "label": "有没有第三条路，不硬接，也不把自己撞成路障。",
           "dimensionWeights": {
             "D5_PRINCIPLE_VS_DETOUR": -2,
             "D4_INTERVENTION_VS_MINIMAL_ACTION": -1
@@ -2218,7 +2218,7 @@
         },
         {
           "id": "C",
-          "label": "它是否逼我成为一个更真实、更有力量的自己。",
+          "label": "它会不会逼我升级成更真实、更有力量的版本。",
           "dimensionWeights": {
             "D3_VALUE_REVALUATION": 1,
             "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
@@ -2237,7 +2237,7 @@
         },
         {
           "id": "D",
-          "label": "背后是不是有一套结构，在逼人不断妥协。",
+          "label": "是不是有套结构在后台运行，专门把人推向妥协。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": 1,
             "D6_SELF_CREATION_VS_COMMON_STRUCTURE": -2
@@ -2282,12 +2282,12 @@
         "case-plato-001"
       ],
       "riskLevel": "low",
-      "prompt": "项目开始冒烟，大家忙着给表面症状贴创可贴。你会先：",
+      "prompt": "项目开始冒烟，大家正在给表面症状贴创可贴，贴得很认真，烟也很认真。你会先：",
       "promptMode": "modern-scenario",
       "options": [
         {
           "id": "A",
-          "label": "问背后有没有更清楚的模型，眼前这些是不是影子。",
+          "label": "看背后有没有更清楚的模型，眼前这些是不是墙上影子。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": -2
           },
@@ -2305,7 +2305,7 @@
         },
         {
           "id": "B",
-          "label": "追到流程、分工和关系里，看症状是怎么被生产出来的。",
+          "label": "追到流程、分工和关系里，看烟是从哪条管线冒出来的。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": 2,
             "D4_INTERVENTION_VS_MINIMAL_ACTION": 1
@@ -2324,7 +2324,7 @@
         },
         {
           "id": "C",
-          "label": "先停掉多余动作，看真实问题会不会自己露出来。",
+          "label": "先停掉多余动作，让真实问题自己露个头。",
           "dimensionWeights": {
             "D4_INTERVENTION_VS_MINIMAL_ACTION": -2
           },
@@ -2342,7 +2342,7 @@
         },
         {
           "id": "D",
-          "label": "先定义“问题”是什么，避免大家各修各的。",
+          "label": "先定义“问题”到底是哪一个，别让大家各修各的幻觉。",
           "dimensionWeights": {
             "D1_CONCEPT_VS_SITUATION": 2
           },
@@ -2388,12 +2388,12 @@
         "case-laozi-003"
       ],
       "riskLevel": "medium",
-      "prompt": "你遇到一个强势对手，对方很想把局面推成正面对抗，最好还带观众席。你更可能：",
+      "prompt": "你遇到一个强势对手，对方很想把局面推成正面对抗，最好还自带观众席和字幕。你更可能：",
       "promptMode": "modern-scenario",
       "options": [
         {
           "id": "A",
-          "label": "退到低处绕开阻力，不把胜负押在硬撞上。",
+          "label": "退到低处绕开阻力，不把胜负押在正面硬撞。",
           "dimensionWeights": {
             "D5_PRINCIPLE_VS_DETOUR": -2,
             "D4_INTERVENTION_VS_MINIMAL_ACTION": -1
@@ -2412,7 +2412,7 @@
         },
         {
           "id": "B",
-          "label": "把它当成一次重估：我到底想成为什么样的人？",
+          "label": "把它当成一次重估：我到底想成为什么样的人。",
           "dimensionWeights": {
             "D3_VALUE_REVALUATION": 1,
             "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 2
@@ -2431,7 +2431,7 @@
         },
         {
           "id": "C",
-          "label": "先确认自己的立场是否正当，再决定要不要让步。",
+          "label": "先确认自己的立场站不站得住，再决定要不要让步。",
           "dimensionWeights": {
             "D5_PRINCIPLE_VS_DETOUR": 2,
             "D1_CONCEPT_VS_SITUATION": 1
@@ -2449,7 +2449,7 @@
         },
         {
           "id": "D",
-          "label": "看这场冲突是不是更大结构矛盾的出口。",
+          "label": "看这场冲突是不是更大结构矛盾终于弹窗了。",
           "dimensionWeights": {
             "D2_STRUCTURE_VS_MODEL": 1,
             "D4_INTERVENTION_VS_MINIMAL_ACTION": 2
@@ -2494,12 +2494,12 @@
         "laozi"
       ],
       "riskLevel": "low",
-      "prompt": "朋友抛来一句很漂亮的人生建议，听起来顺得像能直接印在杯子上。但你还没完全买账。你会：",
+      "prompt": "朋友抛来一句漂亮人生建议，顺得像能印在杯子上。你点头三秒后，怀疑按钮亮了。你会：",
       "promptMode": "modern-scenario",
       "options": [
         {
           "id": "A",
-          "label": "问它的前提是什么，能不能经得住反例。",
+          "label": "问它的前提是什么，能不能扛住几个反例。",
           "dimensionWeights": {
             "D1_CONCEPT_VS_SITUATION": 2
           },
@@ -2517,7 +2517,7 @@
         },
         {
           "id": "B",
-          "label": "问它背后的价值是谁写的，是否真的增强生命。",
+          "label": "查它背后的价值是谁写的，是否真的增强生命。",
           "dimensionWeights": {
             "D3_VALUE_REVALUATION": 2,
             "D6_SELF_CREATION_VS_COMMON_STRUCTURE": 1
@@ -2727,9 +2727,9 @@
       "updatedAt": "2026-05-18",
       "display": {
         "displayName": "苏格拉底",
-        "resultName": "追问型清醒者",
-        "tagline": "你不是爱抬杠，你只是不能让一个概念糊着过关。",
-        "oneSentenceModel": "你不是急着证明自己知道，而是先把问题问到没有人能轻易糊弄过去。",
+        "resultName": "概念验票员",
+        "tagline": "你不是爱抬杠，你只是不能让关键词逃票进站。",
+        "oneSentenceModel": "你会先给概念验票：没说清的共识，不能直接上车。",
         "thinkingTags": [
           "反诘",
           "自知无知",
@@ -2738,14 +2738,15 @@
         ]
       },
       "copy": {
-        "hitText": "你很难被一句漂亮话立刻说服。别人觉得“差不多就行”，你会默默举手：差不多是哪一部分，行又是怎么行？",
+        "hitText": "你很难被一句漂亮话立刻带走。别人说“差不多就行”，你脑内已经举手：差不多是哪一部分，行又是怎么行？你不是非要赢，你只是受不了一个没验票的关键词直接坐到主桌。",
         "strengths": [
           "把模糊共识拆成可讨论的问题。",
           "发现漂亮话背后的前提漏洞。",
           "在压力下仍然优先检查正当性。"
         ],
         "funnyRisks": [
-          "别人只是想聊天，你已经把问题开成小型审判。"
+          "别人只是点杯奶茶，你已经在追问“随便”的定义。",
+          "很容易把轻松局聊成概念安检。"
         ],
         "signatureScene": {
           "title": "审判中的自辩",
@@ -2757,7 +2758,7 @@
           "historicityRisk": "medium"
         },
         "learnableMove": "遇到所有人都默认成立的判断时，先问：“这里最关键的那个词，具体是什么意思？”",
-        "shareLine": "我的脑回路：先把问题问清楚，再决定要不要加入世界。",
+        "shareLine": "我的脑回路：关键词先验票，共识再进站。",
         "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表苏格拉底本人授权或真实内心。"
       },
       "traceability": {
@@ -2783,9 +2784,9 @@
       "updatedAt": "2026-05-18",
       "display": {
         "displayName": "老子",
-        "resultName": "反向松弛大师",
-        "tagline": "你不是没行动力，你只是看得出哪里已经用力过度。",
-        "oneSentenceModel": "你不急着用力解决问题，而是先看哪里用力过度，哪里应该留白，哪里可以顺势而动。",
+        "resultName": "低耗系统管理员",
+        "tagline": "你不是没行动力，你只是怀疑按钮太多才会死机。",
+        "oneSentenceModel": "你不急着加动作，而是先看哪里过度用力、哪里需要留白、哪里可以顺势。",
         "thinkingTags": [
           "无为",
           "柔弱胜刚强",
@@ -2795,13 +2796,15 @@
         ]
       },
       "copy": {
-        "hitText": "你对“越解决越糟”的场面有天然警觉。别人忙着加规则，你会先看哪里可以少做一点。",
+        "hitText": "你对“越解决越糟”的场面有天然警觉。别人忙着加规则、加流程、加一个新的表格，你会先看是不是手太多，局面才被拧到发紧。你不是摆烂，你是在给系统降噪。",
         "strengths": [
           "给过度紧绷的系统降噪。",
-          "在冲突里找到低位、柔软、绕行的路径。"
+          "在冲突里找到低位、柔软、绕行的路径。",
+          "看见留白本身也是一种功能。"
         ],
         "funnyRisks": [
-          "该出手时，你还在观察水流方向。"
+          "大家都在狂按按钮，你先怀疑是不是按钮太多。",
+          "该开会时，你可能先建议少开一个会。"
         ],
         "signatureScene": {
           "title": "水处下而不争",
@@ -2813,7 +2816,7 @@
           "historicityRisk": "low"
         },
         "learnableMove": "遇到越管越乱的问题时，问：“有没有哪一部分，是因为我太用力了才卡住？”",
-        "shareLine": "我的脑回路：少一点强行，多一点顺势。",
+        "shareLine": "我的脑回路：少按几个按钮，系统可能自己活过来。",
         "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表老子本人授权或真实内心。"
       },
       "traceability": {
@@ -2839,9 +2842,9 @@
       "updatedAt": "2026-05-18",
       "display": {
         "displayName": "柏拉图",
-        "resultName": "理想结构师",
-        "tagline": "你不是脱离现实，你只是先想看清现实应该长什么骨架。",
-        "oneSentenceModel": "你不满足于修补眼前的影子，而是想先找到背后那套真正成形的结构。",
+        "resultName": "洞外建模师",
+        "tagline": "你不是脱离现实，你只是想先看看这堆影子的原文件。",
+        "oneSentenceModel": "你不满足于修补眼前的影子，而是想找到背后那套真正成形的结构。",
         "thinkingTags": [
           "理念",
           "模型建构",
@@ -2850,13 +2853,15 @@
         ]
       },
       "copy": {
-        "hitText": "你很难只盯着眼前的碎片修修补补。别人忙着处理现象，你会先退一步看结构。",
+        "hitText": "你很难只盯着眼前的碎片修修补补。别人忙着擦墙上的影子，你会先想：等一下，光源在哪，模型在哪，原文件是不是压根没打开？你不是嫌现实麻烦，你只是想先看清它应该长什么骨架。",
         "strengths": [
           "从混乱现象中抽出上层结构。",
-          "用理想模型校准现实判断。"
+          "用理想模型校准现实判断。",
+          "把一团乱麻变成可讨论的框架。"
         ],
         "funnyRisks": [
-          "别人想修个椅子，你可能先设计一套椅子共和国。"
+          "别人想修个椅子，你可能先打开“椅子本质研究”。",
+          "需求会还没开始，你已经在画系统蓝图。"
         ],
         "signatureScene": {
           "title": "洞穴寓言",
@@ -2868,7 +2873,7 @@
           "historicityRisk": "low"
         },
         "learnableMove": "遇到混乱问题时，先画出它背后的结构：哪些只是影子，哪些才是让影子出现的东西？",
-        "shareLine": "我的脑回路：别急着修影子，先看看洞外有没有太阳。",
+        "shareLine": "我的脑回路：别急着修影子，先找原文件。",
         "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表柏拉图本人授权或真实内心。"
       },
       "traceability": {
@@ -2894,9 +2899,9 @@
       "updatedAt": "2026-05-18",
       "display": {
         "displayName": "马克思",
-        "resultName": "系统拆墙人",
-        "tagline": "你不是想把事情复杂化，你只是看见了背后的那堵墙。",
-        "oneSentenceModel": "你不太相信问题只是个人没做好，你会先看是哪堵看不见的墙把大家推成这样。",
+        "resultName": "墙后施工图读者",
+        "tagline": "你不是想把事情复杂化，你只是看见墙后还有施工图。",
+        "oneSentenceModel": "你不太相信问题只是个人没做好，你会先看是哪套结构把大家推成这样。",
         "thinkingTags": [
           "结构分析",
           "异化",
@@ -2905,13 +2910,15 @@
         ]
       },
       "copy": {
-        "hitText": "你很少满足于“这个人不够努力”这种解释。只要同一个问题反复出现，你就会开始看结构。",
+        "hitText": "你很少满足于“这个人不够努力”这种解释。只要同一个问题反复出现，你就会开始翻墙背面：谁设计了流程，谁吃到收益，谁承担代价，谁被迫把自己活成一个待办事项。",
         "strengths": [
           "把重复出现的问题还原到结构。",
-          "看见表面物品背后的劳动和关系。"
+          "看见表面物品背后的劳动和关系。",
+          "对“个人锅”保持高度警觉。"
         ],
         "funnyRisks": [
-          "别人吐槽老板，你已经开始画生产关系图。"
+          "别人只是吐槽老板，你已经开始画系统关系图。",
+          "一句“大家都不容易”，会让你立刻想问谁最不容易。"
         ],
         "signatureScene": {
           "title": "商品拜物教",
@@ -2923,7 +2930,7 @@
           "historicityRisk": "low"
         },
         "learnableMove": "遇到反复出现的问题时，问：“是什么结构，让不同的人都在这里做出差不多的选择？”",
-        "shareLine": "我的脑回路：别只看现象，墙后面通常还有一套施工图。",
+        "shareLine": "我的脑回路：别只看墙，墙后通常还有施工图。",
         "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表马克思本人授权或真实内心。"
       },
       "traceability": {
@@ -2949,8 +2956,8 @@
       "updatedAt": "2026-05-18",
       "display": {
         "displayName": "尼采",
-        "resultName": "价值爆破手",
-        "tagline": "你不是叛逆，你只是想知道这套价值是谁写的。",
+        "resultName": "人生规则卸载器",
+        "tagline": "你不是叛逆，你只是想知道这套价值凭什么默认安装。",
         "oneSentenceModel": "你不太满足于继承一套价值表，你会先问它是谁写的、为什么写、还配不配支配我。",
         "thinkingTags": [
           "价值重估",
@@ -2960,13 +2967,15 @@
         ]
       },
       "copy": {
-        "hitText": "你对“大家都说这是好的”这种话有天然警觉。你不是为了反对而反对，而是会追问价值来源。",
+        "hitText": "你对“大家都说这是好的”这种话有天然警觉。你不是为了反对而反对，而是会点开设置页：这套价值是谁写的，为什么默认安装，它是在增强生命，还是只是在把服从包装得很好看？",
         "strengths": [
           "追问价值来源，而不是只接受价值标签。",
-          "把危机看成重新定义自己的机会。"
+          "把危机看成重新定义自己的机会。",
+          "对伪装成高尚的怨气很敏感。"
         ],
         "funnyRisks": [
-          "别人只是想随大流，你已经在重估整条河。"
+          "别人只是随大流，你已经在重估整条河。",
+          "普通选择题到你这里，容易升级成生命强度测试。"
         ],
         "signatureScene": {
           "title": "道德谱系追问",
@@ -2978,7 +2987,7 @@
           "historicityRisk": "low"
         },
         "learnableMove": "当你被一个价值判断压住时，先问：“它从哪里来？它让我更有生命力，还是只让我更听话？”",
-        "shareLine": "我的脑回路：先重估价值，再决定要不要服从。",
+        "shareLine": "我的脑回路：人生规则先卸载，再决定要不要重装。",
         "safetyNote": "本结果是基于公开文本和传统材料抽象出的思维模式匹配，不是心理诊断，也不代表尼采本人授权或真实内心。"
       },
       "traceability": {
@@ -3153,8 +3162,8 @@
       "subject": {
         "personId": "laozi",
         "displayName": "老子",
-        "resultName": "反向松弛大师",
-        "tagline": "你不是没行动力，你只是看得出哪里已经用力过度。",
+        "resultName": "低耗系统管理员",
+        "tagline": "你不是没行动力，你只是怀疑按钮太多才会死机。",
         "thinkingTags": [
           "无为",
           "柔弱胜刚强",
@@ -3170,7 +3179,7 @@
         "composition": "hero-card",
         "textDensity": "low",
         "requiredText": [
-          "反向松弛大师",
+          "低耗系统管理员",
           "老子"
         ],
         "forbiddenText": [
@@ -3194,7 +3203,7 @@
         "humorLevel": 3
       },
       "prompt": {
-        "positive": "Create a 4:5 NBti result share card for 反向松弛大师. 表现水、留白、绕开硬石的思维动作，而不是仙风道骨肖像。 Use symbols: flowing water, empty space, soft curve around stone, breathing margin. Composition hints: calm movement, low-position flow, minimal but intentional layout. Keep title readable and screenshot-friendly.",
+        "positive": "Create a 4:5 NBti result share card for 低耗系统管理员. 表现水、留白、绕开硬石的思维动作，而不是仙风道骨肖像。 Use symbols: flowing water, empty space, soft curve around stone, breathing margin. Composition hints: calm movement, low-position flow, minimal but intentional layout. Keep title readable and screenshot-friendly.",
         "negative": [
           "realistic Laozi portrait",
           "mystical deity look",
@@ -3241,8 +3250,8 @@
       "subject": {
         "personId": "marx",
         "displayName": "马克思",
-        "resultName": "系统拆墙人",
-        "tagline": "你不是想把事情复杂化，你只是看见了背后的那堵墙。",
+        "resultName": "墙后施工图读者",
+        "tagline": "你不是想把事情复杂化，你只是看见墙后还有施工图。",
         "thinkingTags": [
           "结构分析",
           "异化",
@@ -3257,7 +3266,7 @@
         "composition": "hero-card",
         "textDensity": "low",
         "requiredText": [
-          "系统拆墙人",
+          "墙后施工图读者",
           "马克思"
         ],
         "forbiddenText": [
@@ -3281,7 +3290,7 @@
         "humorLevel": 3
       },
       "prompt": {
-        "positive": "Create a 4:5 NBti result share card for 系统拆墙人. 表现墙后结构、关系图、隐藏流程，而不是政治宣传图像。 Use symbols: wall cutaway, relation map, production flow, hidden layer diagram. Composition hints: surface card peeled back, visible system diagram, strong but neutral contrast. Keep title readable and screenshot-friendly.",
+        "positive": "Create a 4:5 NBti result share card for 墙后施工图读者. 表现墙后结构、关系图、隐藏流程，而不是政治宣传图像。 Use symbols: wall cutaway, relation map, production flow, hidden layer diagram. Composition hints: surface card peeled back, visible system diagram, strong but neutral contrast. Keep title readable and screenshot-friendly.",
         "negative": [
           "propaganda poster style",
           "realistic Marx portrait",
@@ -3330,8 +3339,8 @@
       "subject": {
         "personId": "nietzsche",
         "displayName": "尼采",
-        "resultName": "价值爆破手",
-        "tagline": "你不是叛逆，你只是想知道这套价值是谁写的。",
+        "resultName": "人生规则卸载器",
+        "tagline": "你不是叛逆，你只是想知道这套价值凭什么默认安装。",
         "thinkingTags": [
           "价值重估",
           "自我超越",
@@ -3346,7 +3355,7 @@
         "composition": "hero-card",
         "textDensity": "low",
         "requiredText": [
-          "价值爆破手",
+          "人生规则卸载器",
           "尼采"
         ],
         "forbiddenText": [
@@ -3370,7 +3379,7 @@
         "humorLevel": 3
       },
       "prompt": {
-        "positive": "Create a 4:5 NBti result share card for 价值爆破手. 表现价值裂纹、重估和自我重写，而不是阴暗危险或强者崇拜。 Use symbols: cracked value tablet, rewriting line, bright rupture, mirror transformation. Composition hints: energetic but controlled, value layer breaking open, clear card hierarchy. Keep title readable and screenshot-friendly.",
+        "positive": "Create a 4:5 NBti result share card for 人生规则卸载器. 表现价值裂纹、重估和自我重写，而不是阴暗危险或强者崇拜。 Use symbols: cracked value tablet, rewriting line, bright rupture, mirror transformation. Composition hints: energetic but controlled, value layer breaking open, clear card hierarchy. Keep title readable and screenshot-friendly.",
         "negative": [
           "violent explosion",
           "superman imagery",
@@ -3420,8 +3429,8 @@
       "subject": {
         "personId": "plato",
         "displayName": "柏拉图",
-        "resultName": "理想结构师",
-        "tagline": "你不是脱离现实，你只是先想看清现实应该长什么骨架。",
+        "resultName": "洞外建模师",
+        "tagline": "你不是脱离现实，你只是想先看看这堆影子的原文件。",
         "thinkingTags": [
           "理念",
           "模型建构",
@@ -3436,7 +3445,7 @@
         "composition": "hero-card",
         "textDensity": "low",
         "requiredText": [
-          "理想结构师",
+          "洞外建模师",
           "柏拉图"
         ],
         "forbiddenText": [
@@ -3460,7 +3469,7 @@
         "humorLevel": 3
       },
       "prompt": {
-        "positive": "Create a 4:5 NBti result share card for 理想结构师. 表现影子、模型和转身，不做写实柏拉图肖像。 Use symbols: cave shadow, sun outside frame, geometric model, structured grid. Composition hints: surface layer versus model layer, clean diagrammatic depth, abstract light transition. Keep title readable and screenshot-friendly.",
+        "positive": "Create a 4:5 NBti result share card for 洞外建模师. 表现影子、模型和转身，不做写实柏拉图肖像。 Use symbols: cave shadow, sun outside frame, geometric model, structured grid. Composition hints: surface layer versus model layer, clean diagrammatic depth, abstract light transition. Keep title readable and screenshot-friendly.",
         "negative": [
           "realistic Plato portrait",
           "political utopia imagery",
@@ -3507,8 +3516,8 @@
       "subject": {
         "personId": "socrates",
         "displayName": "苏格拉底",
-        "resultName": "追问型清醒者",
-        "tagline": "你不是爱抬杠，你只是不能让一个概念糊着过关。",
+        "resultName": "概念验票员",
+        "tagline": "你不是爱抬杠，你只是不能让关键词逃票进站。",
         "thinkingTags": [
           "反诘",
           "自知无知",
@@ -3523,7 +3532,7 @@
         "composition": "hero-card",
         "textDensity": "low",
         "requiredText": [
-          "追问型清醒者",
+          "概念验票员",
           "苏格拉底"
         ],
         "forbiddenText": [
@@ -3547,7 +3556,7 @@
         "humorLevel": 3
       },
       "prompt": {
-        "positive": "Create a 4:5 NBti result share card for 追问型清醒者. 表现追问、对话、概念澄清，而不是写实古希腊肖像。 Use symbols: question mark, dialogue bubbles, chalk line, simple column silhouette. Composition hints: structured question flow, clean debate card, bright focal question. Keep title readable and screenshot-friendly.",
+        "positive": "Create a 4:5 NBti result share card for 概念验票员. 表现追问、对话、概念澄清，而不是写实古希腊肖像。 Use symbols: question mark, dialogue bubbles, chalk line, simple column silhouette. Composition hints: structured question flow, clean debate card, bright focal question. Keep title readable and screenshot-friendly.",
         "negative": [
           "realistic Socrates portrait",
           "trial scene as factual reenactment",

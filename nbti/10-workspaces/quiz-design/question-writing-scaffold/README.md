@@ -11,6 +11,18 @@
 
 > 先保证题目能测，再让题目好玩。趣味是表达层，评估效力是结构层。
 
+## Creative Principles
+
+NBti 题目必须默认采用“SBTI 级别的入口趣味 + NBti 级别的思维测量”：
+
+- 每道题先给用户一个能立刻代入的小事故：会议、群聊、日程、朋友建议、机会选择、项目冒烟。
+- 题干像截图标题，控制在 1-2 句内；不要用解释性长段落提前讲道理。
+- 选项像四个按钮，每个按钮都应该是一个真实可执行动作，而不是“我比较理性/我比较叛逆”。
+- 每个选项都要有一个轻微记忆点：反差、现代物件、短比喻、口语节奏，至少占一个。
+- 梗只能做入口，不能做答案。读者笑一下之后，仍能看出这是四种不同思维动作。
+- 允许轻吐槽用户脑回路，但不羞辱、不诊断、不制造能力优越感。
+- 哲学术语留在后台字段；用户可见文案优先说“你会怎么处理这件事”。
+
 ## Files
 
 - `voice-guide.md`：NBti 题目语气规范。
@@ -41,12 +53,12 @@ NBti 的差异：
 
 ```ts
 type QuestionVoiceProfile = {
-  humorLevel: 3;
+  humorLevel: 4;
   clarityLevel: 5;
-  vividnessLevel: 4;
+  vividnessLevel: 5;
   philosophicalDensity: 1;
   measurementStrictness: 5;
-  roastLevel: 1;
+  roastLevel: 2;
 };
 ```
 
@@ -54,9 +66,19 @@ type QuestionVoiceProfile = {
 
 - 简单，但不幼稚。
 - 有画面，但不喧宾夺主。
-- 有一点梗，但不靠梗遮住测量点。
+- 有明确互联网题感，但不靠梗遮住测量点。
 - 不考知识，不堆术语。
 - 每个选项都要像一个正当的思考路径。
+
+## SBTI-Level Fun Gate
+
+进入题库前，题目必须通过以下检查：
+
+- 删除权重后，用户仍愿意点开下一题。
+- 任取一个选项，都能改写成“我会先……”的动作句。
+- 至少两个选项有可截图的短语，但没有任何选项只是段子。
+- 每个选项的趣味表达都能回到 `dimensionWeights`、`personWeights`、`explanationKeys`。
+- 如果题干像职场培训题，必须重写；如果选项像哲学考试，必须重写。
 
 ## Prompt Contract
 
@@ -72,3 +94,18 @@ type QuestionVoiceProfile = {
 ## Output Rule
 
 脚手架只能输出 `DRAFT`。进入题库前，必须由 `quiz-design` 检查权重一致性，并由 `qa-safety` 检查风险。
+
+## External API Experiment
+
+当需要比较不同外部模型的题目改写能力时，使用：
+
+```text
+nbti/10-workspaces/writing-style-lab
+```
+
+规则：
+
+- 外部模型只能改写题干和选项表达，不能修改 `dimensionWeights`、`personWeights`、`explanationKeys`、`sourceClaimIds`。
+- 每个 provider 的输出都必须保留“测量意图说明”和“自评分”。
+- 实验结果先进入 `writing-style-lab/runs/`，人工复核后才能同步回题库。
+- 如果某个模型的文案更好笑但削弱区分度，优先淘汰。
