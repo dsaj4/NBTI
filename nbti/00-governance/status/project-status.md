@@ -1,6 +1,6 @@
 # Project Status
 
-更新时间：2026-05-19
+更新时间：2026-05-21
 
 ## 当前阶段
 
@@ -8,7 +8,7 @@
 
 ## 当前目标
 
-检查第一轮开发成果，更新多 agent 工作区状态，并确认“人物内容 -> 题目 -> 评分 -> 报告”POC 链路。
+完成下一阶段总体规划，目标是跑通本地真实 demo：用户可从入口开始测试，完成 8 题，生成评分与报告，并触发分享、官网承接、推荐入口和本地事件记录。
 
 ## 已完成
 
@@ -29,6 +29,15 @@
 - `image-asset-system` 已新增，承接报告页人物视觉、思维场景卡、分享卡、OG 图等图片素材 brief/prompt 生成与审核规则。
 - 2026-05-19 验证通过：`scoring-system npm.cmd test` 为 `12 pass / 0 fail`；`report-system npm.cmd test` 为 `8 pass / 0 fail`。
 - 已新增 `ADR-007`：在执行权威 `SeriesPack` 改造前，先建立并回填 `ThinkingProfile` 中间契约。
+- 已新增 `ThinkingProfile` 契约，并完成苏格拉底、老子、柏拉图、马克思、尼采 5 人 POC 可测思维画像。
+- 已新增 `SeriesPack` 契约，并生成 `30-series-packs/thinkers-poc/series-pack.json` 统一内容包草案。
+- 已新增 `thinkers-poc` series pack builder、manifest、build report 和 validation report；当前验证结果为 `WARN / 0 blocker`。
+- 已新增 scoring/report 对统一 `series-pack.json` 的消费测试；2026-05-20 验证通过：`scoring-system` 为 `14 pass / 0 fail`，`report-system` 为 `9 pass / 0 fail`。
+- 已固化真实 demo 规范：`10-workspaces/orchestrator/real-demo-spec.md`。
+- 已新增下一阶段实施计划：`docs/plans/2026-05-21-real-demo.md`。
+- 已定义本地事件与推荐提交 schema：`10-workspaces/backend-data/demo-event-store.schema.md`。
+- 已建立真实 demo QA checklist 与 release gate 草案：`10-workspaces/qa-safety/real-demo-qa-checklist.md`、`00-governance/status/real-demo-release-gate-2026-05-21.md`。
+- 已新增真实 demo 非卡片站点资产 brief，并将当前生成图片暂存到 `10-workspaces/frontend/assets/`。
 
 ## 当前阻塞
 
@@ -36,17 +45,17 @@
 - 5 人 POC 尚未扩展为正式 12+6 人物池。
 - 研究档案 claim 结构仍偏分散，后续可补 `stemDraft` 与 `publicMisread`。
 - 人物卡系统仍需后续补充分享版/报告版双文案。
-- `quiz-design` 的机器可读 POC 权重需要 `scoring-system` 正式对齐或合并为统一系列包契约。
-- `report-system` 需要 `frontend` 确认页面契约与分享卡尺寸。
-- `image-asset-system` 需要 `frontend` 确认实际素材尺寸与是否接入真实出图流程。
-- 系列内容包 schema 仍需细化为可执行契约。
-- `ThinkingProfile` 契约尚未落地，5 人 POC 尚未回填可测思维画像。
+- `thinkers-poc` 仍为 `DRAFT/WARN`，尚未通过 QA/Safety 发布门禁。
+- `reportCopyMap` 仍来自 report-system fixture，后续应迁为正式上游文件。
+- `imageAssetBriefs` 仍为 DRAFT，真实 demo 可预览，但不是可发布视觉素材。
+- `frontend/demo-app/` 尚未落地到当前工作树，真实 demo 仍处于规格与实施计划阶段。
+- 本地事件与推荐提交已定义 schema，但 runtime store 尚未实现。
+- QA/Safety release gate 当前为草案，需在 demo app 实现后重新执行。
 
 ## 下一步
 
-1. 定义 `ThinkingProfile` 契约草案，并为 5 人 POC 回填可测思维画像。
-2. 用 `ThinkingProfile` 校验现有题库、评分 fixture、报告 fixture 和图片 brief。
-3. 修正不一致项后，再把 5 人 POC 的研究档案、人物卡、题库权重、评分 fixture、报告 fixture 收敛为统一系列包草案。
-4. 由 `frontend` 接收 `ReportPayload` 和 `ImageAssetBrief`，确认页面契约、分享卡尺寸和素材需求。
-5. 由 `backend-data` 定义答题会话、评分结果、报告 payload、推荐系列和埋点事件的数据接口。
-6. 由 `qa-safety` 对 5 人 POC 内容、题目、报告和图片素材 prompt 做第一轮风险审核。
+1. 按 `docs/plans/2026-05-21-real-demo.md` 落地 `frontend/demo-app/`。
+2. 接入本地事件与推荐 store，并对照 `demo-event-store.schema.md` 做测试。
+3. 将 `reportCopyMap` 从 fixture-origin 材料迁为正式上游内容源。
+4. 对 `imageAssetBriefs` 与 `frontend/assets/` 做正式审核，决定哪些素材可以进入 READY。
+5. demo app 实现后重新执行 QA checklist 与 release gate。
