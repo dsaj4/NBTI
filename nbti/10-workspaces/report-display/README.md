@@ -1,55 +1,64 @@
 # Report Display Workspace
 
-更新时间：2026-06-16  
-状态：ACTIVE SPEC BASELINE
+更新时间：2026-06-28  
+状态：ACTIVE WORKSPACE
 
-## Mission
+## Start Here
 
-统一管理 NBti 报告展示页的规范、案例、文案、图片资产、版本和批量生产流程。
-
-本工作区的核心目标是让后续报告页可以批量生产：文案可约束，图片可追溯，页面可复刻，agent 行动可验收。
-
-## Canonical Case
-
-- `00-current-case/dlah-cyber-judge/`：当前 canonical case，保留为 `Legacy Static Case`。
-
-它可以作为页面复刻样例，但它的 DLAH 专属隐喻不自动成为通用规则。通用规则以 `10-specs/` 为准。
-
-## Active Specs
-
-- `10-specs/report-page-design-spec.md`：页面结构、模块、数据边界、视觉系统、布局、动效和响应式。
-- `10-specs/report-page-copy-spec.md`：模块级文案模板、语气、长度、禁写规则和 LLM 创作约束。
-- `10-specs/report-page-asset-spec.md`：图片生成流程、prompt 管理、图片工具/skill 使用和多版图片管理。
-- `10-specs/report-page-agent-workflow-spec.md`：agent 行动、人工协作、版本、验收、展示切换和清理规则。
-
-## Production Flow
-
-新报告页按以下顺序推进：
+当前主口径：
 
 ```text
-Copy Brief
-Copy Draft
-Asset Brief
-Asset Generation / Selection
-Page Assembly
-Variant Registration
-QA / Screenshot Review
-Release Notes
+PROJECT-BRIEF.md
 ```
 
-正式流程文件：
+文档状态表：
 
-- `50-production-flow/report-page-production-flow.md`
+```text
+DOCS-STATUS.md
+```
 
-## Registry Locations
+做概念图、设计稿或页面开发前，先读 `PROJECT-BRIEF.md`。它已经把项目概述、报告页概述、核心叙事设定、A/C 两个设计风格和必要边界收敛到一处。
 
-- `20-assets/image-assets/<case-id>/manifest.json`：图片资产、prompt、多版图片和选择记录。
-- `30-copy/<case-id>/copy-manifest.json`：页面文案 surface、variant、状态和抽取记录。
-- `40-versions/display-system-version.md`：报告展示系统版本。
-- `40-versions/case-version-registry.json`：案例版本和 variant 注册。
+## What This Workspace Is For
 
-## Archive Policy
+`report-display` 管理 NBti 报告展示页：
 
-旧 reset 归档已清理。后续不得引用已删除归档作为规范来源，也不得重新创建临时归档目录。
+- 当前运行案例。
+- 报告页概念和设计方向。
+- 图片资产和文案记录。
+- 版本与轻量流程。
+- 后续页面开发参考。
 
-所有可用原则必须进入 `10-specs/`、manifest 或版本注册表。
+当前案例：
+
+```text
+00-current-case/dlah-cyber-judge/
+```
+
+当前设计方向：
+
+```text
+60-design-workspaces/editorial-stage-report/
+60-design-workspaces/paper-puppet-stage/
+```
+
+## Directory Guide
+
+```text
+00-current-case/       当前 DLAH 静态案例
+10-specs/              细节规范参考，不是创作硬约束
+20-assets/             图片资产 manifest 和候选记录
+30-copy/               文案 manifest 和草案
+40-versions/           版本记录
+50-production-flow/    旧流程参考
+60-design-workspaces/  入选设计方向工作区
+```
+
+## Current Decision
+
+本轮报告页视觉保留两个方向：
+
+- A / Minimal Editorial Theater：更适合最终开发落地。
+- C / Paper Puppet Stage：更有手作质感和传播记忆点。
+
+下一步通常是从两个方向中选一个，生成更细致的设计稿图片，再进入 HTML/CSS 开发。

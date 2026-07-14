@@ -1,8 +1,10 @@
 # Report Page Agent Workflow Spec
 
 更新时间：2026-06-16  
-状态：ACTIVE SPEC  
+状态：REFERENCE SPEC  
 适用范围：agent 行动约束、人工/agent 协作、版本、验收、展示切换、清理规则
+
+> 当前主口径见 `../PROJECT-BRIEF.md`。本文用于开发和验收阶段的流程参考；当前概念探索不需要套入完整生产流程。
 
 ## 1. Purpose
 

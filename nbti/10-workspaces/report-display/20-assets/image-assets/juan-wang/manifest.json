@@ -1,0 +1,175 @@
+{
+  "caseId": "juan-wang",
+  "assetPolicyVersion": "report-page-asset-spec@2026-06-16",
+  "updatedAt": "2026-06-16",
+  "fixedImageSet": {
+    "policy": "Exactly three primary image assets for report cases.",
+    "referenceCase": "00-current-case/dlah-cyber-judge",
+    "roles": [
+      "single-character-portrait",
+      "zhangxuefeng-with-character-running-stage",
+      "kobe-with-character-basketball-stage"
+    ]
+  },
+  "assets": [
+    {
+      "assetId": "juan-wang-main-character-standard-20260616-01",
+      "status": "candidate",
+      "assetType": "person-card-portrait",
+      "usageSurfaces": ["report-page", "share-stage", "case-runtime"],
+      "file": "20-assets/image-assets/juan-wang/candidates/juan-wang-main-character-standard-20260616-01.png",
+      "generator": {
+        "tool": "built-in-image_gen",
+        "skill": "imagegen",
+        "model": "default-built-in",
+        "generatedAt": "2026-06-16"
+      },
+      "brief": {
+        "fixedRole": "single-character-portrait",
+        "resultTypeId": "juan-wang",
+        "displayName": "卷王",
+        "resultName": "卷王",
+        "thinkingMove": "头戴红色头带，提笔专注，伏案推进任务，同时需要学习停手线。",
+        "usageSurface": "person-card-portrait",
+        "size": "1024x1024",
+        "composition": "Centered fictional character wearing a red headband, leaning over a desk and writing with a pen, with draft papers, checklist cards, progress-bar sticky notes, and a visible stop-line marker.",
+        "requiredText": [],
+        "forbiddenText": ["第一名", "优秀员工", "心理诊断", "奋斗到天亮", "老板认可"],
+        "styleProfile": "Non-photorealistic editorial illustration mixed with low-poly 3D, crisp mobile-readable shapes, calm neutral palette, red headband, lime/coral accents.",
+        "safetyConstraints": ["Original fictional character", "No public figure", "No brand logos", "No psychological diagnosis", "No overwork glorification"]
+      },
+      "prompt": {
+        "positive": "Create a non-photorealistic original character portrait for a Chinese personality report type named \"卷王\". The character wears a red headband, leans over a desk, and writes intensely with a pen. The desk has draft papers, checklist cards, progress-bar sticky notes, and one visible stop-line marker. The mood is focused, self-aware, slightly humorous, not heroic and not exhausted. Composition: centered upper-body portrait, mobile-readable silhouette, clear pen-in-hand gesture, clean background, no real software UI. Style: polished editorial illustration mixed with low-poly 3D forms, crisp shapes, subtle paper grain, calm neutral colors with red headband and small lime/coral accents. Text layout: avoid text inside the image except an optional tiny Chinese label \"停手线\". Safety: original fictional person, non-photorealistic, no public figure, no brand logos, no endorsement, no psychological diagnosis, no glorification of overwork.",
+        "negative": ["photorealistic portrait", "real person", "celebrity", "brand logo", "office software screenshot", "crown", "trophy", "winner podium", "boss supervision", "employee award", "success motivation poster", "exhausted collapse", "sleeping at desk", "dark horror mood", "psychological diagnosis certificate", "ranking certificate", "humiliating depiction", "copyrighted character", "dense unreadable text"]
+      },
+      "review": {
+        "selectedBy": "",
+        "selectedAt": "",
+        "rationale": "Generated candidate. Awaiting human visual review before selection.",
+        "rejectionReason": "",
+        "scores": {}
+      },
+      "safety": {
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "noPhotorealisticModernPortrait": true,
+        "noOverworkGlorification": true,
+        "riskLevel": "low",
+        "notes": ["Original fictional character only.", "Red headband is the stable visual identity."]
+      },
+      "traceability": {
+        "sourceCase": "juan-wang",
+        "sourceDocs": ["30-copy/juan-wang/copy-brief.md", "30-copy/juan-wang/copy-draft.md", "20-assets/image-assets/juan-wang/asset-brief.md"]
+      }
+    },
+    {
+      "assetId": "juan-wang-cameo-zhangxuefeng-stage-20260616-01",
+      "status": "candidate",
+      "assetType": "cameo-scene",
+      "usageSurfaces": ["report-page", "share-stage", "case-runtime"],
+      "file": "20-assets/image-assets/juan-wang/candidates/juan-wang-cameo-zhangxuefeng-stage-20260616-01.png",
+      "generator": {
+        "tool": "built-in-image_gen",
+        "skill": "imagegen",
+        "model": "default-built-in",
+        "generatedAt": "2026-06-16"
+      },
+      "brief": {
+        "fixedRole": "zhangxuefeng-with-character-running-stage",
+        "resultTypeId": "juan-wang",
+        "displayName": "卷王",
+        "resultName": "卷王",
+        "publicFigureName": "张雪峰",
+        "typeSampleLabel": "张雪峰型卷王样本",
+        "thinkingMove": "边跑边劝、看配速、再稳一段。",
+        "usageSurface": "cameo-scene",
+        "size": "1600x1000",
+        "composition": "Stylized Zhang Xuefeng sample and the original Juan Wang character run side by side on a track, both in athletic clothes, sweating, encouraging each other with their eyes, each holding a logo-free ice cream bar inspired by a popular Chinese ice cream style. Zhang Xuefeng sample should loosely reference public portrait traits: short black hair, rounder face shape, expressive lecture-like eyebrows and mouth shape, while staying non-photorealistic.",
+        "requiredText": ["看配速", "再稳一段"],
+        "forbiddenText": ["张雪峰认可你", "张雪峰点评你", "巧乐兹", "品牌 logo", "广告合作", "跑死他们"],
+        "styleProfile": "Non-photorealistic editorial low-poly cameo image, matching the DLAH / 赛博判官 cameo-stage structure with bright athletic energy.",
+        "safetyConstraints": ["Type sample only", "Public scene abstraction", "Non-photorealistic", "Not an endorsement", "No real brand logo", "No copied real photo", "No overwork glorification"]
+      },
+      "prompt": {
+        "positive": "Create a non-photorealistic cameo stage image for the Chinese personality report type \"卷王\". The scene includes a stylized public-scene abstraction of Zhang Xuefeng and the original \"卷王\" character running side by side on a track, both wearing athletic clothes. The Zhang Xuefeng type sample should loosely reference his public portrait traits: short black hair, rounder face shape, expressive lecture-like eyebrows and mouth shape, but remain clearly illustrated and non-photorealistic, not a copied photo. Both are sweating and looking at each other with encouraging eyes. Each person holds a logo-free vanilla-and-chocolate coated ice cream bar inspired by a popular Chinese ice cream style, but without any brand name, logo, or packaging. This is a type sample and public scene reference, not an endorsement. Composition: stage-like layout similar to the DLAH / 赛博判官 cameo images, two figures clearly visible, dynamic running posture, readable at mobile size, enough blank space for page overlay copy. Style: non-photorealistic editorial low-poly illustration, bright athletic lighting, crisp shapes, warm track colors with red headband accent on the \"卷王\" character. Safety: public scene abstraction, type sample, non-photorealistic, not an endorsement, no real brand logo, no copied real photo, no psychological diagnosis, no overwork glorification.",
+        "negative": ["photorealistic portrait", "copied real photo", "endorsement implication", "authorization claim", "Zhang Xuefeng endorses you", "张雪峰认可你", "张雪峰点评你", "Chocliz logo", "巧乐兹 logo", "real product packaging", "advertisement poster", "brand slogan", "forced workout", "humiliation", "crown", "trophy", "motivational poster", "diagnosis certificate", "cluttered tiny text", "copyrighted character"]
+      },
+      "review": {
+        "selectedBy": "",
+        "selectedAt": "",
+        "rationale": "Generated candidate. Awaiting human visual review before selection.",
+        "rejectionReason": "",
+        "scores": {}
+      },
+      "safety": {
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "noPhotorealisticModernPortrait": true,
+        "noOverworkGlorification": true,
+        "noBrandEndorsement": true,
+        "riskLevel": "medium",
+        "notes": ["Must include both the Zhang Xuefeng type sample and the original report-type character.", "Must remain a stylized type sample, not endorsement.", "Ice cream prop must be logo-free and not real packaging."]
+      },
+      "traceability": {
+        "sourceCase": "juan-wang",
+        "referenceCase": "dlah-cyber-judge",
+        "sourceDocs": ["30-copy/juan-wang/copy-draft.md", "20-assets/image-assets/juan-wang/asset-brief.md"]
+      }
+    },
+    {
+      "assetId": "juan-wang-cameo-kobe-stage-20260616-01",
+      "status": "candidate",
+      "assetType": "cameo-scene",
+      "usageSurfaces": ["report-page", "share-stage", "case-runtime"],
+      "file": "20-assets/image-assets/juan-wang/candidates/juan-wang-cameo-kobe-stage-20260616-01.png",
+      "generator": {
+        "tool": "built-in-image_gen",
+        "skill": "imagegen",
+        "model": "default-built-in",
+        "generatedAt": "2026-06-16"
+      },
+      "brief": {
+        "fixedRole": "kobe-with-character-basketball-stage",
+        "resultTypeId": "juan-wang",
+        "displayName": "卷王",
+        "resultName": "卷王",
+        "publicFigureName": "科比",
+        "typeSampleLabel": "科比型卷王样本",
+        "thinkingMove": "凌晨训练、动作复盘、喝口再来。",
+        "usageSurface": "cameo-scene",
+        "size": "1600x1000",
+        "composition": "Minimal white-background basketball court stage; the original Juan Wang character with a red headband shoots a basketball while a stylized Kobe Bryant sample stands behind him with encouraging eyes and offers a logo-free iced black tea bottle. No night effect; same size and framing as the Zhang Xuefeng running cameo.",
+        "requiredText": ["喝口再来", "凌晨训练"],
+        "forbiddenText": ["科比认可你", "科比点评你", "曼巴精神认证", "冰红茶", "品牌 logo", "广告合作"],
+        "styleProfile": "Non-photorealistic editorial low-poly cameo image on a clean white background, matching the DLAH / 赛博判官 cameo-stage structure and the Zhang Xuefeng image size/framing.",
+        "safetyConstraints": ["Type sample only", "Public scene abstraction", "Non-photorealistic", "Not an endorsement", "No real brand logo", "No team logos or copyrighted uniforms", "No overwork glorification"]
+      },
+      "prompt": {
+        "positive": "Create a non-photorealistic cameo stage image for the Chinese personality report type \"卷王\". The scene is a minimal white-background basketball court stage, with no night effect and no dark scenery. The original \"卷王\" character wears a red headband and is shooting a basketball. A stylized public-scene abstraction of Kobe Bryant stands behind him, looking at him with encouraging eyes and offering a logo-free bottle of iced black tea as a caring refreshment. This is a type sample and public scene reference, not an endorsement. Composition: stage-like layout similar to the DLAH / 赛博判官 cameo images, same size and framing as the Zhang Xuefeng running cameo, basketball hoop suggested with simple clean lines, clear silhouettes of both figures, mobile-readable, enough blank space for overlay copy. Style: non-photorealistic editorial low-poly illustration on a clean white background, crisp shapes, soft neutral shadows, red headband accent, small warm highlight on the tea bottle. Safety: public scene abstraction, type sample, non-photorealistic, not an endorsement, no real brand logo, no copied real photo, no psychological diagnosis, no overwork glorification, no claim of authorization.",
+        "negative": ["photorealistic portrait", "copied real photo", "endorsement implication", "authorization claim", "Kobe endorses you", "科比认可你", "科比点评你", "Mamba certification", "real tea brand logo", "冰红茶 logo", "real product packaging", "advertisement poster", "brand slogan", "NBA logo", "Lakers logo", "jersey logo", "copyrighted team uniform", "night background", "moon", "dark court", "cinematic night", "exhausted collapse", "sleeping on court", "crown", "trophy", "diagnosis imagery", "dense Chinese text", "copyrighted character"]
+      },
+      "review": {
+        "selectedBy": "",
+        "selectedAt": "",
+        "rationale": "Generated candidate. Awaiting human visual review before selection.",
+        "rejectionReason": "",
+        "scores": {}
+      },
+      "safety": {
+        "noAuthorizationImplication": true,
+        "noPsychDiagnosis": true,
+        "noPhotorealisticModernPortrait": true,
+        "noOverworkGlorification": true,
+        "noBrandEndorsement": true,
+        "riskLevel": "medium",
+        "notes": ["Must include both the Kobe type sample and the original report-type character.", "Must remain a stylized type sample, not endorsement.", "Tea prop must be logo-free and not real packaging.", "Avoid team logos and copyrighted uniform details.", "Use white background, no moon or night effect, matching Zhang Xuefeng image dimensions/framing."]
+      },
+      "traceability": {
+        "sourceCase": "juan-wang",
+        "referenceCase": "dlah-cyber-judge",
+        "sourceDocs": ["30-copy/juan-wang/copy-draft.md", "20-assets/image-assets/juan-wang/asset-brief.md"]
+      }
+    }
+  ],
+  "rejectedBatches": []
+}

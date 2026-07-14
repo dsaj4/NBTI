@@ -1,8 +1,10 @@
 # Report Page Design Spec
 
 更新时间：2026-06-16  
-状态：ACTIVE SPEC  
+状态：REFERENCE SPEC  
 适用范围：报告展示页结构、模块、数据边界、视觉系统、布局、动效、响应式
+
+> 当前主口径见 `../PROJECT-BRIEF.md`。本文是开发和验收时的细节参考；生成概念图或设计稿时不要把所有条目当成硬约束。
 
 ## 1. Purpose
 
@@ -235,4 +237,3 @@ Explanation Panel -> result-intro / stat-module / celebrity-commentary
 - 分享舞台和解释区职责分明。
 - 安全声明可见。
 - `node --check` 或等价语法检查通过。
-

@@ -1,7 +1,9 @@
 # Report Page Production Flow
 
 更新时间：2026-06-16  
-状态：ACTIVE FLOW
+状态：REFERENCE FLOW
+
+> 当前主口径见 `../PROJECT-BRIEF.md`。本文保留为批量生产流程参考；当前 DLAH 设计方向整理不以本文为第一入口。
 
 ## 1. Purpose
 
@@ -139,4 +141,3 @@ nbti/10-workspaces/report-system
 ```
 
 Also parse JSON manifests and check no references to deleted archive paths remain.
-

@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "public": true,
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/60-design-workspaces/editorial-stage-report/web/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/60-design-workspaces/editorial-stage-report/web/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

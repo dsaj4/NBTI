@@ -1,8 +1,10 @@
 # Report Page Copy Spec
 
 更新时间：2026-06-16  
-状态：ACTIVE SPEC  
+状态：REFERENCE SPEC  
 适用范围：报告页可见文案、LLM 创作约束、variant 文案、分享文案
+
+> 当前主口径见 `../PROJECT-BRIEF.md`。本文用于文案和安全边界复核；概念设计阶段优先保留表达空间。
 
 ## 1. Purpose
 
@@ -211,6 +213,50 @@ Avoid:
 罗永浩认可了你的类型
 ```
 
+### 8.1 Required Two Cameo Samples
+
+Every production report-page case must define exactly two celebrity/public-figure cameo samples, matching the fixed three-image asset set in `report-page-asset-spec.md`.
+
+Required per cameo sample:
+
+```text
+publicFigureName
+variantId
+typeSampleLabel
+scenePrompt
+actorResponse
+tags
+commentaryTitle
+commentaryBody
+shareCopy, if the cameo can be shared directly
+safetyLanguage
+```
+
+Rules:
+
+- The two public figures must be explicit before Asset Generation / Selection begins.
+- Cameo copy must frame the public figure as `类型样本`, `公共场景参考`, or `名场面样本`, not as an endorser, evaluator, or participant.
+- The report-type character must remain present in the copy. Do not turn the cameo into a standalone celebrity page.
+- Scene prompt must describe a staged situation where the public figure sample and the report-type character can appear together.
+- Commentary may explain why the sample is useful for understanding the type, but must not say the public figure recognizes, recommends, authorizes, judges, diagnoses, or speaks to the user.
+- If a brand-like object appears in the cameo scene, write it as a generic prop unless the human explicitly approves brand use and the safety review records the reason.
+
+Allowed:
+
+```text
+张雪峰型卷王样本
+科比型卷王样本
+公共场景参考，不代表本人参与或背书
+```
+
+Avoid:
+
+```text
+张雪峰鼓励你继续卷
+科比认可你的曼巴精神
+某某给你的卷王结果背书
+```
+
 ## 9. Share Copy
 
 Purpose:
@@ -259,4 +305,3 @@ Rules:
 - 台词是否回应场景。
 - 分享文案是否能单独成立。
 - variant 名是否语义化。
-

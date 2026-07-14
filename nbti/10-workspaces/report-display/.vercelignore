@@ -1,0 +1,12 @@
+node_modules
+.vercel
+00-current-case
+10-specs
+20-assets
+30-copy
+40-versions
+50-production-flow
+60-design-workspaces/paper-puppet-stage
+60-design-workspaces/motion-design-plan.md
+60-design-workspaces/editorial-stage-report/*.png
+60-design-workspaces/editorial-stage-report/*.md

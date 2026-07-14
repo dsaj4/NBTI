@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NBTI Result Report - 赛博判官</title>
+    <meta
+      name="description"
+      content="NBti DLAH / 赛博判官 / Cyber Judge 的 Paper Puppet Stage 报告页还原。"
+    />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="report-board" aria-labelledby="report-title">
+        <header class="masthead">
+          <div class="ribbon-mark" aria-hidden="true">
+            <span></span>
+          </div>
+          <div class="title-paper">
+            <p>NBTI Result Report</p>
+          </div>
+          <button class="share-mini" id="topShare" type="button" aria-label="分享赛博判官报告">
+            分享
+          </button>
+        </header>
+
+        <div class="layout-grid">
+          <section class="stage-column" aria-label="纸偶舞台">
+            <div class="stage-frame">
+              <img
+                class="stage-art"
+                src="./assets/paper-stage-art.png"
+                alt="纸偶剧场中的赛博判官，手持天平与记号笔站在剪纸幕布前"
+              />
+              <div class="stage-title-card" aria-label="结果名称">
+                <p class="zh-title" id="report-title">赛博判官</p>
+                <p class="en-title">Cyber Judge</p>
+                <strong>DLAH</strong>
+              </div>
+              <blockquote class="stage-quote">
+                你善于拆解复杂问题，逻辑清晰且行动力强。<br />
+                在人与系统之间找到平衡，是你独特的判断力。
+              </blockquote>
+            </div>
+
+            <nav class="cameo-strip" aria-label="幕间嘉宾切换">
+              <div class="cameo-label">幕间嘉宾</div>
+              <button class="cameo-ticket active" type="button" data-cameo="self" aria-pressed="true">
+                <img src="./assets/cameo-self-ticket.png" alt="" />
+                <span>本尊</span>
+              </button>
+              <button class="cameo-ticket" type="button" data-cameo="luo" aria-pressed="false">
+                <img src="./assets/cameo-luo-ticket.png" alt="" />
+                <span>老罗幕</span>
+              </button>
+              <button class="cameo-ticket" type="button" data-cameo="socrates" aria-pressed="false">
+                <img src="./assets/cameo-socrates-ticket.png" alt="" />
+                <span>苏格拉底幕</span>
+              </button>
+            </nav>
+          </section>
+
+          <aside class="side-column" aria-label="结果解释">
+            <section class="rarity-card">
+              <img src="./assets/rarity-ticket.png" alt="" />
+              <div>
+                <p>稀有度</p>
+                <strong>S- / 3.7%</strong>
+              </div>
+            </section>
+
+            <section class="metrics-card" aria-labelledby="metrics-title">
+              <h2 id="metrics-title">维度尺</h2>
+              <div class="metric-list">
+                <button class="metric-row active" type="button" data-dimension="D" aria-pressed="true">
+                  <span class="code d">D</span>
+                  <span class="name">解构</span>
+                  <i><em style="width: 88%"></em></i>
+                  <strong>88</strong>
+                </button>
+                <button class="metric-row" type="button" data-dimension="L" aria-pressed="false">
+                  <span class="code l">L</span>
+                  <span class="name">逻辑</span>
+                  <i><em style="width: 84%"></em></i>
+                  <strong>84</strong>
+                </button>
+                <button class="metric-row" type="button" data-dimension="A" aria-pressed="false">
+                  <span class="code a">A</span>
+                  <span class="name">敏捷</span>
+                  <i><em style="width: 91%"></em></i>
+                  <strong>91</strong>
+                </button>
+                <button class="metric-row" type="button" data-dimension="H" aria-pressed="false">
+                  <span class="code h">H</span>
+                  <span class="name">人文</span>
+                  <i><em style="width: 79%"></em></i>
+                  <strong>79</strong>
+                </button>
+              </div>
+            </section>
+
+            <section class="info-ticket" aria-live="polite">
+              <p class="tab-label" id="infoKicker">本尊</p>
+              <h2 id="infoTitle">DLAH / 赛博判官</h2>
+              <p id="infoBody">
+                你不是为了审判别人而存在，而是擅长把混乱信息拆成问题、证据、标准和下一步。
+              </p>
+              <p class="boundary">
+                罗永浩和苏格拉底只作为符号化纸偶 cameo 样本；本页不是心理诊断，也不代表任何名人背书。
+              </p>
+            </section>
+
+            <button class="share-button" id="shareButton" type="button">
+              <span class="share-icon" aria-hidden="true"></span>
+              <span id="shareText">分享</span>
+              <span class="share-stamp" aria-hidden="true">已复制</span>
+            </button>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

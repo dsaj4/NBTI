@@ -1,8 +1,10 @@
 # Report Page Asset Spec
 
 更新时间：2026-06-16  
-状态：ACTIVE SPEC  
+状态：REFERENCE SPEC  
 适用范围：图片生成流程、prompt 管理、图片创作系统/skill 使用、多版图片管理
+
+> 当前主口径见 `../PROJECT-BRIEF.md`。本文用于资产登记、筛选和风险复核；生成概念图时不要求一次性满足所有 manifest 字段。
 
 ## 1. Purpose
 
@@ -46,6 +48,25 @@ Rules:
 - `candidates/` 保存最多 3-5 个值得复看的候选。
 - `rejected/` 默认不入仓库，只在 manifest 记录原因。
 - 当前 legacy static case 可在运行目录保留图片副本，但 manifest 必须登记 canonical asset 状态。
+
+## 3.1 Fixed Image Set For Report Cases
+
+Every new report-page case should plan exactly three primary image assets, following the current `DLAH / 赛博判官` display-page structure:
+
+```text
+1. 单角色肖像
+2. 名人 1 和角色的舞台场景
+3. 名人 2 和角色的舞台场景
+```
+
+Rules:
+
+- The single-character portrait is the default actor image for the report type.
+- Each celebrity/public-figure stage image must include the selected public figure and the report-type character in the same staged scene.
+- Cameo images are type samples or scene references only; they must not imply authorization, endorsement, direct participation, or factual evaluation by the public figure.
+- Do not add extra primary assets such as OG images, separate anti-burnout scenes, icons, textures, or decorative illustrations unless the human explicitly approves a scope change.
+- Extra generated images may be recorded only as candidates for one of the three fixed asset roles.
+- Asset briefs and manifests must make these three roles explicit.
 
 ## 4. Required Manifest Fields
 
@@ -195,4 +216,3 @@ Required language:
 - v3 candidate images.
 
 Future migration should place selected files under `20-assets/.../selected/` and update the static case references when the page becomes manifest-driven.
-
